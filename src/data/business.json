@@ -1,73 +1,79 @@
 {
-  "business_name": "Brandon's Tree Service",
-  "tagline": "Your trusted tree care experts",
-  "phone": "(417) 844-5307",
-  "phone_href": "+14178445307",
+  "business_name": "Oneys Tree Removal and Firewood Services",
+  "tagline": "All Your Tree Needs, Handled Right Here in the 417",
+  "phone": "(417) 425-6351",
+  "phone_href": "+14174256351",
   "email": "",
   "address": {
     "city": "Ozark",
     "state": "MO",
     "service_area": [
-      "Ozark",
-      "Springfield",
-      "Nixa"
+      "Ozark"
     ]
   },
   "hours": {
-    "standard": "Mon-Fri 8:00 AM - 5:00 PM, Sat-Sun Closed",
-    "emergency_available": true,
-    "emergency_note": "Customers have reported Brandon responding fast to urgent, leaning-tree situations and even working on a Sunday to get a dangerous tree down before it hit the street. Call anytime if you've got a tree that can't wait."
+    "standard": "Call for current hours and availability",
+    "emergency_available": false,
+    "emergency_note": "Emergency and storm response hours not published, call to check same-day availability"
   },
-  "years_in_business": null,
+  "years_in_business": 6,
   "license_number": "License available upon request",
-  "insurance_info": "Licensed and insured (self-reported by the business)",
+  "insurance_info": "Insurance information available upon request",
   "certifications": [],
   "services_offered": [
     {
       "name": "Tree Removal",
       "slug": "tree-removal",
-      "description": "When a tree has to come down, you want it gone without a scratch on your house, fence, or playset. Brandon drops trees clean, even in tight backyards boxed in by structures, and hauls away every branch so your yard looks better than before he showed up.",
-      "signs_you_need_it": "A tree is leaning toward your house or the street, has dead or peeling bark, hollow spots, or roots lifting the ground around it."
+      "description": "Whether it's one tree crowding your yard or several that need to come down, we take care of the whole job so you don't have to worry about it falling on your house, your fence, or your family.",
+      "signs_you_need_it": "A tree leaning toward your house, dead branches dropping in the yard, or a trunk that's hollow, cracked, or rotting at the base."
     },
     {
       "name": "Storm Damage & Emergency Tree Service",
       "slug": "storm-damage-emergency-tree-service",
-      "description": "A tree hanging over your roof or a leaner threatening the street isn't something you wait on. Brandon has shown up fast, including on a Sunday, to get a dangerous tree down before it caused real damage.",
-      "signs_you_need_it": "A tree cracked, split, or came down partially in a storm, or you've got a leaning tree that could fall on your house, car, or the road."
+      "description": "When a storm drops a tree or limb on your property, you need it handled fast and safely so your family and your home are out of danger, not sitting around waiting.",
+      "signs_you_need_it": "A tree or large limb down after a storm, a tree resting on your roof, power line, or car, or storm damage blocking your driveway."
     },
     {
       "name": "Tree Trimming & Pruning",
       "slug": "tree-trimming-pruning",
-      "description": "Overgrown limbs near your roofline or power lines are a problem waiting to happen. Trimming keeps large trees healthy and keeps branches away from your house, and customers have noted the cleanup afterward is just as good as the cut work itself.",
-      "signs_you_need_it": "Branches are scraping your roof or siding, blocking light, or hanging low enough to worry you in a windstorm."
+      "description": "Sometimes a tree doesn't need to come down, it just needs the right limbs taken off so it stays healthy and stops dropping branches near your house, driveway, or power lines.",
+      "signs_you_need_it": "Overgrown limbs hanging near your roof or power lines, branches that block light or paths, or a tree that looks lopsided or overcrowded."
     },
     {
-      "name": "Stump Grinding & Removal",
-      "slug": "stump-grinding-removal",
-      "description": "A leftover stump is a tripping hazard, a mower headache, and an eyesore in an otherwise clean yard. Grinding it out gets your yard back to flat, usable ground.",
-      "signs_you_need_it": "You've got a stump left behind from a removal, or an old stump that's sprouting, rotting, or in the way of mowing and landscaping."
+      "name": "Tree Cabling & Bracing",
+      "slug": "tree-cabling-bracing",
+      "description": "We support weak or splitting limbs with cabling and bracing so a tree you love doesn't have to come down, and doesn't become a hazard during the next storm.",
+      "signs_you_need_it": "A tree with a split trunk, a heavy limb that sags or cracks in wind, or multiple trunks growing from one base."
+    },
+    {
+      "name": "Disease & Insect Management",
+      "slug": "disease-insect-management",
+      "description": "We treat trees affected by disease or insect damage so you can catch problems early and protect the tree, and your property, before it becomes a removal situation.",
+      "signs_you_need_it": "Discolored or thinning leaves, peeling bark, visible insect holes, or a tree that seems to be declining year over year."
+    },
+    {
+      "name": "Tree Planting",
+      "slug": "tree-planting",
+      "description": "We help you plant new trees the right way so they take root and grow strong instead of struggling or dying within the first year.",
+      "signs_you_need_it": "You want new shade or landscaping trees but aren't sure how to plant them so they'll actually survive."
+    },
+    {
+      "name": "Firewood Sales",
+      "slug": "firewood-sales",
+      "description": "We sell oak firewood by the half cord or full cord, so you've got dependable, ready-to-burn wood without having to source and split it yourself.",
+      "signs_you_need_it": "You're stocking up for the woodstove or fire pit and want quality oak firewood without the hassle."
     }
   ],
   "unique_selling_points": [
-    "Family-owned and operated, when you call, you talk directly to the owner",
-    "Brandon is personally on site for every job, not just sending a crew",
-    "Free estimates on every job, no job too big or small",
-    "Upfront pricing so you know what you're paying before work starts",
-    "Fast response for urgent, dangerous tree situations"
+    "Locally owned and operated, serving the Ozark area and the greater 417 region",
+    "Handles jobs big or small, from a single yard tree to multiple trees at once",
+    "Oak firewood available by the half cord or full cord, straight from the same trusted crew",
+    "Fast response, with a stated response time of about 10 minutes on Yelp",
+    "Accepts Venmo, PayPal, and Cash App for easy, flexible payment",
+    "ASL proficient for accessible communication with all customers"
   ],
-  "reviews": [
-    {
-      "reviewer_name": "Christina L.",
-      "rating": 5,
-      "quote": "Brandon did a great job on my house project. We had a tree in the backyard that was surrounded by the house, a large playset and a chain link fence. He dropped the tree with zero damage. The other work was executed professionally and the clean up was immaculate. I would highly recommend them!"
-    },
-    {
-      "reviewer_name": "Verified Customer",
-      "rating": 5,
-      "quote": "Did a great job and was real nice."
-    }
-  ],
-  "business_story": "Brandon's Tree Service is a family-owned and operated business based in Ozark, MO, serving homeowners and businesses across the Springfield metro area. Brandon isn't just the owner, he's the one on site running the job, so when you call, you're talking to the person who's actually going to be up in the tree or on the ground working it. The business handles everything from trimming to full removals to stump grinding, and offers free estimates because, as Brandon puts it, no job is too big or too small to call about.",
+  "reviews": [],
+  "business_story": "Oneys Tree Removal and Firewood Services started in 2019 as a locally owned operation right here in Ozark, Missouri. Owner Jim O. built the business around a simple idea: take care of whatever a homeowner's trees need, whether that's removing a single tree, clearing several at once, trimming back limbs, or keeping a tree healthy instead of cutting it down. Along the way, the business also started selling oak firewood by the half cord or full cord, so neighbors in the 417 have one local crew they can call for both.",
   "social_links": {
     "facebook": "",
     "google_business_profile": ""

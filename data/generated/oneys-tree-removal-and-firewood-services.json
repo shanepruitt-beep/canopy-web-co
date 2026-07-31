@@ -1,0 +1,82 @@
+{
+  "business_name": "Oneys Tree Removal and Firewood Services",
+  "tagline": "All Your Tree Needs, Handled Right Here in the 417",
+  "phone": "(417) 425-6351",
+  "phone_href": "+14174256351",
+  "email": "",
+  "address": {
+    "city": "Ozark",
+    "state": "MO",
+    "service_area": [
+      "Ozark"
+    ]
+  },
+  "hours": {
+    "standard": "Call for current hours and availability",
+    "emergency_available": false,
+    "emergency_note": "Emergency and storm response hours not published, call to check same-day availability"
+  },
+  "years_in_business": 6,
+  "license_number": "License available upon request",
+  "insurance_info": "Insurance information available upon request",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "Whether it's one tree crowding your yard or several that need to come down, we take care of the whole job so you don't have to worry about it falling on your house, your fence, or your family.",
+      "signs_you_need_it": "A tree leaning toward your house, dead branches dropping in the yard, or a trunk that's hollow, cracked, or rotting at the base."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "When a storm drops a tree or limb on your property, you need it handled fast and safely so your family and your home are out of danger, not sitting around waiting.",
+      "signs_you_need_it": "A tree or large limb down after a storm, a tree resting on your roof, power line, or car, or storm damage blocking your driveway."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Sometimes a tree doesn't need to come down, it just needs the right limbs taken off so it stays healthy and stops dropping branches near your house, driveway, or power lines.",
+      "signs_you_need_it": "Overgrown limbs hanging near your roof or power lines, branches that block light or paths, or a tree that looks lopsided or overcrowded."
+    },
+    {
+      "name": "Tree Cabling & Bracing",
+      "slug": "tree-cabling-bracing",
+      "description": "We support weak or splitting limbs with cabling and bracing so a tree you love doesn't have to come down, and doesn't become a hazard during the next storm.",
+      "signs_you_need_it": "A tree with a split trunk, a heavy limb that sags or cracks in wind, or multiple trunks growing from one base."
+    },
+    {
+      "name": "Disease & Insect Management",
+      "slug": "disease-insect-management",
+      "description": "We treat trees affected by disease or insect damage so you can catch problems early and protect the tree, and your property, before it becomes a removal situation.",
+      "signs_you_need_it": "Discolored or thinning leaves, peeling bark, visible insect holes, or a tree that seems to be declining year over year."
+    },
+    {
+      "name": "Tree Planting",
+      "slug": "tree-planting",
+      "description": "We help you plant new trees the right way so they take root and grow strong instead of struggling or dying within the first year.",
+      "signs_you_need_it": "You want new shade or landscaping trees but aren't sure how to plant them so they'll actually survive."
+    },
+    {
+      "name": "Firewood Sales",
+      "slug": "firewood-sales",
+      "description": "We sell oak firewood by the half cord or full cord, so you've got dependable, ready-to-burn wood without having to source and split it yourself.",
+      "signs_you_need_it": "You're stocking up for the woodstove or fire pit and want quality oak firewood without the hassle."
+    }
+  ],
+  "unique_selling_points": [
+    "Locally owned and operated, serving the Ozark area and the greater 417 region",
+    "Handles jobs big or small, from a single yard tree to multiple trees at once",
+    "Oak firewood available by the half cord or full cord, straight from the same trusted crew",
+    "Fast response, with a stated response time of about 10 minutes on Yelp",
+    "Accepts Venmo, PayPal, and Cash App for easy, flexible payment",
+    "ASL proficient for accessible communication with all customers"
+  ],
+  "reviews": [],
+  "business_story": "Oneys Tree Removal and Firewood Services started in 2019 as a locally owned operation right here in Ozark, Missouri. Owner Jim O. built the business around a simple idea: take care of whatever a homeowner's trees need, whether that's removing a single tree, clearing several at once, trimming back limbs, or keeping a tree healthy instead of cutting it down. Along the way, the business also started selling oak firewood by the half cord or full cord, so neighbors in the 417 have one local crew they can call for both.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

@@ -1,0 +1,79 @@
+{
+  "business_name": "Nixdorf Tree Service",
+  "tagline": "Springfield's trusted tree crew, doing right by your property and cleaning up after ourselves.",
+  "phone": "(417) 886-8420",
+  "phone_href": "+14178868420",
+  "email": "randynixdorf@yahoo.com",
+  "address": {
+    "city": "Springfield",
+    "state": "MO",
+    "service_area": [
+      "Springfield",
+      "Ozark",
+      "Nixa"
+    ]
+  },
+  "hours": {
+    "standard": "Mon-Fri 8:00 AM - 6:00 PM, weekend appointments available",
+    "emergency_available": true,
+    "emergency_note": "24-hour emergency storm damage cleanup"
+  },
+  "years_in_business": null,
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured for your protection",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "We take down trees that have become a hazard or are just in the wrong place, without tearing up your yard in the process.",
+      "signs_you_need_it": "A tree is leaning, hollow, dead, or growing too close to your house, driveway, or power lines."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "When a storm drops a tree or limb on your property, we come out and clear it fast so your family and home are safe again. Available 24 hours a day.",
+      "signs_you_need_it": "A tree or branch has fallen on your house, car, fence, or yard, or is blocking your driveway after a storm."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "We cut back limbs that are crowding your roof, siding, power lines, or view, and remove dead or diseased wood before it becomes a bigger problem.",
+      "signs_you_need_it": "Branches are scraping your roof or windows, blocking your satellite or view, or you notice dead, rubbing, or diseased limbs."
+    },
+    {
+      "name": "Lot Clearing",
+      "slug": "lot-clearing",
+      "description": "We clear trees, brush, and shrubs off residential and commercial lots and grade the ground so it's ready for building.",
+      "signs_you_need_it": "You're starting a construction project or just need an overgrown lot opened up and leveled."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "We grind down leftover stumps so they're not a tripping hazard or an eyesore in your yard.",
+      "signs_you_need_it": "An old stump is in the way of mowing, landscaping, or just bothering you every time you look at it."
+    },
+    {
+      "name": "Bucket Truck & Arborist Services",
+      "slug": "bucket-truck-arborist-services",
+      "description": "For tall or hard-to-reach trees, our bucket truck gets the job done safely without unnecessary climbing risk, backed by real tree knowledge.",
+      "signs_you_need_it": "You have a tall tree near power lines or structures that needs careful, professional handling."
+    }
+  ],
+  "unique_selling_points": [
+    "Handles large, complex jobs like removing huge oak trees and trimming near delicate water gardens",
+    "Known for excellent cleanup, leaving your property in pristine condition when the job is done",
+    "Recognized by neighbors for reasonable, fair pricing",
+    "Named a Nextdoor Neighborhood Favorite in 2023",
+    "Free estimates and consultations before any work starts",
+    "Licensed and insured for your protection",
+    "24-hour emergency storm damage response"
+  ],
+  "reviews": [],
+  "business_story": "Nixdorf Tree Service has been cutting, trimming, and clearing trees around Springfield for decades. Randy and his crew, including Matt, handle everything from a single apple tree that needs to come out to storm cleanup after a bad night of wind. Neighbors around Springfield have come to know the crew for showing up, doing the work right, charging a fair price, and leaving the yard cleaner than they found it. Word of mouth is how most people find us, and that's exactly how we like to keep it.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

@@ -6,7 +6,7 @@ import { recordEvent, getLead, getPipeline } from '../crm/crm.mjs';
 
 const QUEUE_PATH = 'data/prospecting/city-queue.json';
 const STATE_PATH = 'data/prospecting/queue-state.json';
-const CITIES_PER_RUN = 2;
+const CITIES_PER_RUN = 1;
 const MAX_NEW_BUSINESSES_PER_RUN = 8; // keeps each day's output reviewable in one sitting
 
 function loadState() {

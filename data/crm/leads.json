@@ -80,12 +80,34 @@
       {
         "stage": "prospected",
         "at": "2026-07-30T19:42:26.920Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T22:17:37.542Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T22:18:15.173Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T22:18:16.235Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T22:18:27.600Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T22:18:33.327Z"
       }
     ],
     "business_name": "Oneys Tree Removal and Firewood Services",
     "city": "Ozark",
     "state": "MO",
-    "status": "prospected"
+    "status": "outreach_drafted",
+    "phone": "(417) 425-6351",
+    "live_url": "https://7ee2b0d2.oneys-tree-removal-and-firewood-services.pages.dev"
   },
   "brandon-s-tree-service": {
     "slug": "brandon-s-tree-service",
@@ -123,12 +145,30 @@
       {
         "stage": "researched",
         "at": "2026-07-31T21:57:36.720Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T21:58:20.170Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T21:58:21.334Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T21:58:30.356Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T21:58:40.530Z"
       }
     ],
     "business_name": "Twilight Tree and Landscapes",
     "city": "Ozark",
     "state": "MO",
-    "status": "researched"
+    "status": "outreach_drafted",
+    "phone": "(417) 319-4819",
+    "live_url": "https://88b76ca4.twilight-tree-and-landscapes.pages.dev"
   },
   "aaron-s-tree-trimming-service": {
     "slug": "aaron-s-tree-trimming-service",
@@ -136,12 +176,34 @@
       {
         "stage": "prospected",
         "at": "2026-07-30T19:42:26.930Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T22:01:20.307Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T22:01:52.250Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T22:01:53.350Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T22:02:04.621Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T22:02:11.143Z"
       }
     ],
     "business_name": "Aaron's Tree Trimming Service",
     "city": "Ozark",
     "state": "MO",
-    "status": "prospected"
+    "status": "outreach_drafted",
+    "phone": "(417) 294-2444",
+    "live_url": "https://6323ff73.aaron-s-tree-trimming-service.pages.dev"
   },
   "nixdorf-tree-service": {
     "slug": "nixdorf-tree-service",
@@ -149,12 +211,34 @@
       {
         "stage": "prospected",
         "at": "2026-07-30T19:42:26.930Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T22:11:58.747Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T22:12:24.084Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T22:12:25.227Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T22:12:34.798Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T22:12:42.937Z"
       }
     ],
     "business_name": "Nixdorf Tree Service",
-    "city": "Ozark",
+    "city": "Springfield",
     "state": "MO",
-    "status": "prospected"
+    "status": "outreach_drafted",
+    "phone": "(417) 886-8420",
+    "live_url": "https://22c64807.nixdorf-tree-service.pages.dev"
   },
   "hawkins-tree-service-llc": {
     "slug": "hawkins-tree-service-llc",

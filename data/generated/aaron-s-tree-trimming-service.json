@@ -1,0 +1,73 @@
+{
+  "business_name": "Aaron's Tree Trimming Service",
+  "tagline": "Ozark's Go-To Team for Tree Trimming and Removal Done Right",
+  "phone": "(417) 294-2444",
+  "phone_href": "+14172942444",
+  "email": "",
+  "address": {
+    "city": "Ozark",
+    "state": "MO",
+    "service_area": [
+      "Ozark",
+      "Fremont Hills",
+      "Sparta",
+      "Linden",
+      "Highlandville",
+      "Chadwick"
+    ]
+  },
+  "hours": {
+    "standard": "Call for current hours and scheduling",
+    "emergency_available": false,
+    "emergency_note": "Emergency response availability not confirmed, call to ask about storm damage scheduling"
+  },
+  "years_in_business": null,
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "When a tree is dead, leaning, or too close to your house, you need it down safely without damage to your roof, fence, or driveway. We handle full tree removal so you don't have to worry about it coming down on its own terms.",
+      "signs_you_need_it": "A tree that's leaning more than it used to, has dead branches throughout the canopy, or has visible rot near the base."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "A storm can drop a tree or a limb on your property in seconds. We clear downed trees and damaged limbs so your yard, driveway, and home are safe and usable again.",
+      "signs_you_need_it": "A tree or large limb is down on your property, blocking a driveway, resting on a structure, or hanging precariously after high winds."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Overgrown branches can scrape your roof, block power lines, or drop limbs without warning. Regular trimming keeps your trees healthy and keeps your property safe from falling branches.",
+      "signs_you_need_it": "Branches hanging over your roof or power lines, a canopy that looks lopsided or overly thick, or limbs that rub against your house in the wind."
+    },
+    {
+      "name": "Tree Health & Disease Management",
+      "slug": "tree-health-disease-management",
+      "description": "A sick or insect-infested tree can go from a small problem to a safety hazard fast. We check for disease and insect damage and treat or cable/brace trees that need extra support to stay standing.",
+      "signs_you_need_it": "Discolored or dropping leaves out of season, visible insect activity, splitting bark, or a trunk that looks structurally weak."
+    },
+    {
+      "name": "Land Clearing & Yard Cleanup",
+      "slug": "land-clearing-yard-cleanup",
+      "description": "Brush, fallen leaves, and overgrown yard debris pile up fast and make your property look neglected. We clear brush, remove leaves, and clean up yards so your property looks cared for again.",
+      "signs_you_need_it": "Thick brush taking over open areas, piles of leaves or yard debris that have built up over a season, or land you want cleared for a new project."
+    }
+  ],
+  "unique_selling_points": [
+    "Local Ozark, MO business serving Ozark, Fremont Hills, Sparta, Linden, Highlandville, and Chadwick",
+    "High quality work at affordable prices",
+    "5.0 rating on Yelp from customers who've used the service",
+    "Handles everything from routine trimming to full tree removal and yard cleanup"
+  ],
+  "reviews": [],
+  "business_story": "Aaron's Tree Trimming Service works out of Ozark, Missouri, taking care of trees for neighbors throughout the area, from Fremont Hills to Sparta to Highlandville. The job is straightforward: trim what needs trimming, take down what needs to come down, and clear away the brush and mess so a property looks the way it should. It's about doing solid work at a fair price for the people who live here.",
+  "social_links": {
+    "facebook": "https://facebook.com/aaronstreeservice1/",
+    "google_business_profile": ""
+  },
+  "logo": null
+}
