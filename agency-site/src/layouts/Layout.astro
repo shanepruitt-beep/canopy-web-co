@@ -1,0 +1,117 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const nav = [
+  { href: '/', label: 'Home' },
+  { href: '/how-it-works', label: 'How It Works' },
+  { href: '/work', label: 'Work' },
+  { href: '/pricing', label: 'Pricing' },
+  { href: '/about', label: 'About' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title} | Canopy Web Co.</title>
+    <meta name="description" content={description} />
+    <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+  </head>
+  <body class="min-h-screen flex flex-col bg-[#160e0c] text-stone-100 font-[var(--font-display)]">
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-[#160e0c]/90 backdrop-blur">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2 text-lg font-bold tracking-tight text-white">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C7 2 4 6 4 10c0 2.5 1.3 4.3 3 5.4V22h2v-5.6c0.9 0.3 1.9 0.5 3 0.5s2.1-0.2 3-0.5V22h2v-6.6c1.7-1.1 3-2.9 3-5.4 0-4-3-8-8-8z" fill="#c1443a"/>
+          </svg>
+          Canopy Web Co.
+        </a>
+        <nav class="hidden sm:flex gap-7 text-sm font-medium text-stone-300">
+          {nav.map((item) => (
+            <a href={item.href} class="hover:text-[#c1443a] transition-colors">
+              {item.label}
+            </a>
+          ))}
+        </nav>
+        <a
+          href="/contact"
+          class="bg-[#c1443a] hover:bg-[#d3594e] text-white text-sm font-semibold px-4 py-2 rounded-full transition-colors"
+        >
+          Get a Free Site
+        </a>
+      </div>
+      <nav class="sm:hidden flex justify-around border-t border-white/10 text-xs font-medium py-2 text-stone-300">
+        {nav.map((item) => (
+          <a href={item.href} class="hover:text-[#c1443a] transition-colors">
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="bg-[#0f0906] text-stone-400 text-sm border-t border-white/5">
+      <div class="max-w-6xl mx-auto px-6 py-12 grid gap-8 sm:grid-cols-3">
+        <div>
+          <p class="text-white font-bold text-lg mb-2">Canopy Web Co.</p>
+          <p>We build small businesses a real website before they ever hear from us. No cost, no obligation, just something real to look at.</p>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-2">Explore</p>
+          <ul class="space-y-1">
+            <li><a href="/how-it-works" class="hover:text-[#c1443a] transition-colors">How It Works</a></li>
+            <li><a href="/work" class="hover:text-[#c1443a] transition-colors">Our Work</a></li>
+            <li><a href="/pricing" class="hover:text-[#c1443a] transition-colors">Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-white font-semibold mb-2">Get In Touch</p>
+          <p><a href="/contact" class="hover:text-[#c1443a] transition-colors">Request a free site</a></p>
+        </div>
+      </div>
+      <div class="border-t border-white/5 text-center py-4 text-xs text-stone-500">
+        &copy; {new Date().getFullYear()} Canopy Web Co. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      const revealEls = document.querySelectorAll('.reveal');
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          }
+        },
+        { threshold: 0.05, rootMargin: '0px 0px -10% 0px' },
+      );
+      revealEls.forEach((el) => observer.observe(el));
+
+      // Safety net: the observer can miss elements on very fast scrolls, background
+      // tabs, or odd browser states. Anything already on screen (or scrolled past)
+      // after a short delay gets revealed directly instead of staying invisible.
+      setTimeout(() => {
+        revealEls.forEach((el) => {
+          if (el.getBoundingClientRect().top < window.innerHeight) {
+            el.classList.add('is-visible');
+          }
+        });
+      }, 800);
+    </script>
+  </body>
+</html>

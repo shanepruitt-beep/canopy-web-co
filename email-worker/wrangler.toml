@@ -1,0 +1,7 @@
+name = "canopy-web-co-replies"
+compatibility_date = "2026-07-31"
+main = "src/index.js"
+
+[[kv_namespaces]]
+binding = "REPLIES"
+id = "c3975ee9562a4669bd1d9f0c5ce81fc6"

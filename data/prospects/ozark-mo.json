@@ -1,0 +1,178 @@
+[
+  {
+    "business_name": "Oneys Tree Removal and Firewood Services",
+    "location_hint": "Ozark, MO (listed in Yelp results for Ozark 65721)",
+    "has_website": false,
+    "website_notes": "Only appears bundled in a Yelp aggregate search listing for Ozark, MO tree services; no independent business website surfaced in search results.",
+    "is_good_prospect": true,
+    "reason": "Small owner-type operation (tree removal + firewood) with no standalone website found, only a Yelp directory presence — strong cold outreach target."
+  },
+  {
+    "business_name": "Brandon's Tree Service",
+    "location_hint": "Ozark, MO (listed in Yelp results for Ozark 65721)",
+    "has_website": false,
+    "website_notes": "Only appears in the Yelp 'Best Tree Services near Ozark, MO' aggregate list; no separate website found.",
+    "is_good_prospect": true,
+    "reason": "Name suggests small independent operator; no website found beyond a directory listing."
+  },
+  {
+    "business_name": "Twilight Tree and Landscapes",
+    "location_hint": "Ozark, MO (listed in Yelp results for Ozark 65721)",
+    "has_website": false,
+    "website_notes": "Only appears in the Yelp aggregate listing for Ozark, MO tree services; no independent site found.",
+    "is_good_prospect": true,
+    "reason": "Small local-sounding business with no website found other than a directory mention."
+  },
+  {
+    "business_name": "Aaron's Tree Trimming Service",
+    "location_hint": "Ozark, MO (listed in Yelp results for Ozark 65721)",
+    "has_website": false,
+    "website_notes": "Only appears in Yelp's aggregate list for Ozark, MO; no standalone website found.",
+    "is_good_prospect": true,
+    "reason": "Small, likely owner-operator business with no discoverable website — good prospect."
+  },
+  {
+    "business_name": "Nixdorf Tree Service",
+    "location_hint": "Ozark, MO area (mentioned in a Yelp customer review)",
+    "has_website": false,
+    "website_notes": "Only surfaced as a name inside a customer review on Yelp ('NIXDORF TREE SERVICE... GREAT SERVICE'); no listing or website of its own found.",
+    "is_good_prospect": true,
+    "reason": "Appears to be a very small/informal operation with no web presence found at all."
+  },
+  {
+    "business_name": "Hawkins Tree Service LLC",
+    "location_hint": "Ozark, MO area",
+    "has_website": false,
+    "website_notes": "Found only via an Angi ('Top 10 Best Tree service pros in Ozark, MO') listing snippet; no independent website found.",
+    "is_good_prospect": true,
+    "reason": "Small LLC with only a directory presence on Angi, no evidence of its own website."
+  },
+  {
+    "business_name": "The Canopy Man, LLC (Canopy Tree Service LLC)",
+    "location_hint": "Springfield/Ozark, MO surrounding area",
+    "has_website": false,
+    "website_notes": "Found via Angi listing describing it as a full-service residential tree company in business since 2015; no independent company website appeared in search results.",
+    "is_good_prospect": true,
+    "reason": "Small, established local operator visible only through Angi — no confirmed website makes this a solid prospect."
+  },
+  {
+    "business_name": "Ozark Valley Earthworks",
+    "location_hint": "Ozark, MO",
+    "has_website": false,
+    "website_notes": "Found only as a featured pro inside a HomeAdvisor directory page for Ozark, MO tree services; no independent website found.",
+    "is_good_prospect": true,
+    "reason": "Small operation with only a HomeAdvisor profile found, no own website — good outreach target."
+  },
+  {
+    "business_name": "Eco Sweep LLC",
+    "location_hint": "Ozark, MO",
+    "has_website": false,
+    "website_notes": "Described as 'family owned and operated' inside a HomeAdvisor listing for Ozark, MO tree services; no independent website found in search.",
+    "is_good_prospect": true,
+    "reason": "Small family-run business with no discoverable website beyond a HomeAdvisor profile — strong prospect."
+  },
+  {
+    "business_name": "Ozark Tree and Landscape",
+    "location_hint": "Barnett, MO (also mentions serving Lake Ozark area) — appeared in 'Ozark MO' tree service search results",
+    "has_website": false,
+    "website_notes": "Only has a Facebook business page (facebook.com/ozarktrees) listing an address in Barnett, MO; no independent website found. Note: Barnett is not the same town as Ozark, MO (near Springfield), so geographic match to the target city is uncertain.",
+    "is_good_prospect": true,
+    "reason": "Facebook-only presence, classic weak/no-website small operator, though its actual service area relative to Ozark, MO proper is unclear."
+  },
+  {
+    "business_name": "Premier Mowing & Tree Service",
+    "location_hint": "Ozark, MO",
+    "has_website": true,
+    "website_notes": "Has both a Facebook page (141 likes, facebook.com/premiermowing) and its own website (premiermowing.com/tree-services) combining mowing and tree work; the site copy reads as fairly generic/templated, and Facebook seems to be their more active presence. Could not fully assess design quality.",
+    "is_good_prospect": true,
+    "reason": "Small combined mowing/tree operation whose own site appears basic and secondary to their Facebook page — likely a weak web presence worth targeting, though this should be visually confirmed."
+  },
+  {
+    "business_name": "ArborWrx Tree Care (ArborWrx Professional Tree Care)",
+    "location_hint": "Ozark, MO (also serves Springfield)",
+    "has_website": true,
+    "website_notes": "Has a full multi-page professional website (arborwrxtree.com) covering services like tree removal, trimming, and a dedicated storm cleanup page, plus a solid Yelp profile with certified arborist credentials.",
+    "is_good_prospect": false,
+    "reason": "Already has a real, built-out, professional-looking website — not a fit for this pitch."
+  },
+  {
+    "business_name": "Trufast Tree Service",
+    "location_hint": "Ozark, MO and surrounding Southwest Missouri",
+    "has_website": true,
+    "website_notes": "Has its own website (trufasttreeservice.com) with dedicated location landing pages (e.g., /ozark-tree-trimming/) and detailed service content, suggesting a larger regional operation rather than a tiny local outfit.",
+    "is_good_prospect": false,
+    "reason": "Established real website with SEO-optimized multi-city pages; appears to be a larger regional company, not an ideal cold-outreach target."
+  },
+  {
+    "business_name": "All About Trees",
+    "location_hint": "Ozark, MO and surrounding area",
+    "has_website": true,
+    "website_notes": "Own website (allabouttrees.com) with a dedicated Ozark, MO service-area page, ISA-certified arborist branding, and professional content across multiple towns.",
+    "is_good_prospect": false,
+    "reason": "Solid, modern, multi-location website already in place — not a good prospect."
+  },
+  {
+    "business_name": "Ozark Mountain Logging",
+    "location_hint": "Springfield/Ozark, MO and Southwest Missouri",
+    "has_website": true,
+    "website_notes": "Own website (ozarkmountainlogging.com) with multiple service pages for tree removal, tree service, and logging across many towns (Springfield, Willard, Ozark, Nixa, Bolivar, Branson/Table Rock area).",
+    "is_good_prospect": false,
+    "reason": "Real, developed website already covering a wide regional service area — larger operation, not a great fit."
+  },
+  {
+    "business_name": "Anderson Tree & Turf",
+    "location_hint": "Ozark, MO and beyond",
+    "has_website": true,
+    "website_notes": "Own website (andersontreeandturf.com) with dedicated tree-trimming service page and professional copy.",
+    "is_good_prospect": false,
+    "reason": "Already has its own real website with professional content."
+  },
+  {
+    "business_name": "The Tree Doctor LLC",
+    "location_hint": "Ozark, MO (Christian County)",
+    "has_website": true,
+    "website_notes": "Own website (thetreedoctorllc.com) with an Ozark, MO-specific service page, ISA-certified arborist details, and localized content about permitting in the City of Ozark.",
+    "is_good_prospect": false,
+    "reason": "Has a real, locally-tailored, professional website already."
+  },
+  {
+    "business_name": "Springfield Tree Removal (T&F Tree Service)",
+    "location_hint": "Springfield/Ozark, MO area",
+    "has_website": true,
+    "website_notes": "Own website (springfieldtreeremoval.com) with a dedicated Ozark, MO landing page and mentions of 16 years of experience, 24/7 storm response.",
+    "is_good_prospect": false,
+    "reason": "Has an established website with location-specific landing pages; appears to be a real, maintained web presence."
+  },
+  {
+    "business_name": "Springfield Tree Trimming and Removal",
+    "location_hint": "Springfield/Ozark, MO area",
+    "has_website": true,
+    "website_notes": "Own website (springfieldtreetrimmingandremoval.com) with a dedicated Ozark, MO service-area page and customer reviews featured.",
+    "is_good_prospect": false,
+    "reason": "Real, functioning website with localized content already in place."
+  },
+  {
+    "business_name": "Monster Tree Service of Springfield and Branson",
+    "location_hint": "Springfield/Branson/Ozark, MO area",
+    "has_website": true,
+    "website_notes": "National franchise with a professional corporate website (monstertreeservice.com) including an Ozark, MO area-served page.",
+    "is_good_prospect": false,
+    "reason": "Large national franchise with a polished corporate website — explicitly the type of target to avoid (chain, already has marketing)."
+  },
+  {
+    "business_name": "Ozarks Certified Arborist LLC",
+    "location_hint": "Springfield, MO (serving the broader Ozarks region)",
+    "has_website": true,
+    "website_notes": "Established in 1999 per its Yelp profile, offering forestry consulting and tree services; only a Yelp business profile was found in search, its own website (if any) did not appear in results.",
+    "is_good_prospect": false,
+    "reason": "Long-established, credentialed company (25+ years) that likely already has adequate marketing/reputation, even though a website wasn't directly confirmed; lower priority as a cold-outreach target given its maturity and specialization."
+  },
+  {
+    "business_name": "County Line Tree Farm (Countyline Tree Service)",
+    "location_hint": "Listed as serving Ozark, MO",
+    "has_website": true,
+    "website_notes": "Has a website (countylinetreefarm.com/mo/ozark) but it lists a (830) area code phone number, which is a Texas area code, suggesting this may be a multi-city lead-generation/franchise network site rather than a genuine local independent business.",
+    "is_good_prospect": false,
+    "reason": "Appears to be a franchise or lead-gen operation with templated city landing pages rather than a real independent local business — not a good fit and its legitimacy as a local operator could not be verified."
+  }
+]

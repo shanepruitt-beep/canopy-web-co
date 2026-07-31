@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web-development-agency",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 4321
+    },
+    {
+      "name": "canopy-web-co",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "agency-site", "run", "dev", "--", "--port", "4322"],
+      "port": 4322
+    }
+  ]
+}

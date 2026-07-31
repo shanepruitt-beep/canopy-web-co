@@ -1,0 +1,69 @@
+{
+  "business_name": "Premier Mowing & Tree Service",
+  "tagline": "Ozark's go-to for tree work and yard care, no job too big or too small",
+  "phone": "(417) 849-1166",
+  "phone_href": "+14178491166",
+  "email": "",
+  "address": {
+    "city": "Ozark",
+    "state": "MO",
+    "service_area": [
+      "Ozark",
+      "Springfield"
+    ]
+  },
+  "hours": {
+    "standard": "Call for scheduling and availability",
+    "emergency_available": false,
+    "emergency_note": "We don't run a 24/7 emergency crew, but call us and we'll get your storm damage cleanup scheduled as fast as we can."
+  },
+  "years_in_business": 16,
+  "license_number": "License available upon request",
+  "insurance_info": "Insurance details self-reported; ask us for current documentation",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "We take down trees that are dead, damaged, or just in the wrong spot, clearing them safely so your yard and home stay protected.",
+      "signs_you_need_it": "A tree is leaning, hollow, dropping large limbs, or growing too close to your house or power lines."
+    },
+    {
+      "name": "Storm Damage Tree Removal",
+      "slug": "storm-damage-tree-removal",
+      "description": "After a storm rolls through, we clear downed limbs and damaged trees so you can get your property back to normal without the guesswork.",
+      "signs_you_need_it": "A tree or large limb came down on or near your house, fence, or driveway after a storm."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Regular trimming keeps your trees healthy and keeps weak limbs from becoming a hazard hanging over your roof or driveway.",
+      "signs_you_need_it": "Branches are hanging over your roof, growing into power lines, or the tree looks overgrown and unbalanced."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "We grind down leftover stumps so you get your yard space back and stop tripping over roots or mowing around them.",
+      "signs_you_need_it": "An old stump is taking up yard space, sprouting new shoots, or making it hard to mow."
+    },
+    {
+      "name": "Land Clearing & Yard Cleanup",
+      "slug": "land-clearing-yard-cleanup",
+      "description": "From spring and fall cleanups to clearing overgrown areas, we haul off the brush and debris so your property looks cared for again.",
+      "signs_you_need_it": "Your yard is covered in fallen branches, overgrown brush, or debris piling up after a season of neglect."
+    }
+  ],
+  "unique_selling_points": [
+    "Family-run since 2009, started by a single father who needed flexible hours and turned it into a full tree and yard care business",
+    "Free project estimates, no surprise costs before you agree to the work",
+    "We accept credit cards and even cryptocurrency for payment",
+    "No job is too big or too small, from a single stump to full tree removal"
+  ],
+  "reviews": [],
+  "business_story": "Premier Mowing & Tree Service got its start because the owner, Dan, needed flexible hours as a single father and began mowing yards to make it work. What started as basic yard maintenance grew into a genuine love for the work, and over time that grew into tree service too. Based in Ozark, MO since 2009, we still run the business the same way it started: show up, do the work right, and treat every yard like it matters, whether it's a quick trim or a tree removal after a storm.",
+  "social_links": {
+    "facebook": "facebook.com/premiermowing",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

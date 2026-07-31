@@ -1,0 +1,347 @@
+{
+  "hardin-brothers-tree-storm": {
+    "slug": "hardin-brothers-tree-storm",
+    "history": [
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-30T19:16:03.857Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-30T19:16:08.770Z"
+      },
+      {
+        "stage": "onboarded",
+        "at": "2026-07-31T05:54:00.459Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T16:05:09.715Z"
+      },
+      {
+        "stage": "onboarded",
+        "at": "2026-07-31T16:27:13.599Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T17:12:43.946Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T17:12:56.258Z"
+      },
+      {
+        "stage": "onboarded",
+        "at": "2026-07-31T17:13:10.408Z"
+      }
+    ],
+    "business_name": "Hardin Brothers Tree & Storm",
+    "status": "onboarded",
+    "phone": "(417) 555-0188",
+    "city": "Springfield",
+    "state": "MO",
+    "live_url": "https://7f780ddc.hardin-brothers-tree-storm.pages.dev",
+    "preview_url": "https://7f780ddc.hardin-brothers-tree-storm.pages.dev"
+  },
+  "somo-tree-service": {
+    "slug": "somo-tree-service",
+    "history": [
+      {
+        "stage": "researched",
+        "at": "2026-07-30T19:24:55.733Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-30T19:25:29.649Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T21:09:22.783Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T21:09:32.432Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T21:09:38.211Z"
+      }
+    ],
+    "business_name": "SOMO Tree Service",
+    "status": "outreach_drafted",
+    "phone": "(417) 416-4514",
+    "city": "Ozark",
+    "state": "MO",
+    "live_url": "https://021cc466.somo-tree-service.pages.dev"
+  },
+  "oneys-tree-removal-and-firewood-services": {
+    "slug": "oneys-tree-removal-and-firewood-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.920Z"
+      }
+    ],
+    "business_name": "Oneys Tree Removal and Firewood Services",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "prospected"
+  },
+  "brandon-s-tree-service": {
+    "slug": "brandon-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.930Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T21:54:31.377Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T21:55:06.988Z"
+      },
+      {
+        "stage": "proofread_failed",
+        "at": "2026-07-31T21:55:08.107Z"
+      }
+    ],
+    "business_name": "Brandon's Tree Service",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "proofread_failed",
+    "phone": "(417) 844-5307"
+  },
+  "twilight-tree-and-landscapes": {
+    "slug": "twilight-tree-and-landscapes",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.930Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T21:57:36.720Z"
+      }
+    ],
+    "business_name": "Twilight Tree and Landscapes",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "researched"
+  },
+  "aaron-s-tree-trimming-service": {
+    "slug": "aaron-s-tree-trimming-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.930Z"
+      }
+    ],
+    "business_name": "Aaron's Tree Trimming Service",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "prospected"
+  },
+  "nixdorf-tree-service": {
+    "slug": "nixdorf-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.930Z"
+      }
+    ],
+    "business_name": "Nixdorf Tree Service",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "prospected"
+  },
+  "hawkins-tree-service-llc": {
+    "slug": "hawkins-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.931Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T21:28:21.805Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T21:28:38.726Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T21:28:39.955Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T21:28:49.911Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T21:28:56.350Z"
+      }
+    ],
+    "business_name": "Hawkins Tree Service LLC",
+    "city": "Republic",
+    "state": "MO",
+    "status": "outreach_drafted",
+    "phone": "(417) 342-3738",
+    "live_url": "https://1e19ee85.hawkins-tree-service-llc.pages.dev"
+  },
+  "the-canopy-man-llc-canopy-tree-service-llc": {
+    "slug": "the-canopy-man-llc-canopy-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.931Z"
+      }
+    ],
+    "business_name": "The Canopy Man, LLC (Canopy Tree Service LLC)",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "prospected"
+  },
+  "ozark-valley-earthworks": {
+    "slug": "ozark-valley-earthworks",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.931Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T21:33:48.004Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T21:34:30.371Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T21:34:31.544Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T21:34:40.810Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T21:34:46.353Z"
+      }
+    ],
+    "business_name": "Ozark Valley Earthworks, Inc.",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "outreach_drafted",
+    "phone": "Not publicly listed",
+    "live_url": "https://3b133372.ozark-valley-earthworks.pages.dev"
+  },
+  "eco-sweep-llc": {
+    "slug": "eco-sweep-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.931Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T21:38:35.918Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T21:39:01.656Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T21:39:02.871Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T21:39:18.210Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T21:39:25.664Z"
+      }
+    ],
+    "business_name": "Eco Sweep LLC",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "outreach_drafted",
+    "phone": "",
+    "live_url": "https://06688472.eco-sweep-llc.pages.dev"
+  },
+  "ozark-tree-and-landscape": {
+    "slug": "ozark-tree-and-landscape",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.931Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T21:44:07.423Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T21:44:43.687Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T21:44:44.724Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T21:44:56.327Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T21:45:07.325Z"
+      }
+    ],
+    "business_name": "Ozark Tree and Landscape",
+    "city": "Barnett",
+    "state": "MO",
+    "status": "outreach_drafted",
+    "phone": "(573) 280-3276",
+    "live_url": "https://b9aeb221.ozark-tree-and-landscape.pages.dev"
+  },
+  "premier-mowing-tree-service": {
+    "slug": "premier-mowing-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-07-30T19:42:26.932Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-07-31T21:13:14.407Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-07-31T21:13:50.404Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-07-31T21:13:51.612Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-07-31T21:14:02.999Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-07-31T21:14:08.978Z"
+      }
+    ],
+    "business_name": "Premier Mowing & Tree Service",
+    "city": "Ozark",
+    "state": "MO",
+    "status": "outreach_drafted",
+    "phone": "(417) 849-1166",
+    "live_url": "https://6a0ba8af.premier-mowing-tree-service.pages.dev"
+  }
+}

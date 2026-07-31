@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import business from '../data/business.json';
+---
+
+<Layout
+  title="Services"
+  description={`${business.business_name} offers tree removal, storm damage cleanup, trimming, stump grinding, and land clearing across ${business.address.service_area.join(', ')}.`}
+>
+  <section class="max-w-4xl mx-auto px-4 py-16">
+    <h1 class="text-3xl sm:text-4xl font-bold text-green-900 mb-2">Our Services</h1>
+    <p class="text-stone-600 mb-12">Licensed, insured tree care for homeowners across {business.address.city} and the surrounding area.</p>
+
+    <div class="space-y-10">
+      {business.services_offered.map((service) => (
+        <div id={service.slug} class="border-b border-stone-200 pb-10 last:border-0 scroll-mt-24">
+          <h2 class="text-2xl font-bold text-green-900 mb-2">{service.name}</h2>
+          <p class="text-stone-700 mb-3">{service.description}</p>
+          <p class="text-sm text-stone-500 mb-4">
+            <span class="font-semibold text-stone-700">Signs you might need this:</span> {service.signs_you_need_it}
+          </p>
+          <a
+            href="/contact"
+            class="inline-block bg-green-900 hover:bg-green-800 text-white text-sm font-semibold px-5 py-2 rounded transition-colors"
+          >
+            Get a Free Estimate
+          </a>
+        </div>
+      ))}
+    </div>
+  </section>
+</Layout>

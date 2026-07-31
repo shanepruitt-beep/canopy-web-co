@@ -1,0 +1,54 @@
+{
+  "business_name": "Twin Oaks Tree Care",
+  "tagline": "Nixa's go-to for tree removal and trimming done right",
+  "phone": "(417) 555-0142",
+  "phone_href": "+14175550142",
+  "email": "",
+  "address": {
+    "city": "Nixa",
+    "state": "MO",
+    "service_area": [
+      "Nixa"
+    ]
+  },
+  "hours": {
+    "standard": "Hours not specified, call for details",
+    "emergency_available": false,
+    "emergency_note": "Emergency availability not specified, call to confirm"
+  },
+  "years_in_business": null,
+  "license_number": "License available upon request",
+  "insurance_info": "Insurance information available upon request",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "We take down trees that are dead, damaged, or just in the wrong spot, clearing them safely so your yard and home stay protected.",
+      "signs_you_need_it": "A tree leaning toward your house, hollow trunk, dead branches, or a tree that's simply too close to structures or power lines."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Regular trimming keeps your trees healthy and your property looking its best, while cutting back limbs that could become a hazard.",
+      "signs_you_need_it": "Overgrown branches near your roof or power lines, thick canopies blocking light, or limbs that look weak or overextended."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "When a storm brings a tree down on your property, we get it removed so you can get back to normal and keep your family safe.",
+      "signs_you_need_it": "A tree or large limb down after a storm, cracked branches hanging overhead, or storm damage blocking your driveway or home."
+    }
+  ],
+  "unique_selling_points": [
+    "Rated 4.6 stars by customers on Google Maps",
+    "Local Nixa, MO tree care you can call on for removal and trimming"
+  ],
+  "reviews": [],
+  "business_story": "Twin Oaks Tree Care is based right in Nixa, Missouri, handling tree removal and trimming for folks in the area. Customers have rated the work 4.6 stars on Google Maps, and that reputation is what keeps the phone ringing.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

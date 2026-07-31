@@ -1,0 +1,72 @@
+{
+  "business_name": "Hardin Brothers Tree & Storm",
+  "tagline": "Two brothers, one crew, storms cleaned up before dark",
+  "phone": "(417) 555-0188",
+  "phone_href": "+14175550188",
+  "email": "",
+  "address": {
+    "city": "Springfield",
+    "state": "MO",
+    "service_area": [
+      "Springfield",
+      "Ozark",
+      "Nixa",
+      "Republic"
+    ]
+  },
+  "hours": {
+    "standard": "No set office hours, just call and we'll answer",
+    "emergency_available": true,
+    "emergency_note": "We run emergency calls during storms, day or night"
+  },
+  "years_in_business": 9,
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "When a tree is dead, leaning, or too close to your house, we take it down clean, without wrecking your yard or fence in the process.",
+      "signs_you_need_it": "Cracked trunk, hollow spots, roots lifting, or branches hanging over the roof."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "When a limb comes through your fence or a tree drops on your property, we get out there fast and clear it before it causes more damage, we've cleared and cleaned up a job the same day it happened, before dark.",
+      "signs_you_need_it": "A tree or limb down on your fence, roof, car, or yard after a storm."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Regular trimming keeps weak limbs from becoming your next emergency and keeps your trees healthy and your yard looking cared for.",
+      "signs_you_need_it": "Branches rubbing the roof, crowding power lines, or blocking light and walkways."
+    },
+    {
+      "name": "Gutter Cleaning",
+      "slug": "gutter-cleaning",
+      "description": "While we're already up there working on your trees, we'll clear the leaves and debris out of your gutters so water isn't backing up into your roof or foundation.",
+      "signs_you_need_it": "Leaves overflowing your gutters or water pooling near your foundation after rain."
+    }
+  ],
+  "unique_selling_points": [
+    "Run by two brothers, not a big impersonal crew",
+    "Based in Springfield and know the area, Ozark, Nixa, and Republic included",
+    "Same-day response when storms hit, they'll clear it before dark",
+    "Fair pricing, no upsell games",
+    "9 years doing this work in the same community"
+  ],
+  "reviews": [
+    {
+      "reviewer_name": "Jake R",
+      "rating": 5,
+      "quote": "Storm knocked a limb through our fence, they came out same day and had it cleared and the fence area cleaned up before dark. Good guys, fair price."
+    }
+  ],
+  "business_story": "Hardin Brothers Tree & Storm has been run by two brothers out of Springfield for the past 9 years. What started as tree removal and storm cleanup for neighbors around town grew into covering Ozark, Nixa, and Republic too. When a storm rolls through and drops a limb on your fence or your roof, they answer the phone themselves and get out there, sometimes clearing the whole mess the same day. It's still just the two of them running the business, which means you're talking to the guys doing the work, not a call center.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

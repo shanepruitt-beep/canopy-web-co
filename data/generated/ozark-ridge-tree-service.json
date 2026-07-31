@@ -1,0 +1,65 @@
+{
+  "business_name": "Ozark Ridge Tree Service",
+  "tagline": "Straightforward tree care for Springfield homeowners.",
+  "phone": "",
+  "phone_href": "",
+  "email": "",
+  "address": {
+    "city": "Springfield",
+    "state": "MO",
+    "service_area": []
+  },
+  "hours": {
+    "standard": "Call for current hours",
+    "emergency_available": false,
+    "emergency_note": "Emergency availability not confirmed in available records. Contact us directly to ask about storm response."
+  },
+  "years_in_business": null,
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "When a tree is dead, leaning, or too close to your house, you need it gone safely without damage to your roof, fence, or yard. We handle the whole job so you don't have to worry about it coming down the wrong way.",
+      "signs_you_need_it": "Leaning trunk, dead branches, cracked bark, or roots lifting near your foundation or driveway."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "A tree down on your property after a storm is stressful and can be dangerous. We clear fallen limbs and trees so your home, driveway, and family are safe again.",
+      "signs_you_need_it": "A tree or large limb has fallen on your property, is blocking access, or is resting on power lines, a roof, or a vehicle."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Overgrown branches can damage your roof, block your view, or drop limbs in the next windstorm. Regular trimming keeps your trees healthy and your property looking cared for.",
+      "signs_you_need_it": "Branches hanging over your roof or power lines, thinning canopy, or limbs that scrape your house or car."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "Leftover stumps are a tripping hazard, attract pests, and make mowing a headache. We grind them down so your yard is usable again.",
+      "signs_you_need_it": "A stump in your lawn is in the way of mowing, landscaping, or new construction, or is sprouting new growth."
+    },
+    {
+      "name": "Land Clearing",
+      "slug": "land-clearing",
+      "description": "Whether you're building, expanding a yard, or dealing with overgrown brush, we clear the land so it's ready for what's next.",
+      "signs_you_need_it": "Overgrown lots, brush piles, or unwanted trees standing in the way of a building or landscaping project."
+    }
+  ],
+  "unique_selling_points": [
+    "Local tree service based in the Springfield, MO area",
+    "Handles everything from routine trimming to storm damage cleanup",
+    "Focused on keeping homeowners' property safe and hassle-free"
+  ],
+  "reviews": [],
+  "business_story": "Ozark Ridge Tree Service works with homeowners in the Springfield, MO area to keep their trees healthy and their property safe, whether that means removing a hazardous tree, cleaning up after a storm, or clearing land for a new project. The goal is simple: take care of the tree work so you don't have to worry about what's hanging over your house or your yard.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

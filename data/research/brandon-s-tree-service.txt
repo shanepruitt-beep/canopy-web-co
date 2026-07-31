@@ -1,0 +1,133 @@
+I was able to gather a solid amount of verifiable information before hitting my search tool limit for this session. Here are the compiled research notes, organized by source, with only facts I actually found (nothing invented).
+
+---
+
+**RESEARCH NOTES: Brandon's Tree Service — Ozark, MO**
+*(Compiled from web search results; sourced per item below)*
+
+## Business Identity
+- Name appears as "Brandon's Tree Service" and, in one listing, **"Brandon's Tree Service, LLC"**. *(Source: Connect2Local listing)*
+- 
+
+Located in Ozark, MO, this family-owned and locally operated business provides tree trimming, removals, stump grinding, and more for homeowners and businesses in the metro Springfield area.
+
+ *(Source: Connect2Local)*
+
+## Address / Location
+- **1008 W Kirkwood St, Ozark, MO 65721** — listed under "Christian, Missouri" county designation. *(Source: MyLocalServices directory listing)*
+- A separate HomeAdvisor/Angi profile lists the business at **1304 S 3rd St, Ozark, MO** — this appears to be a second/duplicate directory listing for the same company name (identical "mission statement" text appears on both pages), but the discrepancy in address could not be resolved with certainty from search alone. *(Source: HomeAdvisor)*
+- A BBB Business Profile exists under the URL path for "brandons-tree-service" but is filed in the **Nixa, MO** BBB directory rather than Ozark. Full address/phone for this BBB profile could not be retrieved before search access ran out. *(Source: BBB)*
+
+## Phone Number
+- **(417) 844-5307** *(Source: MyLocalServices directory listing, tied to the 1008 W Kirkwood St address)*
+
+## Website
+- **brandonstreeservice.pro** — a very sparse, currently-live site with only a tagline: 
+
+"Your trusted tree care experts"
+
+ and a copyright footer; no service list, phone, or content beyond that was retrievable.
+- An older website URL, **brandonstreeservice.com**, is referenced in the MyLocalServices listing as the business's website, but I could not confirm this domain is still active/owned by them.
+
+## Services Offered
+- 
+
+Tree trimming, removals, stump grinding, and more for homeowners and businesses in the metro Springfield area.
+
+ *(Source: Connect2Local)*
+- 
+
+Their fully licensed and insured team uses state-of-the-art equipment and modern techniques to ensure safety and reduce environmental impact. They even provide upfront pricing and competitive rates.
+
+ *(Source: Connect2Local — self-reported claim, not independently verified)*
+- Owner-operator description from their own social presence: 
+
+"Hi, at Brandon's tree service we do it all. To simply trimming to stump grinding. We are family owed and operated... When you call, you talk to the owner and he is on site when doing the job... Also we do FREE estimates!!! So don't hesitate to call, no job is to big or small!!!"
+
+ *(Source: Nextdoor business page — note: original text has typos, "owed"/"owned")*
+
+## Service Area
+- Described as serving 
+
+homeowners and businesses in the metro Springfield area
+
+. *(Source: Connect2Local)*
+
+## Hours (from one HomeAdvisor listing — 1304 S 3rd St)
+- Monday–Friday: 8:00 AM–5:00 PM
+- Saturday–Sunday: Closed
+*(Source: HomeAdvisor)*
+
+## License/Insurance/Certification
+- Connect2Local states the team is 
+
+"fully licensed and insured"
+
+ — self-reported by the business, not an independent license lookup.
+- HomeAdvisor's standard disclaimer notes that 
+
+all statements concerning insurance, licenses, and bonds are informational only and self-reported, and homeowners should always check such information for themselves
+
+. No specific license number was found publicly.
+
+## Ratings Found
+- HomeAdvisor listing #1 (1008 W Kirkwood St address): 
+
+Brandon's Tree Service is currently rated 3.3 overall out of 5.
+
+
+- HomeAdvisor listing #2 (1304 S 3rd St address): 
+
+Brandons Tree Service is currently rated 5.0 overall out of 5.
+
+
+- Note: these appear to be two separate/duplicate directory profiles for what looks like the same business name, with conflicting ratings and addresses — flagging this discrepancy rather than resolving it.
+
+## Customer Reviews (exact quotes found)
+
+**From HomeAdvisor listing #1 (3.3 rating):**
+- Unnamed reviewer (positive): 
+
+"He and his co-worker did a very clean, aesthetic job on trimming limbs on very large trees. Cleanup was very good."
+
+
+- Unnamed reviewer (negative): 
+
+"I hired Brandon to remove 2 trees and trim 3 other trees. He removed one tree and trimmed 3. The second tree could not be removed because the equipment he brought would not reach high enough. I payed him for the one tree and the trimming the others. He promised to call me to set up a time to do the second tree. Left him two voice mails. has never returned my calls."
+
+
+
+**From HomeAdvisor listing #2 (5.0 rating):**
+- Named reviewer **Christina L.**: 
+
+"Brandon did a great job on my house project. We had a tree in the backyard that was surrounded by the house, a large playset and a chain link fence. He dropped the tree with zero damage. The other work was executed professionally and the clean up was immaculate. I would highly recommend them!"
+
+
+- Unnamed reviewer: 
+
+"Did a great job and was real nice."
+
+
+- A third review snippet on this same page reads: 
+
+"Real Deal removed a 30 ft Little Leaf Linden tree from our back yard on a very hot afternoon. The workers operated safely and professionally to remove it. They cleaned up any trace of limbs and raked the area clean. I would recommend this company."
+
+ — flagging that this mentions "Real Deal," which may be a different company name pulled into the same aggregator page rather than a review of Brandon's specifically; attribution is unclear.
+
+**From Angi (unnamed reviewer, appears to reference this Brandon specifically):**
+- 
+
+"Brandon was the first tree service to respond to our request. We needed a company that could remove the tree as soon as possible because the leaning tree could potentially fall into the street. Brandon responded quickly and worked on Sunday to drop the tree and prevent potential safety..."
+
+ (review is cut off in the snippet)
+
+## Not Found / Could Not Confirm
+- Google Business Profile (map listing, star rating, Google reviews) — not directly located in results returned.
+- Years in business / founding date.
+- Specific license number or certifying body (e.g., ISA Certified Arborist status).
+- A working, content-rich official company website beyond the bare-bones brandonstreeservice.pro page.
+- Resolution of the two conflicting addresses/ratings appearing under the same business name on HomeAdvisor.
+
+---
+
+**A note on limitations:** My web search tool reached its usage limit partway through this research, so I was not able to pull additional detail on the BBB Nixa profile (full address, phone, complaint history) or verify a Google Business Profile directly. Everything above reflects only what was actually returned by search — no details were filled in or guessed.

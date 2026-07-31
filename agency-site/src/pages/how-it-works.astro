@@ -1,0 +1,79 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const steps = [
+  {
+    n: '01',
+    title: 'We research your business',
+    body: "We look at what's actually out there, your services, your reviews, your story, what makes you different from the next company in your industry. Real research, not a template with your name swapped in.",
+  },
+  {
+    n: '02',
+    title: 'We build the site, for free',
+    body: "A real website gets built for your actual business, using what we found. If we're missing a detail, we leave it honest and blank rather than guess or make something up.",
+  },
+  {
+    n: '03',
+    title: 'We check it ourselves first',
+    body: 'Every site gets checked before anyone sees it, broken links, missing details, anything that would embarrass you. We fix what we find before it goes anywhere near you.',
+  },
+  {
+    n: '04',
+    title: 'You get a link, no pressure',
+    body: "We reach out with the actual live site, already built. Look it over on your own time. If it's not for you, no hard feelings, nothing owed either way.",
+  },
+  {
+    n: '05',
+    title: 'If you like it, we make it real',
+    body: 'We connect your real domain, double check every detail with you directly, and launch it properly. One time setup fee covers this step, that\'s the only thing you\'re ever asked to pay for up front.',
+  },
+  {
+    n: '06',
+    title: 'We keep it running',
+    body: "Hosting, your domain, and any updates you need going forward are covered under a simple monthly rate. You call or message us when something needs to change, we handle it.",
+  },
+];
+---
+
+<Layout
+  title="How It Works"
+  description="The actual process behind Canopy Web Co., from research to a live site, explained step by step."
+>
+  <section class="relative overflow-hidden canopy-glow grain">
+    <div class="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
+      <p class="text-xs font-semibold tracking-widest uppercase text-[#d99a53] mb-4">How it works</p>
+      <h1 class="text-4xl sm:text-5xl font-bold text-white mb-6">No pitch meeting required to see what you'd get.</h1>
+      <p class="text-lg text-stone-300 max-w-2xl mx-auto">
+        Most agencies want a call before you see anything. We build first, so there's something real to actually judge.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-6 space-y-16">
+      {steps.map((step) => (
+        <div class="reveal flex gap-6 sm:gap-10">
+          <p class="text-[#d99a53] font-bold text-3xl sm:text-4xl shrink-0 w-16">{step.n}</p>
+          <div>
+            <h2 class="text-white font-semibold text-xl sm:text-2xl mb-2">{step.title}</h2>
+            <p class="text-stone-400 leading-relaxed">{step.body}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="bg-[#241512] py-20">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="reveal text-3xl font-bold text-white mb-4">See the pricing, or see the work first.</h2>
+      <div class="reveal flex flex-col sm:flex-row gap-4 justify-center mt-8">
+        <a href="/pricing" class="bg-[#c1443a] hover:bg-[#d3594e] text-white font-semibold px-8 py-3 rounded-full transition-colors">
+          View pricing
+        </a>
+        <a href="/work" class="border border-white/20 hover:border-white/40 text-white font-semibold px-8 py-3 rounded-full transition-colors">
+          See our work
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,57 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const caseStudies = [
+  {
+    name: 'Hardin Brothers Tree & Storm',
+    industry: 'Tree Removal & Storm Damage',
+    blurb: "Built from real research, live before we ever reached out. Same day storm response messaging, real service area, honest placeholders anywhere we didn't have a confirmed detail.",
+    url: 'https://7f780ddc.hardin-brothers-tree-storm.pages.dev',
+  },
+];
+---
+
+<Layout
+  title="Our Work"
+  description="Real sites Canopy Web Co. has built, live and working."
+>
+  <section class="relative overflow-hidden canopy-glow grain">
+    <div class="max-w-4xl mx-auto px-6 pt-20 pb-16 text-center">
+      <p class="text-xs font-semibold tracking-widest uppercase text-[#d99a53] mb-4">Our work</p>
+      <h1 class="text-4xl sm:text-5xl font-bold text-white mb-6">Early days, real sites.</h1>
+      <p class="text-lg text-stone-300 max-w-2xl mx-auto">
+        We're just getting started, so this list is short on purpose. Every one below is a real, live site built for a
+        real business, not a mockup. More gets added here as they go live.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16">
+    <div class="max-w-5xl mx-auto px-6 grid sm:grid-cols-2 gap-8">
+      {caseStudies.map((c) => (
+        <a href={c.url} target="_blank" rel="noopener" class="reveal group block rounded-2xl border border-white/10 bg-[#241512] overflow-hidden hover:border-[#c1443a]/50 transition-colors">
+          <div class="aspect-video bg-gradient-to-br from-[#14301f] to-[#160e0c] flex items-center justify-center">
+            <span class="text-stone-500 text-sm">Live site &rarr;</span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-semibold tracking-widest uppercase text-[#d99a53] mb-2">{c.industry}</p>
+            <h2 class="text-white font-semibold text-xl mb-2 group-hover:text-[#c1443a] transition-colors">{c.name}</h2>
+            <p class="text-stone-400 text-sm leading-relaxed">{c.blurb}</p>
+          </div>
+        </a>
+      ))}
+      <div class="reveal rounded-2xl border border-dashed border-white/15 flex items-center justify-center p-10 text-center">
+        <p class="text-stone-500 text-sm">More coming as new sites go live.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#241512] py-20">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="reveal text-3xl font-bold text-white mb-4">Want to be next?</h2>
+      <a href="/contact" class="reveal inline-block mt-4 bg-[#c1443a] hover:bg-[#d3594e] text-white font-semibold px-8 py-3 rounded-full transition-colors">
+        Get in touch
+      </a>
+    </div>
+  </section>
+</Layout>

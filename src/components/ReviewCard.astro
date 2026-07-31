@@ -1,0 +1,17 @@
+---
+interface Props {
+  reviewer_name: string;
+  rating: number;
+  quote: string;
+}
+
+const { reviewer_name, rating, quote } = Astro.props;
+---
+
+<div class="bg-white rounded-lg shadow-sm border border-stone-200 p-6">
+  <div class="text-orange-500 mb-2" aria-label={`${rating} out of 5 stars`}>
+    {'★'.repeat(rating)}{'☆'.repeat(5 - rating)}
+  </div>
+  <p class="text-stone-700 text-sm italic mb-3">"{quote}"</p>
+  <p class="text-stone-500 text-xs font-semibold">- {reviewer_name}</p>
+</div>

@@ -1,0 +1,80 @@
+{
+  "business_name": "Buckeye Storm & Tree LLC",
+  "tagline": "Local storm cleanup you can trust, not a national crew passing through",
+  "phone": "(614) 555-0199",
+  "phone_href": "+16145550199",
+  "email": "office@buckeyestormtree.example",
+  "address": {
+    "city": "Columbus",
+    "state": "OH",
+    "service_area": [
+      "Westerville",
+      "Dublin",
+      "Grove City"
+    ]
+  },
+  "hours": {
+    "standard": "Standard business hours, call to schedule a visit",
+    "emergency_available": true,
+    "emergency_note": "We run a 24/7 crew during storm season for emergency tree removal"
+  },
+  "years_in_business": 16,
+  "license_number": "OH-TS-11207",
+  "insurance_info": "Fully licensed, bonded, and insured up to $2 million",
+  "certifications": [
+    "ISA Certified Arborist on staff",
+    "TCIA member"
+  ],
+  "services_offered": [
+    {
+      "name": "Storm Damage & Emergency Tree Removal",
+      "slug": "storm-damage-emergency-tree-removal",
+      "description": "When a tree comes down on your house, car, or driveway, you need it gone fast and gone safely. Our crew runs 24/7 during storm season so you're not stuck waiting days with a tree blocking your life.",
+      "signs_you_need_it": "A tree or large limb has fallen on your property, is blocking your driveway, or is leaning dangerously after a storm."
+    },
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "A dead, diseased, or unstable tree near your home is a risk you shouldn't have to live with. We take it down completely and clean up every bit of debris so it looks like it was never there.",
+      "signs_you_need_it": "A tree is dead, diseased, leaning, has large cracks in the trunk, or is growing too close to your house or power lines."
+    },
+    {
+      "name": "Crane-Assisted Removal",
+      "slug": "crane-assisted-removal",
+      "description": "Some trees are too big or too close to your house to bring down the normal way. We use crane-assisted removal to take out large trees near structures without risking damage to your home.",
+      "signs_you_need_it": "A large, heavy tree is growing right next to your house, garage, or other structure and standard removal would put your property at risk."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "A leftover stump is a tripping hazard, a mowing headache, and an eyesore. We grind it down so you get your yard back, not just a stump-free hole.",
+      "signs_you_need_it": "You've had a tree removed and are left with a stump in your lawn, garden, or walkway."
+    }
+  ],
+  "unique_selling_points": [
+    "24/7 emergency crew during storm season, so a fallen tree doesn't sit on your property for days",
+    "Fully licensed, bonded, and insured up to $2 million, so you're covered if anything goes wrong",
+    "ISA Certified Arborist on staff and TCIA member, real credentials behind the work",
+    "Crane-assisted removal available for large trees growing right next to your house",
+    "16 years serving Columbus, Westerville, Dublin, and Grove City homeowners",
+    "Owner-founded on the idea of doing storm cleanup locally and honestly, not like a national company passing through"
+  ],
+  "reviews": [
+    {
+      "reviewer_name": "Denise K",
+      "rating": 5,
+      "quote": "A huge oak split during a windstorm and landed across our driveway. They had a crew out in under 2 hours and had it fully cleared by evening. Fair price too."
+    },
+    {
+      "reviewer_name": "Marcus T",
+      "rating": 5,
+      "quote": "Removed 4 diseased ash trees from our property line. Cleaned up every bit of debris, you'd never know they were there."
+    }
+  ],
+  "business_story": "Our owner spent years working storm cleanup crews for a national company before starting Buckeye Storm & Tree LLC in 2009. He saw how those big outfits treated homeowners like a number on a job ticket and wanted to do it differently, locally and honestly, in the community he actually lives in. Sixteen years later we're still a Columbus-based crew that shows up when you need us most, whether that's a routine removal or a tree down across your driveway at 2 AM during a storm.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

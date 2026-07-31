@@ -1,0 +1,7 @@
+name = "canopy-web-co"
+compatibility_date = "2026-07-31"
+pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "AGENCY_LEADS"
+id = "c2d160c123134683bc0d6397d80279a3"

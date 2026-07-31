@@ -1,0 +1,80 @@
+{
+  "business_name": "Buckeye Storm & Tree LLC",
+  "tagline": "Columbus's honest storm cleanup crew, on your property fast, at a fair price",
+  "phone": "(614) 555-0199",
+  "phone_href": "+16145550199",
+  "email": "office@buckeyestormtree.example",
+  "address": {
+    "city": "Columbus",
+    "state": "OH",
+    "service_area": [
+      "Columbus",
+      "Westerville",
+      "Dublin",
+      "Grove City"
+    ]
+  },
+  "hours": {
+    "standard": "Call for scheduling and availability",
+    "emergency_available": true,
+    "emergency_note": "We run a 24/7 crew during storm season for emergency tree removal"
+  },
+  "years_in_business": 16,
+  "license_number": "OH-TS-11207",
+  "insurance_info": "Fully licensed, bonded, and insured up to $2M",
+  "certifications": [
+    "ISA Certified Arborist on staff",
+    "TCIA member"
+  ],
+  "services_offered": [
+    {
+      "name": "Emergency Storm Cleanup",
+      "slug": "emergency-storm-cleanup",
+      "description": "When a tree comes down on your driveway, roof, or fence, you need it gone now, not next week. We run a dedicated crew during storm season so we can get to you fast and clear the damage before it causes more problems.",
+      "signs_you_need_it": "A tree or large limb has fallen on your property, blocked your driveway, or is resting against your house after a storm"
+    },
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "A dead, diseased, or leaning tree near your house isn't something to wait on. We take it down safely and haul away every bit of debris, so your yard looks like it was never there.",
+      "signs_you_need_it": "A tree is dead, diseased, leaning toward your home, or has visible cracks and hollow spots in the trunk"
+    },
+    {
+      "name": "Crane-Assisted Removal",
+      "slug": "crane-assisted-removal",
+      "description": "Some trees are too big or too close to your house to bring down the normal way. We use crane-assisted removal to take out large trees near structures without risking damage to your roof, siding, or foundation.",
+      "signs_you_need_it": "A large tree is growing right next to your house, garage, or power lines and standard removal would put your property at risk"
+    },
+    {
+      "name": "Stump Grinding",
+      "slug": "stump-grinding",
+      "description": "A leftover stump is a tripping hazard, a mower headache, and an eyesore. We grind it down flat so you get your yard space back.",
+      "signs_you_need_it": "A stump is left in your yard after removal, blocking mowing, landscaping, or new construction plans"
+    }
+  ],
+  "unique_selling_points": [
+    "Crew on-site in under 2 hours for storm emergencies, with full cleanup often finished the same day",
+    "Fully licensed, bonded, and insured up to $2M so you're never on the hook if something goes wrong",
+    "ISA Certified Arborist on staff and a TCIA member business, not just a crew with chainsaws",
+    "Crane-assisted removal for large trees growing right up against your house",
+    "16 years serving Columbus, Westerville, Dublin, and Grove City homeowners"
+  ],
+  "reviews": [
+    {
+      "reviewer_name": "Denise K.",
+      "rating": 5,
+      "quote": "A huge oak split during a windstorm and landed across our driveway. They had a crew out in under 2 hours and had it fully cleared by evening. Fair price too."
+    },
+    {
+      "reviewer_name": "Marcus T.",
+      "rating": 5,
+      "quote": "Removed 4 diseased ash trees from our property line. Cleaned up every bit of debris, you'd never know they were there."
+    }
+  ],
+  "business_story": "Buckeye Storm & Tree LLC started in 2009 after our owner spent years working storm cleanup crews for a national company. Seeing how those big outfits operated, he wanted to build something local, something Columbus homeowners could actually trust when a tree came down on their property. Sixteen years later, we're still doing it the same way: show up fast, do the work right, and clean up like we were never there.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

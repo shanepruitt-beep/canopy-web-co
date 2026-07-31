@@ -1,0 +1,57 @@
+{
+  "business_name": "Ridgeline Stump & Storm",
+  "tagline": "Stumps gone, storm damage handled, nothing else to distract us from doing it right.",
+  "phone": "(417) 555-0177",
+  "phone_href": "+14175550177",
+  "email": "",
+  "address": {
+    "city": "Rogersville",
+    "state": "MO",
+    "service_area": [
+      "Rogersville",
+      "Ozark"
+    ]
+  },
+  "hours": {
+    "standard": "Call for scheduling",
+    "emergency_available": true,
+    "emergency_note": "We handle storm damage tree removal when trees come down on your property"
+  },
+  "years_in_business": 6,
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "We grind stumps down flat and clear them out so you get your yard back, whether it's one stump or a whole row another company left behind.",
+      "signs_you_need_it": "You've got old stumps sitting in the yard, maybe left over from a job someone else didn't finish, and you want them gone without paying a fortune for it."
+    },
+    {
+      "name": "Storm Damage Tree Removal",
+      "slug": "storm-damage-tree-removal",
+      "description": "When a storm drops a tree on your property, we get it removed so you're not stuck staring at a hazard in your yard.",
+      "signs_you_need_it": "A tree or large limb came down in a storm and it's blocking your driveway, resting on your roof, or just sitting there as a hazard you need cleared."
+    }
+  ],
+  "unique_selling_points": [
+    "We only do two things, stump grinding and storm damage removal, so that's what we're actually good at",
+    "We'll finish the job other companies walked away from",
+    "6 years focused on exactly this kind of work",
+    "Priced fairly, no surprise markups"
+  ],
+  "reviews": [
+    {
+      "reviewer_name": "Sarah P",
+      "rating": 5,
+      "quote": "Had 3 stumps left from a job another company wouldn't finish. These guys ground them all in one afternoon, way below what I expected to pay."
+    }
+  ],
+  "business_story": "We keep it simple. We don't do trimming, we don't do land clearing, we turn that work away because we'd rather be great at two things than average at five. Stump grinding and storm damage tree removal, that's it, that's been the whole business for about 6 years now. If a storm dropped a tree on your property or you've got a stump sitting in your yard that another company couldn't be bothered to finish, that's exactly the kind of job we want.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

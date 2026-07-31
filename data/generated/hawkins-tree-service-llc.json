@@ -1,0 +1,79 @@
+{
+  "business_name": "Hawkins Tree Service LLC",
+  "tagline": "The Hawkins Way: show up, do it safely, clean up right",
+  "phone": "(417) 342-3738",
+  "phone_href": "+14173423738",
+  "email": "hawkinstree2020@gmail.com",
+  "address": {
+    "city": "Republic",
+    "state": "MO",
+    "service_area": [
+      "Republic",
+      "Ozark"
+    ]
+  },
+  "hours": {
+    "standard": "Contact for hours, free estimates available",
+    "emergency_available": true,
+    "emergency_note": "Emergency and storm tree clean up available 24/7"
+  },
+  "years_in_business": 5,
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured",
+  "certifications": [
+    "BBB Accredited since 8/24/2021, A+ rating"
+  ],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "When a tree has to come down, we take it down safely and completely, with no shortcuts and no mess left behind for you to deal with.",
+      "signs_you_need_it": "A tree leaning toward your house, a trunk that's cracked or hollow, or a tree that's simply too close to power lines or your roof for comfort."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "We're available 24/7 for storm cleanup, so when a tree comes down on your property you're not left waiting and worrying about what happens next.",
+      "signs_you_need_it": "A tree or large limb has fallen on your house, car, fence, or yard, or a storm has left a tree unstable and hanging over something you care about."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Regular trimming keeps your trees healthy and keeps limbs from becoming a hazard to your roof, your car, or anyone standing underneath them.",
+      "signs_you_need_it": "Branches hanging over your house or driveway, a tree that looks overgrown or lopsided, or limbs that scrape your roof when the wind blows."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "We grind stumps down so you get your yard space back and don't have to mow around, trip over, or look at a leftover stump anymore.",
+      "signs_you_need_it": "A stump left behind from a previous tree removal that's in the way of mowing, landscaping, or just an eyesore in your yard."
+    },
+    {
+      "name": "Land Clearing",
+      "slug": "land-clearing",
+      "description": "We clear trees, brush, and overgrowth so you can actually use your land for what you want, whether that's building, planting, or just having open space.",
+      "signs_you_need_it": "Overgrown property, land you want to build or plant on, or brush and small trees crowding out the space you actually want to use."
+    },
+    {
+      "name": "Hedge & Shrub Trimming",
+      "slug": "hedge-shrub-trimming",
+      "description": "We keep your hedges and shrubs neat and healthy so your yard looks cared for, not overgrown.",
+      "signs_you_need_it": "Hedges or shrubs that are overgrown, misshapen, or blocking walkways and views."
+    }
+  ],
+  "unique_selling_points": [
+    "Family owned and operated since 2020, with owner Mike Hawkins bringing 15+ years of hands on tree experience",
+    "Mike personally handles every estimate and works alongside his crew to see each job through with care",
+    "24/7 emergency and storm damage cleanup, so you're never left waiting after a tree comes down",
+    "Free estimates on all tree services, no job too small",
+    "BBB Accredited business with an A+ rating",
+    "Locally owned and operated, serving Republic, Ozark, and the surrounding area"
+  ],
+  "reviews": [],
+  "business_story": "Hawkins Tree Service LLC is a family owned and operated tree company started in 2020 by Mike and Crystal Hawkins. Mike, who has more than 15 years of experience in the tree business, handles every estimate himself and works alongside his crew to make sure each job is done right from start to finish. Crystal serves as Controller and co-owner. Together they built the business around what they call the 'Hawkins Way': show up, communicate openly, work safely, get the job done, and clean up afterward. Their goal on every property is simple, leave your yard better than they found it.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

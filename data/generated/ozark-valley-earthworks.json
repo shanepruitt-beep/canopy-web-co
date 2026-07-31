@@ -1,0 +1,76 @@
+{
+  "business_name": "Ozark Valley Earthworks, Inc.",
+  "tagline": "Family-owned, honest work, right here in Southwest Missouri.",
+  "phone": "Not publicly listed",
+  "phone_href": "",
+  "email": "",
+  "address": {
+    "city": "Ozark",
+    "state": "MO",
+    "service_area": [
+      "Ozark",
+      "Springfield"
+    ]
+  },
+  "hours": {
+    "standard": "Mon-Fri 7:30 AM - 5:00 PM (Closed Sat & Sun)",
+    "emergency_available": false,
+    "emergency_note": "We do not currently offer emergency or after-hours service. Give us a call during business hours and we'll get you scheduled."
+  },
+  "years_in_business": null,
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Land Clearing",
+      "slug": "land-clearing",
+      "description": "We clear trees, brush, and debris off your property so you can finally start the project you've been planning, whether that's a new home site, a driveway, or just getting your land usable again.",
+      "signs_you_need_it": "Your lot is overgrown with trees and brush, or you've got a construction or landscaping project that can't move forward until the land is cleared."
+    },
+    {
+      "name": "Forestry Mulching",
+      "slug": "forestry-mulching",
+      "description": "Instead of piling up debris and burning it, we run it through mulching machines right on site. It's a faster, cleaner way to clear land that leaves minimal mess and minimal impact on the ground around it.",
+      "signs_you_need_it": "You want land cleared without leaving burn piles or hauling away truckloads of brush, or you're clearing near property lines where a lighter touch matters."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "When storms bring down trees and leave debris across your property, we can clear it out and get your land back to normal. We don't currently run a 24/7 emergency crew, so give us a call during business hours to get scheduled.",
+      "signs_you_need_it": "A storm has knocked down trees or left brush and debris scattered across your yard or land."
+    },
+    {
+      "name": "Grading & Excavation",
+      "slug": "grading-excavation",
+      "description": "We prep your land the right way before anything gets built on it, grading and excavating so your foundation, driveway, or landscaping starts on solid, well-drained ground instead of problems waiting to happen.",
+      "signs_you_need_it": "You're planning new construction or landscaping and need the ground leveled, shaped, or excavated first."
+    },
+    {
+      "name": "Culverts & Drainage Solutions",
+      "slug": "culverts-drainage-solutions",
+      "description": "We install drainage systems and culverts that move water away from your property, so you're not dealing with erosion, standing water, or a washed-out driveway after every heavy rain.",
+      "signs_you_need_it": "You've got water pooling around your home or driveway, or erosion eating away at your land after storms."
+    },
+    {
+      "name": "Concrete Services",
+      "slug": "concrete-services",
+      "description": "From driveways and sidewalks to foundations and pads, we pour concrete that's built to last, so you're not redoing it in a few years.",
+      "signs_you_need_it": "You need a new driveway, sidewalk, foundation, or pad poured, or your existing concrete is cracked and needs replacing."
+    }
+  ],
+  "unique_selling_points": [
+    "Family-owned and locally operated in the Springfield, MO area",
+    "Free project estimates, no pressure to commit",
+    "Honest, personalized service instead of a big-company runaround",
+    "Forestry mulching option that's easier on the land than clearing and burning",
+    "One company for land clearing, grading, drainage, and concrete work"
+  ],
+  "reviews": [],
+  "business_story": "We're a family-owned business serving the Springfield, Missouri area, and that's not just a tagline for us, it's how we run every job. We got into excavation, land clearing, and concrete work because we wanted to build something local, built on hard work and doing right by our neighbors. Every property is different, so we don't hand out cookie-cutter solutions, we look at what you actually need and give you an honest, cost-effective plan for it. Whether it's clearing land, fixing drainage before it turns into a bigger problem, or pouring a driveway that's built to last, we treat your property like it's our own.",
+  "social_links": {
+    "facebook": "https://facebook.com/profile.php?id=61569736255766",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

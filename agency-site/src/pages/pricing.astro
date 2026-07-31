@@ -1,0 +1,58 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const included = [
+  'A real website, researched and built for your actual business',
+  'Hosting, fully managed, nothing for you to set up',
+  'Your domain, connected and renewed for you',
+  'A working contact form so leads don\'t just vanish',
+  'Content updates whenever you need something changed',
+  'No client login to manage, just tell us what you need',
+];
+---
+
+<Layout
+  title="Pricing"
+  description="Canopy Web Co. pricing: a one time setup fee and a simple monthly rate, no tiers, no surprises."
+>
+  <section class="relative overflow-hidden canopy-glow grain">
+    <div class="max-w-3xl mx-auto px-6 pt-20 pb-16 text-center">
+      <p class="text-xs font-semibold tracking-widest uppercase text-[#d99a53] mb-4">Pricing</p>
+      <h1 class="text-4xl sm:text-5xl font-bold text-white mb-6">Simple, because it should be.</h1>
+      <p class="text-lg text-stone-300 max-w-xl mx-auto">
+        You never pay a cent to see your site built and live. This is what it costs only if you decide to keep it.
+      </p>
+    </div>
+  </section>
+
+  <section class="pb-24">
+    <div class="max-w-2xl mx-auto px-6">
+      <div class="reveal rounded-2xl border border-[#c1443a]/30 bg-[#241512] p-10">
+        <div class="grid sm:grid-cols-2 gap-8 mb-8 text-center sm:text-left">
+          <div>
+            <p class="text-sm text-stone-400 mb-1">One time, when you say yes</p>
+            <p class="text-4xl font-bold text-white">$599</p>
+          </div>
+          <div>
+            <p class="text-sm text-stone-400 mb-1">Every month after that</p>
+            <p class="text-4xl font-bold text-white">$149</p>
+          </div>
+        </div>
+        <ul class="space-y-3 mb-8">
+          {included.map((item) => (
+            <li class="flex items-start gap-3 text-stone-300">
+              <span class="text-[#c1443a] mt-0.5">&#10003;</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+        <a href="/contact" class="block text-center bg-[#c1443a] hover:bg-[#d3594e] text-white font-semibold px-8 py-3 rounded-full transition-colors">
+          Get in touch
+        </a>
+      </div>
+      <p class="reveal text-center text-stone-500 text-sm mt-6">
+        No tiers, no upsells, no long term contract. If it's not working for you, you can walk away.
+      </p>
+    </div>
+  </section>
+</Layout>

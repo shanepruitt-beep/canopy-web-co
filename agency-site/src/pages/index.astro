@@ -1,0 +1,100 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Websites Built Before We Ever Contact You"
+  description="Canopy Web Co. builds small businesses a real website before we ever reach out. No cost, no obligation, just something real to look at."
+>
+  <section class="relative overflow-hidden canopy-glow grain">
+    <div class="max-w-5xl mx-auto px-6 pt-24 pb-28 text-center relative">
+      <p class="reveal is-visible inline-block text-xs font-semibold tracking-widest uppercase text-[#d99a53] mb-6">
+        No cost. No obligation. No catch.
+      </p>
+      <h1 class="reveal is-visible text-4xl sm:text-6xl font-bold tracking-tight text-white leading-[1.1] mb-6">
+        We build you a real website<br class="hidden sm:block" /> before you ever hear from us.
+      </h1>
+      <p class="reveal is-visible text-lg sm:text-xl text-stone-300 max-w-2xl mx-auto mb-10">
+        Most small businesses have no website, or one that hasn't been touched in years. We build a real one first,
+        then show it to you. If you like it, it's yours. If not, no hard feelings.
+      </p>
+      <div class="reveal is-visible flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/work" class="bg-[#c1443a] hover:bg-[#d3594e] text-white font-semibold px-8 py-3 rounded-full transition-colors">
+          See what we've built
+        </a>
+        <a href="/how-it-works" class="border border-white/20 hover:border-white/40 text-white font-semibold px-8 py-3 rounded-full transition-colors">
+          How it works
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#241512] py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal grid sm:grid-cols-3 gap-8 text-center">
+        <div>
+          <p class="text-4xl font-bold text-[#c1443a] mb-2">$0</p>
+          <p class="text-stone-300">To see your site built, live, and ready to look at.</p>
+        </div>
+        <div>
+          <p class="text-4xl font-bold text-[#c1443a] mb-2">$599</p>
+          <p class="text-stone-300">One time, only if you say yes. Covers going live for real.</p>
+        </div>
+        <div>
+          <p class="text-4xl font-bold text-[#c1443a] mb-2">$149/mo</p>
+          <p class="text-stone-300">Hosting, your domain, and updates whenever you need them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal max-w-2xl mb-14">
+        <p class="text-xs font-semibold tracking-widest uppercase text-[#d99a53] mb-3">How it works</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white">Simple, in four steps.</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        {[
+          { n: '01', title: 'We find you', body: 'We look for real businesses with no site, or one that needs real help.' },
+          { n: '02', title: 'We build it', body: 'A real site, built for your actual business, before you ever hear from us.' },
+          { n: '03', title: 'You look, no pressure', body: 'We send you the link. Look it over. No ask, no obligation either way.' },
+          { n: '04', title: 'We launch it', body: 'Like it? We connect your domain, verify the details with you, and it goes live for real.' },
+        ].map((step) => (
+          <div class="reveal">
+            <p class="text-[#d99a53] font-bold text-2xl mb-3">{step.n}</p>
+            <h3 class="text-white font-semibold text-lg mb-2">{step.title}</h3>
+            <p class="text-stone-400 text-sm leading-relaxed">{step.body}</p>
+          </div>
+        ))}
+      </div>
+      <div class="reveal mt-12">
+        <a href="/how-it-works" class="text-[#c1443a] font-semibold hover:underline">Read the full process &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#241512] py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal max-w-2xl mb-4">
+        <p class="text-xs font-semibold tracking-widest uppercase text-[#d99a53] mb-3">Built for any small business</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Right now we're proving it in one industry. That's on purpose.</h2>
+        <p class="text-stone-300 leading-relaxed">
+          We're starting with tree removal and storm damage companies while we get the process right. The approach works for
+          any local business with a weak online presence, restoration contractors, home services, specialty trades. One
+          industry at a time, done properly, beats spreading thin.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="reveal text-3xl sm:text-4xl font-bold text-white mb-4">Want to see your business get the same treatment?</h2>
+      <p class="reveal text-stone-300 mb-8">Tell us about your business and we'll take a look.</p>
+      <a href="/contact" class="reveal inline-block bg-[#c1443a] hover:bg-[#d3594e] text-white font-semibold px-8 py-3 rounded-full transition-colors">
+        Get in touch
+      </a>
+    </div>
+  </section>
+</Layout>

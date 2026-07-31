@@ -1,0 +1,83 @@
+{
+  "business_name": "Ozark Tree and Landscape",
+  "tagline": "Professional, Honest, and Reliable tree care for the Lake of the Ozarks",
+  "phone": "(573) 280-3276",
+  "phone_href": "+15732803276",
+  "email": "",
+  "address": {
+    "city": "Barnett",
+    "state": "MO",
+    "service_area": [
+      "Barnett",
+      "Eldon",
+      "Sunrise Beach",
+      "Laurie",
+      "Stover",
+      "Lake Ozark",
+      "Jefferson City",
+      "Osage Beach"
+    ]
+  },
+  "hours": {
+    "standard": "Mon-Fri 9:00 AM - 5:00 PM (closed Sat & Sun)",
+    "emergency_available": false,
+    "emergency_note": "Does not currently offer 24/7 emergency storm response. Storm-damaged trees are handled promptly during normal business hours, often faster than other companies in the area."
+  },
+  "years_in_business": null,
+  "license_number": "License available upon request",
+  "insurance_info": "Fully insured to protect customers and their homes and property, given the risks involved with tree work.",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "We take down trees that are dead, damaged, or just in the wrong spot, without tearing up your yard in the process. We use equipment sized for the job, not oversized machinery that leaves ruts and scars behind.",
+      "signs_you_need_it": "A tree is leaning, has dead branches throughout, is growing too close to your house or power lines, or you just want it gone and the yard cleared."
+    },
+    {
+      "name": "Storm Damage Tree Removal",
+      "slug": "storm-damage-tree-removal",
+      "description": "When a storm drops a tree or a limb on your property, we get it removed and cleared quickly during our normal business hours so you're not stuck waiting around while the mess sits in your yard.",
+      "signs_you_need_it": "A tree or large branch came down in a storm, a tree is cracked or split and could fall further, or debris is blocking your driveway or damaging your lawn."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "We trim back overgrown or hazardous limbs so your trees stay healthy and your property stays safe, without hacking away more than needs to come off.",
+      "signs_you_need_it": "Branches are hanging over your roof or driveway, a tree looks lopsided or overgrown, or limbs are rubbing against your house or power lines."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "After a tree comes down, we grind or remove the stump so it's not a tripping hazard, an eyesore, or something your mower has to dodge every week.",
+      "signs_you_need_it": "You've got an old stump left over from a removal, it's sprouting new growth, or it's in the way of mowing, landscaping, or a new project."
+    },
+    {
+      "name": "Landscaping & Lawn Care",
+      "slug": "landscaping-lawn-care",
+      "description": "Beyond tree work, we handle landscaping and lawn needs so your whole property looks cared for, not just the trees.",
+      "signs_you_need_it": "Your yard needs general landscaping upkeep alongside tree or stump work, or you'd rather have one company handle it all."
+    }
+  ],
+  "unique_selling_points": [
+    "Locally owned and operated, based right in the Lake of the Ozarks area",
+    "Always-free estimates, no pressure to commit",
+    "Fully insured to protect your property",
+    "Fair, competitive pricing, customers have reported paying half of what other companies quoted",
+    "Right-sized equipment that avoids damaging your lawn or landscaping",
+    "Crews clean up thoroughly so it looks like they were never there"
+  ],
+  "reviews": [
+    {
+      "reviewer_name": "Michelle W.",
+      "rating": 5,
+      "quote": "I was looking to have a tree removed and spoke with several companies. I found Ozark Tree and Landscape through Home Advisor. They were professional, timely (keeping in mind Lake time)..."
+    }
+  ],
+  "business_story": "Ozark Tree and Landscape is a locally owned and operated business near Lake of the Ozarks in Barnett, Missouri, built around a simple idea: be professional, honest, and reliable with every job, whether it's a homeowner needing one tree removed or a property needing full landscape care. The team, including longtime crew member Floyd, shows up on time, uses equipment sized to protect your yard, and cleans up when the work is done so you're not left with a mess. Customers have consistently pointed to fair pricing and quick turnaround, including cases where the crew got a removal done in a week when other companies quoted months.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}
