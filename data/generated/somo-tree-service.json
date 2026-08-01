@@ -1,6 +1,6 @@
 {
   "business_name": "SOMO Tree Service",
-  "tagline": "Family owned tree care serving the Ozark and Branson Tri-Lakes area, fully licensed and insured.",
+  "tagline": "Family owned, fully licensed tree care for the Branson Tri-Lakes area",
   "phone": "(417) 416-4514",
   "phone_href": "+14174164514",
   "email": "",
@@ -16,56 +16,55 @@
   "hours": {
     "standard": "Call for current hours",
     "emergency_available": true,
-    "emergency_note": "We respond quickly to storm damage, like leaning or split trees that put your home or property at risk. Call to check availability."
+    "emergency_note": "We respond quickly when a tree splits, leans, or comes down after a storm, before it can cause more damage."
   },
   "years_in_business": 4,
   "license_number": "License available upon request",
-  "insurance_info": "Fully licensed and insured",
+  "insurance_info": "Fully licensed and insured, we treat your property as if it were our own.",
   "certifications": [],
   "services_offered": [
     {
       "name": "Tree Removal",
       "slug": "tree-removal",
-      "description": "When a tree is dead, dying, leaning, or structurally weakened, it's not just an eyesore, it's a risk to your home, your car, and your family. We take it down safely so you don't have to worry about it coming down on its own terms.",
-      "signs_you_need_it": "The tree is leaning more than it used to, has dead branches throughout the canopy, shows fungus or peeling bark at the base, or is visibly split or cracked."
+      "description": "We take down trees that are dead, damaged, or too close to your home, safely and without leaving a mess behind.",
+      "signs_you_need_it": "A tree is leaning, hollow, dropping large limbs, or growing too close to your house or power lines."
     },
     {
       "name": "Storm Damage & Emergency Tree Service",
       "slug": "storm-damage-emergency-tree-service",
-      "description": "After a storm, a damaged tree can turn a bad day into a disaster if it's left leaning toward your house or a neighboring property. We get out to the site, assess the danger, and remove the hazard before it gets worse.",
-      "signs_you_need_it": "A tree split at the base, is leaning toward a structure after high winds, or has large broken limbs hanging overhead."
+      "description": "When a tree splits at the base or comes down in a storm, we get there fast to remove it before it does more damage to your property.",
+      "signs_you_need_it": "A tree has fallen or is leaning onto your home, car, or fence, or split during high winds and could go down further."
     },
     {
       "name": "Tree Trimming & Pruning",
       "slug": "tree-trimming-pruning",
-      "description": "Overgrown limbs near your roofline or power lines are a problem waiting to happen. Regular trimming keeps your trees healthy and keeps heavy branches away from your house, your roof, and your driveway.",
-      "signs_you_need_it": "Branches are touching or scraping the roof, growth is blocking light to your yard, or limbs are hanging low over walkways and driveways."
+      "description": "Regular trimming keeps your trees healthy and keeps heavy or dead limbs from becoming a hazard near your home.",
+      "signs_you_need_it": "Branches are hanging over your roof, driveway, or power lines, or the tree looks overgrown and unbalanced."
     },
     {
       "name": "Stump Grinding & Removal",
       "slug": "stump-grinding-removal",
-      "description": "A leftover stump isn't just in the way of mowing the lawn, it can attract pests and rot that spreads to nearby trees. We grind it down so you get your yard back, flat and usable.",
-      "signs_you_need_it": "You've had a tree removed and are left with a stump, or an old stump is sprouting new shoots or showing signs of insect activity."
+      "description": "We grind or remove leftover stumps so you get your yard back and don't have to deal with tripping hazards or regrowth.",
+      "signs_you_need_it": "You've got an old stump taking up yard space, attracting bugs, or getting in the way of mowing or landscaping."
     },
     {
-      "name": "Brush Removal & Land Clearing",
-      "slug": "brush-removal-land-clearing",
-      "description": "Thick brush and overgrowth can hide problems on your property and make land unusable. We clear it out so you can see what you're working with, whether that's building, planting, or just having a cleaner yard.",
-      "signs_you_need_it": "Overgrown brush is taking over a section of your property, or you're preparing land for construction, fencing, or landscaping."
+      "name": "Brush Removal",
+      "slug": "brush-removal",
+      "description": "We clear out brush and debris so your property looks clean and there's less risk of pests or fire hazards.",
+      "signs_you_need_it": "Overgrown brush is piling up on your property after storm cleanup or land clearing work."
     }
   ],
   "unique_selling_points": [
-    "Family owned and operated, not a franchise crew showing up in unmarked trucks",
-    "Fully licensed and insured",
-    "Free estimates and assessments before any work starts",
-    "Bucket truck service for tall or hard-to-reach trees",
-    "Fast response to storm-damaged trees leaning toward homes or other structures",
-    "Serves a wide area across Southwest Missouri, including Ozark, Galena, and the Branson Tri-Lakes area"
+    "Family owned and fully licensed and insured",
+    "We treat your property as carefully as we'd treat our own",
+    "Fast response when storm-damaged trees put your home at risk",
+    "Accepts credit cards and offers a military discount",
+    "Serving the Ozark, Galena, and Branson Tri-Lakes area"
   ],
   "reviews": [],
-  "business_story": "SOMO Tree Service got its start in 2020 as a family owned operation based out of Galena, Missouri, and has grown into a trusted name for tree work across Ozark, Galena, and the Branson Tri-Lakes area. Owner Shiloh Brown built the business on showing up, doing the work right, and being upfront with homeowners about what their property actually needs, whether that's a free assessment on a dead tree in the yard or an emergency call after a storm splits a tree at the base. The team handles everything from routine trimming and stump grinding to full tree removal and storm cleanup, using a bucket truck to reach the tall or awkward jobs other crews turn down.",
+  "business_story": "SOMO Tree Service is a family owned tree service started in 2020 by owner Shiloh Brown, serving the Ozark, Galena, and Branson Tri-Lakes area of Southwest Missouri. We're fully licensed and insured, and we handle every job, from trimming to full tree removal to storm cleanup, with the same care we'd want for our own property. When a tree splits or comes down in a storm, we show up quick to get it handled safely before it causes more damage.",
   "social_links": {
-    "facebook": "https://www.facebook.com/SOMOTreeService",
+    "facebook": "facebook.com/SOMOTreeService",
     "google_business_profile": ""
   },
   "logo": null

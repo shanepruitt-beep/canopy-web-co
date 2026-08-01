@@ -1,6 +1,6 @@
 {
   "business_name": "Twilight Tree and Landscapes",
-  "tagline": "Preservation-first tree care for Ozark, Springfield, and the rest of Southwest Missouri",
+  "tagline": "Straightforward tree care for the Ozarks, done right the first time.",
   "phone": "(417) 319-4819",
   "phone_href": "+14173194819",
   "email": "",
@@ -16,73 +16,66 @@
     ]
   },
   "hours": {
-    "standard": "Call or text anytime, most inquiries get a response within the hour",
+    "standard": "Contact for scheduling, free estimates available",
     "emergency_available": true,
-    "emergency_note": "Emergency tree services available for storm damage and hazardous trees"
+    "emergency_note": "Emergency tree services offered for storm damage and hazardous trees"
   },
   "years_in_business": null,
-  "license_number": "ISA Certified Arborist #WE-12752A. Business license available upon request.",
-  "insurance_info": "Carries $2 million in liability coverage. Proof of insurance available upon request.",
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured with $2 million in general liability coverage",
   "certifications": [
-    "ISA Certified Arborist (WE-12752A)"
+    "ISA Certified Arborist (Certification #WE-12752A)"
   ],
   "services_offered": [
     {
       "name": "Tree Removal",
       "slug": "tree-removal",
-      "description": "When a tree is too far gone or too close to your house to risk waiting, we bring it down safely with zero damage to your property. You get a fair, upfront price before anything starts.",
-      "signs_you_need_it": "Leaning trees, dead or dying limbs, cracked trunks, or a tree growing too close to your roof or power lines."
+      "description": "When a tree is putting your house, garage, or family at risk, we take it down safely and cleanly, with no damage to what matters most on your property.",
+      "signs_you_need_it": "Leaning trees, large dead limbs, trees growing too close to your roofline or power lines, or trees showing signs of root or trunk decay."
     },
     {
       "name": "Storm Damage & Emergency Tree Service",
       "slug": "storm-damage-emergency-tree-service",
-      "description": "After a storm, a fallen or split tree isn't just an eyesore, it's a safety risk sitting on your property. We respond fast to get hazardous trees and debris cleared so your family and home are protected.",
-      "signs_you_need_it": "A tree or large limb has come down on or near your house, fence, car, or power line after a storm."
+      "description": "After a storm hits, a fallen or split tree can turn into a safety hazard fast. We respond to get dangerous trees off your property and your life back to normal.",
+      "signs_you_need_it": "A tree or large limb has come down on your property, a tree is cracked or leaning after high winds, or you need a hazard evaluated before it falls on its own."
     },
     {
       "name": "Tree Trimming & Pruning",
       "slug": "tree-trimming-pruning",
-      "description": "Regular pruning done to ANSI A300 standards keeps your trees healthy and keeps heavy or dead limbs from becoming a hazard over your house, driveway, or yard.",
-      "signs_you_need_it": "Overhanging branches near the roofline, dense canopies blocking light, or dead wood sitting above places you walk or park."
+      "description": "Proper pruning keeps your trees healthy, looking good, and less likely to drop heavy limbs on your house, car, or fence line.",
+      "signs_you_need_it": "Branches hanging over your roof or driveway, thinning canopy, or limbs that block light or scrape your house in the wind."
     },
     {
       "name": "Stump Grinding & Removal",
       "slug": "stump-grinding-removal",
-      "description": "An old stump isn't just in the way, it can attract pests and become a tripping hazard. We grind it down so you get your yard space back.",
-      "signs_you_need_it": "A leftover stump in the yard that's sprouting suckers, attracting insects, or blocking landscaping plans."
+      "description": "Get rid of the eyesore and tripping hazard left behind after a tree comes down, so you can actually use your yard again.",
+      "signs_you_need_it": "A leftover stump is in the way of mowing, landscaping, or a new project, or it's sprouting new growth you don't want."
     },
     {
-      "name": "Shrub, Hedge & Ornamental Plant Care",
-      "slug": "shrub-hedge-ornamental-plant-care",
-      "description": "If it's woody and growing in your yard, we shape and maintain it so your landscaping stays healthy and looks intentional, not overgrown.",
-      "signs_you_need_it": "Overgrown hedges, misshapen shrubs, or ornamental plants that haven't been shaped in a while."
+      "name": "Land Clearing",
+      "slug": "land-clearing",
+      "description": "Clear out overgrown trees, brush, and vegetation so you can open up your property for building, planting, or just enjoying the space.",
+      "signs_you_need_it": "You're planning new construction, dealing with overgrown lots, or need a wooded area opened up for use."
     },
     {
-      "name": "Tree Planting",
-      "slug": "tree-planting",
-      "description": "Removing a tree doesn't have to mean losing tree cover on your property. When you have a tree removed, we'll plant a new one elsewhere on your lot at no charge, and we also offer planting on its own.",
-      "signs_you_need_it": "You just had a tree removed and want to replace the shade or privacy it provided, or you're adding new trees to your landscape."
-    },
-    {
-      "name": "Tree Health Assessments",
-      "slug": "tree-health-assessments",
-      "description": "An ISA Certified Arborist walks your property and tells you honestly which trees are healthy, which are at risk, and what to do about it, before you spend money on work you don't need.",
-      "signs_you_need_it": "You're not sure if a tree is dying, hazardous, or simply needs routine care, and want an expert opinion before making a decision."
+      "name": "Tree Planting & Health Care",
+      "slug": "tree-planting-health-care",
+      "description": "An ISA Certified Arborist checks on the health of your trees and plants new ones where needed, so your property stays valuable and looking good for years to come.",
+      "signs_you_need_it": "You just had a tree removed and want a replacement, or you're not sure if a tree on your property is healthy or declining."
     }
   ],
   "unique_selling_points": [
-    "Led by Tony Kerley, an ISA Certified Arborist with over a decade of hands-on tree care experience",
-    "$2 million in liability coverage protects your property on every job",
-    "Free tree health assessment with every visit, a $200 value",
-    "Remove a tree with us and we'll plant a new one on your property for free",
-    "Fast response, usually within the hour, with on-site estimates the same day or next day",
-    "Upfront, honest pricing with no inflated quotes or bait-and-switch discounts",
-    "A small local crew, so pricing tends to come in below the bigger companies"
+    "Led by an ISA Certified Arborist with over a decade of hands-on tree care experience",
+    "Work performed to ANSI A300 and ISA industry standards, not just guesswork",
+    "Backed by $2 million in general liability insurance",
+    "Small, local crew, which means pricing that tends to come in below the bigger companies",
+    "Free, no-obligation estimates and a complimentary tree health assessment from a certified arborist",
+    "First-time customers save an extra $50"
   ],
   "reviews": [],
-  "business_story": "Twilight Tree and Landscapes is run by Tony Kerley, an ISA Certified Arborist based in Ozark, Missouri. His approach is preservation-first: before anything comes down, he wants to understand your property and your trees, not just quote a job. That's part of why every visit includes a free tree health assessment, so you know exactly what's going on before any work starts. The crew handles everything from removals and storm cleanup to trimming, stump grinding, and the shrubs and ornamental plants around your house. If a tree has to come out, they'll plant a new one on your property at no extra cost. It's a small, local operation serving Ozark, Springfield, Nixa, Republic, Branson, and the surrounding area, built around giving homeowners a straight answer and a fair price instead of a sales pitch.",
+  "business_story": "Twilight Tree and Landscapes is run by Tony Kerley, an ISA Certified Arborist who's spent his career learning trees inside and out so homeowners in the Ozarks don't have to guess whether their trees are safe. As a small, local crew based in Ozark, MO, we handle everything from routine trimming to emergency storm cleanup for folks throughout Springfield, Nixa, Republic, Branson, and the rest of Southwest Missouri. We stick to real industry standards on every job and keep our pricing honest, because we'd rather earn your trust than just make a sale.",
   "social_links": {
-    "facebook": "facebook.com/twilighttreeandlandscape/services/",
+    "facebook": "",
     "google_business_profile": ""
   },
   "logo": null

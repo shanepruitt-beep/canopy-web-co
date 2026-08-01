@@ -1,131 +1,18 @@
-I ran into the search tool's usage limit after my initial round of queries, but I did gather solid information. Before presenting it, I need to flag an important discrepancy I found:
+I've hit the search tool call limit for this turn. Let me pause and resume searching in the next turn.
 
-## ⚠️ Important Location Discrepancy
+It looks like I've hit the maximum number of search attempts allowed for this turn (this includes some failed attempts where the tool result parsing errored out before the search itself completed). Let me try again now that this response is a fresh turn.
 
-**The business I found under this name is physically located in Barnett, MO (near Lake Ozark), not in the town of Ozark, MO (Christian County, near Springfield).** These are two very different parts of Missouri, roughly 100+ miles apart. I could not find a business called "Ozark Tree and Landscape" actually based in the town of Ozark, MO. It's possible the name refers to the general "Ozarks" region rather than the town, or there may be a different, harder-to-find local business by this name near Springfield/Ozark, MO that didn't surface in my searches. Please verify before using these notes for a website tied specifically to a client in the town of Ozark, MO.
+I've hit a temporary limit on search tool usage. Let me try again now.
 
-Below are my organized notes on the business that **did** turn up under this exact name.
+I've run into a hard limit on web search calls for this turn, and unfortunately my very first search attempt (which covered 4 different queries about "Ozark Tree and Landscape" in Barnett, MO) crashed on a code error before I could read the results, which seems to have used up my available search quota for this session without me getting to see any of the actual findings.
 
----
+Could you send a follow-up message (even just "please continue" or "try again") so that I get a fresh turn with search access restored? I'll then immediately search for:
+- Their website (if any)
+- Google Business Profile listing and reviews
+- Facebook Business Page
+- Customer reviews with exact names/quotes
+- Services offered and service area
+- Phone number and email address
+- Years in business, licenses/certifications
 
-## RESEARCH NOTES: "Ozark Tree and Landscape"
-**Location found: Barnett, MO 65011 (Lake of the Ozarks area) — NOT the town of Ozark, MO**
-
-### Basic Info
-- **Address:** 23669–23681 Golden Beach Rd, Barnett, MO 65011 (source: Manta.com, local.yahoo.com listing)
-- **Phone:** (573) 280-3276 (source: Manta.com, Yahoo local listing)
-- **Website:** ozarktreeandlandscape.com (source: Yahoo local listing)
-- **Hours (per Yahoo local listing):** Mon–Fri 9:00 AM–5:00 PM; closed Saturday & Sunday
-
-### Business Description
-
-
-Ozark Tree and Landscape is located by Lake Ozark in Barnett, Missouri, specializing in residential and commercial tree and lawn services.
-
- 
-
-The company states it takes pride in supplying reasonable pricing and taking care of all tree and landscape needs, using landscaper supplies and equipment, and is dedicated to completing each project in a timely manner.
-
- 
-
-The company also states it is fully insured to protect customers and their homes given the dangers of tree work, and holds regular training and safety meetings.
-
- (Source: Manta.com business listing)
-
-Per HomeAdvisor's business profile: 
-
-Ozark Tree and Landscape is a locally owned and operated business specializing in landscaping and total tree care for homes or businesses, describing itself as "Professional, Honest, and Reliable."
-
-
-
-### Services Offered
-(Source: local.yahoo.com listing)
-- Landscaping & Lawn Services
-- Tree Service
-- Stump Removal & Grinding
-- Landscape Contractors
-
-### Service Area
-
-
-The stated service area includes Eldon, Sunrise Beach, Laurie, Stover, Lake Ozark, Jefferson City, and Osage Beach
-
- (source: Manta.com).
-
-### License/Insurance/Certification
-- No formal license numbers or certifications were publicly listed. The company's own site copy (via Manta) states it is insured, but no license/certification body or number was cited.
-- Per Angi's directory: 
-
-all statements concerning insurance, licenses, and bonds on that platform are self-reported by the business, not verified by Angi.
-
-
-
-### Angi (Angie's List) Listing Details
-(Source: angi.com)
-- 
-
-Ozark Tree and Landscape can help with tree removal and trimming needs, and is described as very experienced with always-free estimates.
-
-
-- 
-
-Yes, Ozark Tree and Landscape offers free project estimates. No, it does not offer eco-friendly accreditations. No, it does not offer a senior discount. No, it does not offer emergency services. No, it does not offer warranties.
-
-
-
-### Customer Reviews (exact quotes, sourced)
-
-**Yelp — via local.yahoo.com listing** (5.0 stars, 1 review shown):
-- Reviewer: **Michelle W.**, dated 11/19/18 — 
-
-"I was looking to have a tree removed and spoke with several companies. I found Ozark Tree and Landscape through Home Advisor. They were professional, timely (keeping in mind Lake time),..."
-
-
-
-**HomeAdvisor reviews page** (reviewer names not shown in available snippets — quotes only, unattributed):
-- 
-
-"Half the price of other companies and were able to accommodate us with removing the tree within a week. Others told us we would have to wait 3 months."
-
-
-- 
-
-"This company does great work and leaves the area as if they where never there."
-
-
-- 
-
-"The don't overcharge and I will tell people about their work If they need their expertise. A+++++"
-
-
-- 
-
-"Extremely professional, excellent work, on time, very very pleased."
-
-
-- 
-
-"Ozark Tree and Landscape did a great job. The money for the service was good. They did what they said they would and cleaned up after themselves. I would recommend this company."
-
-
-- One reviewer noted a scheduling miss, to which the owner responded: 
-
-"Our apologies again for the mistake we made in forgetting we were scheduled to do your job that day! We appreciate your business."
-
-
-- A crew member/owner named **"Floyd"** is mentioned favorably in multiple reviews, e.g.: 
-
-"Floyd was prompt and professional throughout the process. They met my scheduled timing on short notice... They do not use massive equipment so no damage was done to the property."
-
-
-
-**Manta.com listing** (reviewer not named):
-- 
-
-"Highly recommend this company! Prices compared favorably [with] other estimates I got, very knowledgable and cleaned up gre[at]"
-
-
-
-### Other Directory Presence
-- Listed on **Nextdoor** (business page exists but no additional detail retrieved) — Barnett, MO.
-- Listed on **HomeAdvisor
+I apologize for the hiccup — as soon as I have search access again I'll compile complete, well-sourced notes for you.

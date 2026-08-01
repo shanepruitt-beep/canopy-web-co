@@ -1,121 +1,108 @@
-Found their own website, Angi, and HomeAdvisor listings. Let me dig into each for details, reviews, phone number, services, and Google Business Profile.
+Now I have enough confirmed data to compile organized research notes. I attempted additional targeted searches (for phone number, email, Google reviews, BBB listing, and license details), but the search tool hit its usage limit for this session before those could return results — so I'm compiling notes strictly from what was retrieved.
 
-Let me pause and retry the search tool after a brief moment, using the same query set already returned to gather more from the cached results I have.
+## Research Notes: Ozark Valley Earthworks (Ozark, MO)
 
-This is the full content available from the search snippet - no phone number included. Let me try the search tool once more to see if it's recovered, and check the Angi listing's full content for more details (categories list was cut off earlier).
+**IDENTITY / OVERVIEW**
+- Business name: Ozark Valley Earthworks (listed as "Ozark Valley Earthworks, Inc" on contractor directory sites)
+- Self-described as a 
 
-I was able to gather solid information before hitting the search tool's usage limit for this session. Here are the compiled research notes based on what was actually found — anything not found (like reviews or a phone number) has been left out rather than guessed.
+family-owned business dedicated to providing high-quality Excavation, Earthworks, Concrete and Hardscape services throughout the Springfield, Missouri area
 
----
-
-**RESEARCH NOTES: Ozark Valley Earthworks (Ozark, MO)**
-
-**Sources found:**
-- Company website: ozarkvalleyearthworks.com
-- Angi listing: angi.com/companylist/us/mo/springfield/ozark-valley-earthworks-inc-reviews-1.htm
-- HomeAdvisor listing: homeadvisor.com/rated.OzarkValleyEarthworks.161001497.html
-- Facebook page: facebook.com/profile.php?id=61569736255766 (page exists but no public description/content available via search — would need direct visit for posts, phone, hours, photos)
-- HomeAdvisor also lists them as a matched pro on a general "Tree Service Experts in Ozark, MO" directory page
-
-**Business name / legal entity**
+ (Source: Angi/HomeAdvisor listing text, echoed on their own site)
 - 
 
-"At Ozark Valley Earthworks, we pride ourselves on being a family-owned business dedicated to providing high-quality Excavation, Earthworks, Concrete and Hardscape services throughout the Springfield, Missouri area."
+They combine industry expertise with the values of hard work, honesty, and personalized service that come with being a local, family-run business
 
- (Angi/HomeAdvisor/own site, consistent wording across all three)
-- Listed on Angi/HomeAdvisor under the formal name "Ozark Valley Earthworks, Inc" — suggesting it's incorporated.
-- Service area described as Springfield, MO area / "Southwest Missouri" more broadly, which includes Ozark, MO.
+, and describe themselves as 
 
-**Services offered**
-From the company's own website: 
+a locally owned and operated company, taking pride in their reputation for honesty, reliability, and quality work
 
-"we offer a comprehensive range of excavation contractor and earthworks services tailored to meet the diverse needs of our clients in the Springfield, Missouri area. Our services include precision grading and excavation for new construction and landscaping, land clearing for residential and commercial development, eco-friendly forestry mulching, installation of culverts and drainage solutions, and expert concrete services for Driveways, sidewalks foundations and pads."
+ (Source: Angi/HomeAdvisor)
+- Marketing tagline positions them as 
 
+the trusted name in Southwest Missouri for all your excavation and earthworks needs
 
+ (Source: Angi/HomeAdvisor)
 
-Further detail from the site's service breakdown:
-- 
+**WEBSITE**
+- Official site: ozarkvalleyearthworks.com
+- Site describes: 
 
-"Grading & Excavation: Preparing land for new construction, foundations, and landscaping with precision."
-
-
-- 
-
-"Land Clearing: Clearing trees, brush, and debris for residential and commercial development."
+a comprehensive range of excavation contractor and earthworks services tailored to meet the diverse needs of clients in the Springfield, Missouri area
 
 
-- 
+- Listed services from the website: 
 
-"Forestry Mulching: Eco-friendly, efficient clearing using mulching machines that leave minimal environmental impact."
-
-
-- 
-
-"Culverts & Drainage Solutions: Installing drainage systems to prevent water buildup and erosion, protecting your property."
+precision grading and excavation for new construction and landscaping, land clearing for residential and commercial development, eco-friendly forestry mulching, installation of culverts and drainage solutions, and expert concrete services for driveways, sidewalks, foundations and pads
 
 
+- Additional service breakdown from the site: 
 
-From the Angi listing, additional specific service categories are named: 
-
-"Concrete Flatwork Repair & Resurface, Poured Concrete Wall Service, Concrete Foundation Installation, +10 more"
-
- (full list of 13 total categories not shown in the search snippet — the site itself groups them as Excavation, Earthworks, Concrete, and Hardscape services).
-
-**Company description / values (repeated verbatim across own site, Angi, and HomeAdvisor)**
+Grading & Excavation - preparing land for new construction, foundations, and landscaping with precision; Land Clearing - clearing trees, brush, and debris for residential and commercial development; Forestry Mulching - eco-friendly, efficient clearing using mulching machines that leave minimal environmental impact; Culverts & Drainage Solutions - installing drainage systems to prevent water buildup and erosion, protecting your property
 
 
-"We combine industry expertise with the values of hard work, honesty, and personalized service that come with being a local, family-run business. As a locally owned and operated company, we take pride in our reputation for honesty, reliability, and quality work. Our goal is to provide every client with efficient, cost-effective solutions tailored to their unique needs, while ensuring the highest standards of safety and environmental responsibility."
+- No phone number, email address, or license number was visible in the indexed search-result text from the site.
+
+**FACEBOOK PAGE**
+- Found: "Ozark Valley Earthworks | Springfield MO" — facebook.com/profile.php?id=61569736255766
+- The page's about/description text was not accessible via search ("We cannot provide a description for this page right now"). No reviews, phone, or email could be retrieved from this source with the searches completed.
+
+**DIRECTORY LISTINGS (Angi / HomeAdvisor)**
+- Both Angi and HomeAdvisor host near-identical profiles for "Ozark Valley Earthworks, Inc," listed under Springfield, MO.
+- Services listed on directory: 
+
+Excavation, Earthworks, Concrete and Hardscape services, plus Concrete Flatwork Repair & Resurface, Poured Concrete Wall Service, Concrete Foundation Installation, and 10+ more listed services
 
 
+- Business hours (as listed): 
+
+Monday: 7:30 AM–5:00 PM, Tuesday: 7:30 AM–5:00 PM, Wednesday: 7:30 AM–5:00 PM, Thursday: 7:30 AM–5:00 PM, Friday: 7:30 AM–5:00 PM, Saturday: Closed, Sunday: Closed
 
 
-"Let Ozark Valley Earthworks handle your next project with the trust and care that only a family-owned business can provide."
+- Payment methods: 
+
+accepts CreditCard as a form of payment
 
 
+- Reviews: 
 
-**Hours of operation** (from Angi/HomeAdvisor listing)
+the profile is new on Angi and new on HomeAdvisor, with "Be the first to write them a review!" shown on both platforms
 
+ — meaning **no customer reviews currently exist** on either directory (as of the time of this search).
+- Licensing/insurance: Both platforms show only the standard boilerplate disclaimer — 
 
-"Monday: 7:30 AM - 5:00 PM Tuesday: 7:30 AM - 5:00 PM Wednesday: 7:30 AM - 5:00 PM Thursday: 7:30 AM - 5:00 PM Friday: 7:30 AM - 5:00 PM Saturday: Closed Sunday: Closed"
+"All statements concerning insurance, licenses, and bonds are informational only, and are self-reported"
 
+ — with no specific license number or certification stated for this business.
 
+**SERVICE AREA**
+- Repeatedly described as serving 
 
-**Payment & policies** (Angi/HomeAdvisor)
+the Springfield, Missouri area
 
+, with broader marketing language referring to 
 
-"Ozark Valley Earthworks, Inc accepts the following forms of payment: CreditCard"
+Southwest Missouri
 
+ generally. (Ozark, MO is a suburb within this Springfield-area/Southwest Missouri region.)
 
-
-
-"Yes, Ozark Valley Earthworks, Inc offers free project estimates. No, Ozark Valley Earthworks, Inc does not offer eco-friendly accreditations. No, Ozark Valley Earthworks, Inc does not offer emergency services."
-
-
-
-**Reviews**
-- No actual customer reviews were found. Both major review platforms indicate the company is a new/unreviewed listing: 
-
-"This pro is new on Angi.Be the first to write them a review! This pro is new on Homeadvisor.Be the first to write them a review!"
-
-
-- No reviews were found on Google, Facebook, Yelp, or BBB in search results either.
-
-**Licensing/certification**
-- No specific license number or certification was publicly stated for this business. The only licensing-related text found is standard platform boilerplate: 
-
-"All statements concerning insurance, licenses, and bonds are informational only, and are self-reported. Since insurance, licenses and bonds can expire and can be cancelled, homeowners should always check such information for themselves."
-
- This is generic Angi/HomeAdvisor disclaimer text, not a specific credential claimed by the company.
-
-**Not found (left out rather than guessed):**
+**NOT FOUND (searched for but unavailable in results gathered)**
 - Phone number
-- Street address / precise location details beyond "Ozark/Springfield, MO area, Southwest Missouri"
-- Owner's name
+- Email address
+- Named customer reviews with direct quotes (none exist yet on Angi/HomeAdvisor; Facebook reviews section wasn't accessible)
+- Google Business Profile listing details (not surfaced in results)
+- Better Business Bureau (BBB) listing
 - Years in business / founding date
-- BBB profile or rating
-- Any actual customer review text or reviewer names
-- Facebook page content (posts, photos, listed phone number) — the page exists but its description wasn't retrievable through search
+- Specific license or certification numbers
+- Owner/operator name(s)
 
----
+**IMPORTANT DISAMBIGUATION NOTE**
+Several similarly-named but distinct businesses turned up in searches and should NOT be confused with Ozark Valley Earthworks:
+- Ozark Mountain Earthworks (ozarkmountainearthworks.com) — different company, different phone (417-693-7593)
+- Earthworks Gardens (earthworksgardens.com) — landscaping company, Springfield MO
+- Earthworks of the Ozarks (Facebook) — located in Brandsville, MO
+- Ozland Earthworks (Facebook)
+- 417 Earthworks LLC (Facebook, based in Ozark, MO — a different, separate excavation company despite being in the same town)
 
-**Note on research limitations:** The web search tool reached its usage limit partway through this session, which prevented me from digging further into the Facebook page directly, checking Google Business Profile/Google Maps directly, or searching specifically for a phone number and BBB listing in additional queries. If you'd like, I can resume searching in a follow-up to try to fill in the phone number, address, and check Google/Facebook directly once the tool is available again.
+**SUMMARY FOR WEBSITE PROJECT PURPOSES**
+Confirmed, usable facts: business name, family-owned positioning, service list (excavation, grading, land clearing, forestry mulching, culverts/drainage, concrete work for driveways/sidewalks/foundations/pads), service area (Springfield/Southwest Missouri region including Ozark), operating hours, official website URL, and Facebook page URL. No verified phone number, email, or customer review quotes were located in the searches completed — these should be gathered by contacting the business directly or via a follow-up search session, since a search-limit was hit before Google Business Profile, BBB, and additional review sources could be checked.

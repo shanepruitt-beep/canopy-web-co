@@ -1,81 +1,74 @@
 {
-  "business_name": "Oneys Tree Removal and Firewood Services",
-  "tagline": "All Your Tree Needs, Handled Right Here in the 417",
-  "phone": "(417) 425-6351",
-  "phone_href": "+14174256351",
+  "business_name": "Ozark Valley Earthworks",
+  "tagline": "The trusted name in Southwest Missouri for all your excavation and earthworks needs.",
+  "phone": "",
+  "phone_href": "",
   "email": "",
   "address": {
     "city": "Ozark",
     "state": "MO",
     "service_area": [
+      "Springfield",
       "Ozark"
     ]
   },
   "hours": {
-    "standard": "Call for current hours and availability",
+    "standard": "Mon-Fri 7:30 AM - 5:00 PM",
     "emergency_available": false,
-    "emergency_note": "Emergency and storm response hours not published, call to check same-day availability"
+    "emergency_note": "Emergency or after-hours service is not specifically advertised at this time. Standard business hours apply."
   },
-  "years_in_business": 6,
-  "license_number": "License available upon request",
-  "insurance_info": "Insurance information available upon request",
+  "years_in_business": null,
+  "license_number": "License information available upon request",
+  "insurance_info": "Licensed and insured (self-reported); verification available upon request",
   "certifications": [],
   "services_offered": [
     {
-      "name": "Tree Removal",
-      "slug": "tree-removal",
-      "description": "Whether it's one tree crowding your yard or several that need to come down, we take care of the whole job so you don't have to worry about it falling on your house, your fence, or your family.",
-      "signs_you_need_it": "A tree leaning toward your house, dead branches dropping in the yard, or a trunk that's hollow, cracked, or rotting at the base."
+      "name": "Tree & Land Clearing",
+      "slug": "land-clearing",
+      "description": "We clear trees, brush and debris from your property so you can build, landscape, or just get your land back without dealing with the mess yourself.",
+      "signs_you_need_it": "An overgrown lot, downed limbs scattered around, or land you can't use because trees and brush are in the way."
     },
     {
       "name": "Storm Damage & Emergency Tree Service",
       "slug": "storm-damage-emergency-tree-service",
-      "description": "When a storm drops a tree or limb on your property, you need it handled fast and safely so your family and your home are out of danger, not sitting around waiting.",
-      "signs_you_need_it": "A tree or large limb down after a storm, a tree resting on your roof, power line, or car, or storm damage blocking your driveway."
+      "description": "When storms knock trees down on your property, we get them removed and your yard cleared out so you can get back to normal.",
+      "signs_you_need_it": "A tree has fallen on or near your home, your driveway is blocked, or storm debris is piling up and needs to go."
     },
     {
-      "name": "Tree Trimming & Pruning",
-      "slug": "tree-trimming-pruning",
-      "description": "Sometimes a tree doesn't need to come down, it just needs the right limbs taken off so it stays healthy and stops dropping branches near your house, driveway, or power lines.",
-      "signs_you_need_it": "Overgrown limbs hanging near your roof or power lines, branches that block light or paths, or a tree that looks lopsided or overcrowded."
+      "name": "Forestry Mulching",
+      "slug": "forestry-mulching",
+      "description": "We use mulching machines to clear brush and small trees right on-site, so there's less hauling, less mess, and less impact on the rest of your land.",
+      "signs_you_need_it": "You need land cleared but want to avoid burn piles, dump truck costs, or heavy erosion afterward."
     },
     {
-      "name": "Tree Cabling & Bracing",
-      "slug": "tree-cabling-bracing",
-      "description": "We support weak or splitting limbs with cabling and bracing so a tree you love doesn't have to come down, and doesn't become a hazard during the next storm.",
-      "signs_you_need_it": "A tree with a split trunk, a heavy limb that sags or cracks in wind, or multiple trunks growing from one base."
+      "name": "Grading & Excavation",
+      "slug": "grading-excavation",
+      "description": "We prepare your land properly before you build, so your foundation, driveway, or landscaping starts off level and solid.",
+      "signs_you_need_it": "You're planning new construction, a driveway, or a landscaping project and need the ground shaped and leveled first."
     },
     {
-      "name": "Disease & Insect Management",
-      "slug": "disease-insect-management",
-      "description": "We treat trees affected by disease or insect damage so you can catch problems early and protect the tree, and your property, before it becomes a removal situation.",
-      "signs_you_need_it": "Discolored or thinning leaves, peeling bark, visible insect holes, or a tree that seems to be declining year over year."
+      "name": "Culverts & Drainage Solutions",
+      "slug": "culverts-drainage-solutions",
+      "description": "We install drainage systems that move water away from your property, so you're not stuck dealing with pooling, erosion, or a soggy yard.",
+      "signs_you_need_it": "Water pools in your yard after rain, your driveway is washing out, or erosion is eating away at your land."
     },
     {
-      "name": "Tree Planting",
-      "slug": "tree-planting",
-      "description": "We help you plant new trees the right way so they take root and grow strong instead of struggling or dying within the first year.",
-      "signs_you_need_it": "You want new shade or landscaping trees but aren't sure how to plant them so they'll actually survive."
-    },
-    {
-      "name": "Firewood Sales",
-      "slug": "firewood-sales",
-      "description": "We sell oak firewood by the half cord or full cord, so you've got dependable, ready-to-burn wood without having to source and split it yourself.",
-      "signs_you_need_it": "You're stocking up for the woodstove or fire pit and want quality oak firewood without the hassle."
+      "name": "Concrete Services",
+      "slug": "concrete-services",
+      "description": "We pour and finish concrete for driveways, sidewalks, foundations, and pads, giving you a durable surface built to last.",
+      "signs_you_need_it": "You need a new driveway, walkway, foundation, or pad poured, or your existing concrete is cracked and needs replacing."
     }
   ],
   "unique_selling_points": [
-    "Locally owned and operated, serving the Ozark area and the greater 417 region",
-    "Handles jobs big or small, from a single yard tree to multiple trees at once",
-    "Oak firewood available by the half cord or full cord, straight from the same trusted crew",
-    "Fast response, with a stated response time of about 10 minutes on Yelp",
-    "Accepts Venmo, PayPal, and Cash App for easy, flexible payment",
-    "ASL proficient for accessible communication with all customers"
+    "Family-owned and locally operated, serving the Springfield and Ozark area",
+    "Personalized service built on honesty, reliability, and hard work",
+    "Handles everything from land clearing to concrete work, so you don't need to juggle multiple contractors",
+    "Eco-friendly forestry mulching option that leaves less mess and less impact on your land"
   ],
   "reviews": [],
-  "business_story": "Oneys Tree Removal and Firewood Services started in 2019 as a locally owned operation right here in Ozark, Missouri. Owner Jim O. built the business around a simple idea: take care of whatever a homeowner's trees need, whether that's removing a single tree, clearing several at once, trimming back limbs, or keeping a tree healthy instead of cutting it down. Along the way, the business also started selling oak firewood by the half cord or full cord, so neighbors in the 417 have one local crew they can call for both.",
+  "business_story": "Ozark Valley Earthworks is a family-owned business serving the Springfield, Missouri area with excavation, earthworks, concrete, and hardscape work. Being locally owned and operated, we've built our reputation on hard work, honesty, and personalized service, the kind you get from a local, family-run company rather than a big outside contractor. Whether it's clearing land, grading a site, solving a drainage problem, or pouring concrete, we treat every property like it's our own.",
   "social_links": {
-    "facebook": "",
+    "facebook": "https://facebook.com/profile.php?id=61569736255766",
     "google_business_profile": ""
   },
   "logo": null

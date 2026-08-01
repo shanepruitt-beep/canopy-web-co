@@ -75,6 +75,7 @@ for (const { name, city, state: st, slug } of toProcess) {
     execSync(`node agents/proofread/run-proofread.mjs "${slug}"`, { stdio: 'inherit' });
     execSync(`node agents/onboarding/deploy-preview.mjs "${slug}"`, { stdio: 'inherit' });
     execSync(`node agents/outreach/generate-outreach.mjs "${slug}" Shane`, { stdio: 'inherit' });
+    execSync(`node agents/outreach/create-gmail-draft.mjs "${slug}"`, { stdio: 'inherit' });
     drafted++;
   } catch (err) {
     console.log(`PIPELINE FAILED for ${name}: ${err.message}`);

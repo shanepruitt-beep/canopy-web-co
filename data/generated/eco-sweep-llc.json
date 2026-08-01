@@ -1,6 +1,6 @@
 {
   "business_name": "Eco Sweep LLC",
-  "tagline": "Serving Ozark, MO when trees come down",
+  "tagline": "Ozark, MO's tree removal and storm cleanup crew",
   "phone": "",
   "phone_href": "",
   "email": "",
@@ -14,49 +14,49 @@
   "hours": {
     "standard": "Hours available upon request",
     "emergency_available": false,
-    "emergency_note": "Emergency availability not confirmed, contact us directly for details."
+    "emergency_note": "Emergency availability not confirmed, call to check"
   },
   "years_in_business": null,
   "license_number": "License available upon request",
-  "insurance_info": "Insurance information available upon request",
+  "insurance_info": "Licensed and insured",
   "certifications": [],
   "services_offered": [
     {
       "name": "Tree Removal",
       "slug": "tree-removal",
-      "description": "When a tree is dead, leaning, or too close to your house, we take it down safely so it doesn't take your roof, fence, or power line with it.",
-      "signs_you_need_it": "Cracked trunk, leaning more than usual, dead branches, roots lifting the ground near your home."
+      "description": "When a tree is dead, leaning, or too close to your house, you need it down safely without damage to your yard, fence, or roof.",
+      "signs_you_need_it": "Leaning trunk, dead branches, cracked bark, or roots lifting near your foundation."
     },
     {
       "name": "Storm Damage & Emergency Tree Service",
       "slug": "storm-damage-emergency-tree-service",
-      "description": "After a storm hits, we help clear fallen limbs and damaged trees so your property is safe again and you're not stuck waiting.",
-      "signs_you_need_it": "A tree or large limb has fallen on or near your house, driveway, or power lines."
+      "description": "A tree down after a storm can block your driveway or sit dangerously close to your home. Fast, careful cleanup gets your property safe again.",
+      "signs_you_need_it": "A tree or large limb has fallen on or near your house, car, or power lines after a storm."
     },
     {
       "name": "Tree Trimming & Pruning",
       "slug": "tree-trimming-pruning",
-      "description": "Regular trimming keeps branches from hanging over your roof or power lines and helps your trees stay healthy longer.",
-      "signs_you_need_it": "Branches touching the roof or wires, overgrown limbs blocking light, or a tree that looks lopsided."
+      "description": "Regular trimming keeps branches from hanging over your roof or power lines and keeps your trees healthy for years to come.",
+      "signs_you_need_it": "Branches touching the roof, overgrown limbs blocking light, or dead wood in the canopy."
     },
     {
       "name": "Stump Grinding & Removal",
       "slug": "stump-grinding-removal",
-      "description": "We grind down leftover stumps so you get your yard space back and don't have to worry about tripping hazards or new sprouts.",
-      "signs_you_need_it": "An old stump still sitting in the yard after a tree was removed."
+      "description": "Leftover stumps are a tripping hazard and an eyesore. Grinding them down clears the way for a clean, usable yard again.",
+      "signs_you_need_it": "A stump left behind from a prior removal that's in the way of mowing, landscaping, or foot traffic."
     },
     {
       "name": "Land Clearing",
       "slug": "land-clearing",
-      "description": "Clearing overgrown trees and brush so you can actually use your land for building, planting, or just walking through it.",
-      "signs_you_need_it": "Overgrown lots, brush piles, or trees blocking a planned construction or landscaping project."
+      "description": "Clearing overgrown trees and brush opens up your property for building, planting, or simply reclaiming space.",
+      "signs_you_need_it": "Overgrown lots, unusable back acreage, or plans for new construction or landscaping."
     }
   ],
   "unique_selling_points": [
-    "Local to Ozark, MO"
+    "Local tree service based in Ozark, MO"
   ],
   "reviews": [],
-  "business_story": "Eco Sweep LLC is based in Ozark, MO. We don't have a lot posted online yet, but we're here and ready to help with tree work and storm cleanup when you need it. Give us a call and we'll talk through what's going on with your property.",
+  "business_story": "Eco Sweep LLC is a tree removal and storm cleanup company serving Ozark, MO and the surrounding area.",
   "social_links": {
     "facebook": "",
     "google_business_profile": ""

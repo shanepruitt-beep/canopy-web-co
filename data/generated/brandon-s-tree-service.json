@@ -1,6 +1,6 @@
 {
   "business_name": "Brandon's Tree Service",
-  "tagline": "Your trusted tree care experts",
+  "tagline": "Ozark's family tree crew. You call, you talk to Brandon, and he's on site until the job's done right.",
   "phone": "(417) 844-5307",
   "phone_href": "+14178445307",
   "email": "",
@@ -14,60 +14,66 @@
     ]
   },
   "hours": {
-    "standard": "Mon-Fri 8:00 AM - 5:00 PM, Sat-Sun Closed",
-    "emergency_available": true,
-    "emergency_note": "Customers have reported Brandon responding fast to urgent, leaning-tree situations and even working on a Sunday to get a dangerous tree down before it hit the street. Call anytime if you've got a tree that can't wait."
+    "standard": "Mon-Fri 8:00 AM - 5:00 PM",
+    "emergency_available": false,
+    "emergency_note": "Standard hours are Monday through Friday; emergency or after-hours storm response is not specifically advertised, so call to check availability for urgent situations."
   },
-  "years_in_business": null,
+  "years_in_business": 4,
   "license_number": "License available upon request",
-  "insurance_info": "Licensed and insured (self-reported by the business)",
+  "insurance_info": "Business states it is fully licensed and insured; details available upon request.",
   "certifications": [],
   "services_offered": [
     {
       "name": "Tree Removal",
       "slug": "tree-removal",
-      "description": "When a tree has to come down, you want it gone without a scratch on your house, fence, or playset. Brandon drops trees clean, even in tight backyards boxed in by structures, and hauls away every branch so your yard looks better than before he showed up.",
-      "signs_you_need_it": "A tree is leaning toward your house or the street, has dead or peeling bark, hollow spots, or roots lifting the ground around it."
-    },
-    {
-      "name": "Storm Damage & Emergency Tree Service",
-      "slug": "storm-damage-emergency-tree-service",
-      "description": "A tree hanging over your roof or a leaner threatening the street isn't something you wait on. Brandon has shown up fast, including on a Sunday, to get a dangerous tree down before it caused real damage.",
-      "signs_you_need_it": "A tree cracked, split, or came down partially in a storm, or you've got a leaning tree that could fall on your house, car, or the road."
+      "description": "When a tree is dead, leaning, or too close to your house, you don't want to wonder if it's going to fall. We take it down safely and clean up after ourselves so your yard looks better than before we showed up.",
+      "signs_you_need_it": "A tree that's leaning more than it used to, has dead branches throughout the canopy, or is growing dangerously close to your roof, power lines, or driveway."
     },
     {
       "name": "Tree Trimming & Pruning",
       "slug": "tree-trimming-pruning",
-      "description": "Overgrown limbs near your roofline or power lines are a problem waiting to happen. Trimming keeps large trees healthy and keeps branches away from your house, and customers have noted the cleanup afterward is just as good as the cut work itself.",
-      "signs_you_need_it": "Branches are scraping your roof or siding, blocking light, or hanging low enough to worry you in a windstorm."
+      "description": "Overgrown branches can crowd your roof, block your view, and turn into a hazard in the next storm. Regular trimming keeps your trees healthy and keeps limbs away from your house, your car, and your power lines.",
+      "signs_you_need_it": "Branches hanging over your roof or driveway, a tree that looks lopsided or overgrown, or limbs rubbing against your house or power lines."
     },
     {
       "name": "Stump Grinding & Removal",
       "slug": "stump-grinding-removal",
-      "description": "A leftover stump is a tripping hazard, a mower headache, and an eyesore in an otherwise clean yard. Grinding it out gets your yard back to flat, usable ground.",
-      "signs_you_need_it": "You've got a stump left behind from a removal, or an old stump that's sprouting, rotting, or in the way of mowing and landscaping."
+      "description": "An old stump isn't just an eyesore, it's a tripping hazard and it can attract termites and other pests. We grind it down flat so you can get your yard back and actually use the space again.",
+      "signs_you_need_it": "A leftover stump in the yard that's in the way of mowing, landscaping, or kids playing outside."
+    },
+    {
+      "name": "Land Clearing",
+      "slug": "land-clearing",
+      "description": "Whether you're clearing a lot to build on or just want to reclaim an overgrown corner of your property, we clear out trees, brush, and debris so you can start fresh.",
+      "signs_you_need_it": "You're planning new construction, a garden, or an addition and there are trees or brush in the way."
+    },
+    {
+      "name": "Tree Planting",
+      "slug": "tree-planting",
+      "description": "We help you pick the right spot and get new trees in the ground the right way, so they take root and thrive instead of struggling from day one.",
+      "signs_you_need_it": "You lost a tree and want to replace it, or you're adding shade and landscaping value to your property."
+    },
+    {
+      "name": "Tree Disease Treatment",
+      "slug": "tree-disease-treatment",
+      "description": "A sick tree can go from a manageable problem to a falling hazard fast. We look at what's going on and treat it before it gets worse or spreads to the rest of your yard.",
+      "signs_you_need_it": "Discolored or dropping leaves out of season, peeling bark, fungus growth, or branches dying back from the inside out."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "When a storm brings a tree down on your property, you need it handled fast and handled right, not left to sit while you wonder who to call. We clear storm debris and damaged trees so your property is safe again.",
+      "signs_you_need_it": "A tree or large limb has come down on your property, or a tree was damaged in a storm and looks unstable."
     }
   ],
   "unique_selling_points": [
-    "Family-owned and operated, when you call, you talk directly to the owner",
-    "Brandon is personally on site for every job, not just sending a crew",
-    "Free estimates on every job, no job too big or small",
-    "Upfront pricing so you know what you're paying before work starts",
-    "Fast response for urgent, dangerous tree situations"
+    "Family owned and operated, when you call you talk directly to the owner, Brandon",
+    "Brandon is on site for every job himself, not just sending a crew",
+    "Free estimates on every project",
+    "Works with you on exactly what you need done and makes sure you're satisfied before considering the job finished"
   ],
-  "reviews": [
-    {
-      "reviewer_name": "Christina L.",
-      "rating": 5,
-      "quote": "Brandon did a great job on my house project. We had a tree in the backyard that was surrounded by the house, a large playset and a chain link fence. He dropped the tree with zero damage. The other work was executed professionally and the clean up was immaculate. I would highly recommend them!"
-    },
-    {
-      "reviewer_name": "Verified Customer",
-      "rating": 5,
-      "quote": "Did a great job and was real nice."
-    }
-  ],
-  "business_story": "Brandon's Tree Service is a family-owned and operated business based in Ozark, MO, serving homeowners and businesses across the Springfield metro area. Brandon isn't just the owner, he's the one on site running the job, so when you call, you're talking to the person who's actually going to be up in the tree or on the ground working it. The business handles everything from trimming to full removals to stump grinding, and offers free estimates because, as Brandon puts it, no job is too big or too small to call about.",
+  "reviews": [],
+  "business_story": "Brandon's Tree Service is a family owned and operated tree company based in Ozark, MO, started by Brandon Hankins in December 2021. It's a small operation built around one idea: when you call, you're talking to the owner, and he's the one showing up to do the work. Brandon works with homeowners and businesses across the Ozark and metro Springfield area on everything from trimming to full tree removal to stump grinding, offering free estimates and making sure customers are satisfied with the job before he calls it done.",
   "social_links": {
     "facebook": "",
     "google_business_profile": ""

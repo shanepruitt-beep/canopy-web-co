@@ -1,6 +1,6 @@
 {
   "business_name": "Aaron's Tree Trimming Service",
-  "tagline": "Ozark's Go-To Team for Tree Trimming and Removal Done Right",
+  "tagline": "Ozark's go-to crew for tree trimming and removal done right",
   "phone": "(417) 294-2444",
   "phone_href": "+14172942444",
   "email": "",
@@ -17,54 +17,59 @@
     ]
   },
   "hours": {
-    "standard": "Call for current hours and scheduling",
+    "standard": "Hours available upon request, call to confirm",
     "emergency_available": false,
-    "emergency_note": "Emergency response availability not confirmed, call to ask about storm damage scheduling"
+    "emergency_note": "Emergency availability not confirmed, call ahead to check if we can get to your storm damage quickly."
   },
   "years_in_business": null,
   "license_number": "License available upon request",
-  "insurance_info": "Licensed and insured",
+  "insurance_info": "Insurance information available upon request",
   "certifications": [],
   "services_offered": [
     {
       "name": "Tree Removal",
       "slug": "tree-removal",
-      "description": "When a tree is dead, leaning, or too close to your house, you need it down safely without damage to your roof, fence, or driveway. We handle full tree removal so you don't have to worry about it coming down on its own terms.",
-      "signs_you_need_it": "A tree that's leaning more than it used to, has dead branches throughout the canopy, or has visible rot near the base."
+      "description": "When a tree is dead, leaning, or just too close to your house, we take it down safely without tearing up your yard in the process.",
+      "signs_you_need_it": "A tree that's leaning more than it used to, has dead branches throughout, or is growing too close to your roof, fence, or power lines."
     },
     {
       "name": "Storm Damage & Emergency Tree Service",
       "slug": "storm-damage-emergency-tree-service",
-      "description": "A storm can drop a tree or a limb on your property in seconds. We clear downed trees and damaged limbs so your yard, driveway, and home are safe and usable again.",
-      "signs_you_need_it": "A tree or large limb is down on your property, blocking a driveway, resting on a structure, or hanging precariously after high winds."
+      "description": "After high winds or ice, a fallen or cracked tree can turn into a bigger problem fast. We get out to assess the damage and clear what's putting your property at risk.",
+      "signs_you_need_it": "A tree or large limb down on your property, a split trunk after a storm, or branches hanging over your house, driveway, or power line."
     },
     {
       "name": "Tree Trimming & Pruning",
       "slug": "tree-trimming-pruning",
-      "description": "Overgrown branches can scrape your roof, block power lines, or drop limbs without warning. Regular trimming keeps your trees healthy and keeps your property safe from falling branches.",
-      "signs_you_need_it": "Branches hanging over your roof or power lines, a canopy that looks lopsided or overly thick, or limbs that rub against your house in the wind."
+      "description": "Regular trimming keeps your trees healthy and keeps heavy limbs from becoming a hazard hanging over your house or driveway.",
+      "signs_you_need_it": "Branches rubbing your roof, low limbs blocking your driveway or walkway, or a tree that looks overgrown and lopsided."
     },
     {
-      "name": "Tree Health & Disease Management",
-      "slug": "tree-health-disease-management",
-      "description": "A sick or insect-infested tree can go from a small problem to a safety hazard fast. We check for disease and insect damage and treat or cable/brace trees that need extra support to stay standing.",
-      "signs_you_need_it": "Discolored or dropping leaves out of season, visible insect activity, splitting bark, or a trunk that looks structurally weak."
+      "name": "Tree Cabling & Bracing",
+      "slug": "tree-cabling-bracing",
+      "description": "For trees worth saving but showing weak spots, cabling and bracing gives the structure support so it can keep standing safely for years.",
+      "signs_you_need_it": "A tree with a split trunk, multiple large trunks growing close together, or heavy limbs that show signs of cracking."
     },
     {
-      "name": "Land Clearing & Yard Cleanup",
-      "slug": "land-clearing-yard-cleanup",
-      "description": "Brush, fallen leaves, and overgrown yard debris pile up fast and make your property look neglected. We clear brush, remove leaves, and clean up yards so your property looks cared for again.",
-      "signs_you_need_it": "Thick brush taking over open areas, piles of leaves or yard debris that have built up over a season, or land you want cleared for a new project."
+      "name": "Land Clearing & Brush Removal",
+      "slug": "land-clearing-brush-removal",
+      "description": "We clear out overgrown brush, trees, and debris so you can actually use your land, whether that's for building, planting, or just cleaning up an overgrown lot.",
+      "signs_you_need_it": "An overgrown lot you want to build on, thick brush taking over your fence line, or debris piling up after a storm."
+    },
+    {
+      "name": "Tree Planting & Transplanting",
+      "slug": "tree-planting-transplanting",
+      "description": "Whether you're adding shade to your yard or moving a tree out of harm's way, we handle the planting and transplanting so the tree actually survives the move.",
+      "signs_you_need_it": "You want new trees on your property, or you have a tree planted too close to your house or foundation that needs to be relocated instead of removed."
     }
   ],
   "unique_selling_points": [
-    "Local Ozark, MO business serving Ozark, Fremont Hills, Sparta, Linden, Highlandville, and Chadwick",
-    "High quality work at affordable prices",
-    "5.0 rating on Yelp from customers who've used the service",
-    "Handles everything from routine trimming to full tree removal and yard cleanup"
+    "Local crew that knows Ozark and the surrounding towns, from Sparta to Highlandville to Chadwick",
+    "Handles everything from routine trimming to full tree removal, so you're not calling around to different companies",
+    "Customers describe the crew as professional and quick, dropping large trees without hassle"
   ],
   "reviews": [],
-  "business_story": "Aaron's Tree Trimming Service works out of Ozark, Missouri, taking care of trees for neighbors throughout the area, from Fremont Hills to Sparta to Highlandville. The job is straightforward: trim what needs trimming, take down what needs to come down, and clear away the brush and mess so a property looks the way it should. It's about doing solid work at a fair price for the people who live here.",
+  "business_story": "Aaron's Tree Trimming Service has been taking care of trees for homeowners in Ozark, Missouri and the surrounding towns, offering everything from routine trimming and pruning to full tree removal and land clearing. It's a local operation that knows the area, working in Fremont Hills, Sparta, Linden, Highlandville, and Chadwick in addition to Ozark itself. Whether it's a dead tree that needs to come down or overgrown brush that needs clearing, the goal is straightforward: get the job done safely and leave your property looking better than before.",
   "social_links": {
     "facebook": "https://facebook.com/aaronstreeservice1/",
     "google_business_profile": ""

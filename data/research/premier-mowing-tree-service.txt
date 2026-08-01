@@ -1,126 +1,169 @@
-I attempted additional searches to dig up specific customer reviews (names + quotes) and confirm details from the business's own website, but the search tool hit its usage limit for this session after the initial round of queries. Below are the compiled research notes based on what was successfully retrieved.
+Good, I have a solid set of sources. Let me dig into the key pages: their own website (home, about, services, commercial, skid steer), Facebook, Yelp (for reviews), and Angi (for reviews).
+
+I've gathered substantial information but have hit the search tool's usage limit for this session. Here are the compiled research notes based on everything found:
 
 ---
 
-# Research Notes: Premier Mowing & Tree Service (Ozark, MO)
+**RESEARCH NOTES: Premier Mowing & Tree Service — Ozark, MO**
 
-## Basic Business Info
-- **Business name:** Premier Mowing & Tree Service
-- **Location:** Ozark, MO (Yelp/Facebook listing); Angi listing shows an associated address of 607 North 4th Street, Springfield, MO, filed under "Springfield, MO" service listing category — worth double-checking which is the operating address before publishing. *(Source: Angi)*
-- **Phone number:** 
+**BUSINESS OVERVIEW**
+- Name: Premier Mowing & Tree Service
+- Location: Ozark, MO (also described as serving Springfield, MO area)
+- Owner: Dan (last name listed only as "P." on Yelp — "Dan P. Business Owner"; referred to as "Dan the owner" in a customer review on the company's own homepage)
 
-Phone number · (417) 849-1166
-
- *(Source: Yelp; also confirmed on Facebook as "Call 417-849-1166 now for a FREE QUOTE!")*
-- **Website:** 
-
-premieryardwork.com
-
- *(Source: Yelp listing — was not able to independently crawl the site's own content before search access was cut off)*
-- **Owner:** Listed on Yelp as 
-
-Business owner information · Dan P. Business Owner
-
- *(Source: Yelp)*
-- **Facebook page:** facebook.com/premiermowing — 
-
-"Premier Mowing & Tree Service, Ozark. 141 likes · 13 talking about this. Offering mowing, tree trimming & removal, spring & fall clean-up, and stump removal."
-
- *(Source: Facebook)*
-
-## Years in Business / History
+**YEARS IN BUSINESS**
 - Yelp lists the business as 
 
-Established in 2009
+"Established in 2009."
 
-, with an owner bio noting they 
+ (Source: Yelp)
+- Their own About page states: 
 
-"Started mowing yards many years ago because I was a single father and needed flexible hours. It grew into a love for yard maintenance and now tree work."
+"We have been in business for more than a decade serving Springfield and the surrounding area."
 
- *(Source: Yelp business description, attributed to owner)*
+ (Source: premiermowing.com/about)
+- Commercial services page echoes this: 
 
-## Services Offered
-Consistently listed across Yelp, Angi, and Facebook:
-- 
+"With over a decade of dedicated service, Premier Mowing & Tree Service takes pride in enhancing the aesthetic appeal and functionality of commercial properties throughout the area."
 
-Tree Removal & Tree Trimming, Landscape & Yard Cleanup, Privacy Fence Repair, Commercial & Residential Mowing, Stump Grinding, Trimming Bushes
+ (Source: premiermowing.com/commercial-services)
 
- *(Source: Yelp)*
-- Yelp also categorizes the business under: 
+**WEBSITE**
+- Official site: premiermowing.com (pages found: Home, About, Mowing Services, Tree Services, Commercial Services, Skid Steer Services, Apply/careers page)
+- Note: Yelp lists a slightly different domain, "premieryardwork.com," as the business website — possibly an older or alternate domain link. (Source: Yelp)
 
-Fence Contractor · Landscape Rocks · Chain Link Fence · Stump Grinding · Movers · Lawn Mowing
+**PHONE NUMBER**
+- (417) 849-1166 — confirmed consistently across Yelp, Facebook, and the site's Skid Steer Services page: 
 
+"Skid Steer Services Call or Text Dan: 417-849-1166"
 
-- Facebook description adds: 
+ (Sources: Yelp, Facebook, premiermowing.com)
 
-spring & fall clean-up
+**EMAIL ADDRESS**
+- Not found. No email address was listed on the company website, Facebook Page, Yelp, or Angi listing in the content retrieved. (Per instructions, not inventing one.)
 
- as an offering.
-- Angi/other category listing also references "mulch" services as part of their offer.
+**SERVICES OFFERED**
+From the company's own website:
+- Mowing: 
 
-## Service Area
-- Yelp: 
+"Premier Mowing & Tree Service is your go-to for meticulous lawn care. From precise trimming to give your lawn a polished look to thorough blowing for a debris-free finish, our comprehensive mowing services leave your outdoor space looking immaculate."
 
-Serving Ozark Area
+ (Source: premiermowing.com/mowing-services)
+- Tree services: 
 
+"We excel in the safe and efficient removal of hazardous trees and limbs, ensuring the protection of your surroundings. Whether it's preventing potential damage during storms or addressing dying or dead trees, we prioritize safety and precision in every removal."
 
-- Angi: listed as 
+ Also offers tree trimming 
 
-Serving areas in & around, Ozark, MO 65721
+"designed to protect your property and promote the longevity of your trees."
 
+ (Source: premiermowing.com/tree-services)
+- Commercial services: 
 
+"We tailor our services to meet the unique needs of your commercial space by offering a variety of services including mowing, expert tree trimming or removal, skid steer services, rental property cleanup and debris removal. For real estate professionals, we collaborate closely to prepare properties for sale or closing."
 
-## Payment / Business Practices
-- Yelp: 
+ (Source: premiermowing.com/commercial-services)
+- Skid steer services: land clearing, brush removal, gravel spreading, dirt work, small demolition projects — listed with pricing note: "$500 minimum for up to 4 hours, additional time billed per hour, excludes any material purchases or going to get material." (Source: premiermowing.com/skid-steer-services)
+- Additional services per Yelp listing: 
 
-Accepts credit cards · Accepts cryptocurrency
+"Tree Removal & Tree Trimming • Landscape & Yard Cleanup • Privacy Fence Repair • Commercial & Residential Mowing • Stump Grinding • Trimming Bushes"
 
+ — Credit cards accepted. (Source: Yelp)
+- Facebook Page summary: 
 
+"Offering mowing, tree trimming & removal, spring & fall clean-up, and stump removal."
+
+ (Source: Facebook)
+
+**SERVICE AREA**
+- Yelp: "Serving Ozark Area" (Source: Yelp)
+- Angi listing describes them as 
+
+"Serving areas in & around, Ozark, MO 65721"
+
+, with a Springfield, MO address associated with the Angi listing (607 North 4th Street) — note this may be an Angi-assigned service-area address rather than a confirmed business address, so treat with caution. (Source: Angi)
+
+**PAYMENT / BUSINESS PRACTICES**
+- Accepts credit cards (Yelp)
+- Yelp also notes "Accepts cryptocurrency"
+- Angi notes: 
+
+"Yes, Premier Mowing & Tree Service ... offers free project estimates. No, Premier Mowing & Tree Service ... does not offer eco-friendly accreditations."
+
+ and 
+
+"does not offer emergency services"
+
+ and 
+
+"does not offer warranties."
+
+ (Source: Angi)
+
+**LICENSE / CERTIFICATION**
+- No specific license or certification number was found publicly stated by the business itself. Angi's page includes only a generic disclaimer standard to all Angi listings: 
+
+"All statements concerning insurance, licenses, and bonds are informational only, and are self-reported."
+
+ This is boilerplate, not a specific claim by this business, so no verified license/certification info is available.
+
+**SOCIAL MEDIA**
+- Facebook: facebook.com/premiermowing/ — 
+
+"Premier Mowing & Tree Service, Ozark. 141 likes · 13 talking about this."
+
+ Recent post example: a mower-blade-sharpening tip post ("All you need is a angle grinder and a c clamp. #mowerbladesharpening"), 2 reactions. (Source: Facebook)
+
+**RATINGS**
 - Angi: 
 
-accepts the following forms of payment: CreditCard
+"is currently rated 4.0 overall out of 5."
 
-; also 
+ (Source: Angi)
+- Yelp: page confirmed to exist with 17 photos; specific star rating not captured in retrieved snippet.
 
-offers free project estimates
+**CUSTOMER REVIEWS / TESTIMONIALS**
+Note: Exact reviewer names were not visible in the retrieved search snippets (the site's Google-review widget displayed review text but not the reviewer's name in the crawled content). Below are exact quotes found, with source, but attribution is to "Google reviewer (name not captured)" where a name wasn't available — no names have been invented.
 
+1. From premiermowing.com homepage (Google review, via site's testimonial widget): 
 
-- Angi notes the business 
-
-does not offer eco-friendly accreditations
-
-, 
-
-does not offer emergency services
-
-, and 
-
-does not offer warranties
+"We are so thankful we found Premier. Dan does an excellent job and we couldn't be happier. Our lawn is beautiful and the rock work he did around the house looks amazing."
 
 
 
-## Ratings / Reviews
-- **Angi:** Overall rating listed as 
+2. 
 
-currently rated 4.0 overall out of 5
-
-. A business self-description on Angi reads: 
-
-"We have many years of experience to give you confidence that we are your number one choice for your lawn mowing, mulch and tree service needs. No project is too big, or too small!"
+"Dan did such a great job! Not only was he very kind, super informative about the kind of trees we have, how to properly trim and take care of them, but he got rid of all of our dead/unflattering branches and got them trimmed away from our home as well in great time! ... Definitely recommend Mr. Dan!"
 
 
-- **Important caveat on licensing/insurance:** Angi explicitly states 
 
-all statements concerning insurance, licenses, and bonds are informational only, and are self-reported
+3. 
 
- — meaning no independently verified license number or certification was found for this business.
-- **Yelp:** Listed with 17 photos as of the most recent update found; no full-text customer reviews with reviewer names were retrievable from the search snippets.
-- I was **not able to locate a verified, named customer review with an exact quote** (e.g., a specific reviewer's full name plus their verbatim comment) from Google, Yelp, Angi, or Facebook within the search results obtained. One short, unattributed review fragment appeared in an Angi snippet, but it lacked a reviewer name and had a typo, so I'm not including it as it wouldn't meet a "verified, exact quote from a named reviewer" bar.
+"Dan did a meticulous job of pruning and shaping our overgrown shrubs and trimming some low tree limbs. He was patient and a pleasure to work with."
 
-## Gaps / Things Not Found
-- No specific license number or certification (e.g., arborist certification) was found publicly stated by the business itself.
-- No verified named customer reviews with exact quotes were found in the accessible search results.
-- Could not confirm which address (Ozark vs. the Springfield address listed on Angi) is the actual business location/office.
-- Did not get a chance to review the full content of premieryardwork.com directly (only saw it referenced as the listed website on Yelp) — recommend visiting that site directly for service descriptions, photos, and any testimonials they publish themselves.
 
-**Note:** My search tool access was cut off by a usage limit partway through this research, so this compilation reflects only the first round of search results. If you'd like, I can attempt further searches in a follow-up turn to try to fill the gaps above (especially locating named customer reviews and checking the business's own website content).
+
+4. A longer story-style review on the homepage (name not shown in snippet): 
+
+"The morning After the recent wind storm I woke up to a very large branch hanging over my house... Dan did a very professional job, He went above and beyond what was expected."
+
+
+
+5. From the About page (testimonial, name not captured): 
+
+"Professional, Reliable and Extraordinary. Premier Mowing and Tree Service is amazing! We purchased a vintage farm in the area, it had a 70 ft Sycamore tree that had grown into the corner of a block outbuilding. Dan (the owner) knew what to do... Dan was able to safely remove the tree and then proceeded to grind the stump."
+
+
+
+6. From Angi (reviewer name not captured in snippet, brief quote): 
+
+"They did want they were paid to do."
+
+ (likely a typo in original for "what," included here exactly as it appeared)
+
+**GAPS / NOT FOUND**
+- Email address — not found anywhere searched.
+- Exact reviewer names for the Google/homepage/Angi testimonials — not captured in available content (site displays reviews without names in the crawled version; a live visit to the Google Business Profile or Facebook reviews tab would likely be needed to get exact names).
+- A dedicated Google Business Profile listing (as distinct from the reviews embedded on the company site) was not directly pulled up in results.
+- Specific street address for the business itself (the Angi-listed Springfield address may not be the business's own address).
+- Formal license/certification numbers.

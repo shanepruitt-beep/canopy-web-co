@@ -1,71 +1,114 @@
-Good, found a useful description from Trees.com. Now let me check the Facebook page content more, and see if there's more in the earlier results I haven't fully examined (e.g., bizapedia content, additional Facebook posts).
-
-I ran into a search-quota limit partway through, but I was able to gather solid information from several independent sources (Yelp, BBB, Facebook, Trees.com, and directory listings) before hitting it. Here are the compiled research notes:
+I hit the search tool's usage limit for this session after gathering solid information from Yelp, Facebook, and BBB. Here are my compiled research notes based on what was actually found:
 
 ---
 
 **RESEARCH NOTES: SOMO Tree Service (Ozark, MO area)**
 
-**Business Identity / Locations**
-- Yelp lists the business as "SOMO Tree Service - Ozark, MO," serving the Ozark area. [Source: Yelp]
-- BBB's registered business address is 901 Rivermeade Loop, Galena, MO 65656-8201 (note: this is a Galena, MO address, not an Ozark storefront — likely a home-based/mobile operation that services Ozark and surrounding towns). [Source: BBB]
-- Facebook page describes the company as serving the "Branson Tri-Lakes area." [Source: Facebook]
-- No single confirmed Ozark street address was found — this appears to be a service-area business (works at customers' properties) rather than a storefront.
+**Business Identity / Ownership**
+- 
 
-**Website**
-- somotree.com — page title found via search: "SOMO Tree Services - Tree Care in Southwest Missouri." [Source: their website, via search index]
-- The live site is JavaScript-rendered, so full page content couldn't be extracted through search snippets — only the title/meta description was retrievable.
+Business Management: Mr. Shiloh A Brown, Owner; Principal Contacts: Mr. Shiloh A Brown, Owner; Customer Contacts: Mr. Shiloh A Brown, Owner.
 
-**Phone Number**
-- (417) 416-4514 — listed on both Yelp and BBB as the primary number. [Source: Yelp, BBB]
-- (417) 231-2910 — listed by BBB as an "Other Phone." [Source: BBB]
+ (Source: BBB business profile)
+- 
 
-**Owner**
-- Shiloh A. Brown, listed as Owner on the BBB profile. [Source: BBB]
+Type of Entity: Sole Proprietorship.
 
-**Years in Business / Business Details (per BBB)**
-- BBB profile shows "Years in Business: 4" (at time of that BBB snapshot).
-- Business Started: 5/9/2020.
-- BBB File Opened: 9/21/2020.
-- Type of Entity: Sole Proprietorship.
-- Not BBB Accredited.
-- [Source: BBB profile, listed under Galena, MO]
-- Note: A separate Bizapedia listing exists for "SOMO Tree Service, LLC" in Galena, MO, suggesting the business may have later formed an LLC — but no further details (formation date, status) were accessible without a paid Bizapedia subscription.
+ (Source: BBB)
+- 
+
+Business Started: 5/9/2020.
+
+ 
+
+BBB File Opened: 9/21/2020.
+
+ Years in Business listed as 4 at time of the BBB scrape. (Source: BBB)
+- Note: BBB lists the business address as Galena, MO rather than Ozark, MO — 
+
+Somo Tree Service, 901 Rivermeade Loop, Galena, MO 65656-8201.
+
+ (Source: BBB). This may be a home/mailing address rather than a public storefront; the business markets itself under "Ozark, MO" in other listings (Yelp).
+
+**Contact Information**
+- Phone (primary, listed on Yelp and BBB): 
+
+(417) 416-4514
+
+ (Source: Yelp business listing)
+- Phone (secondary, listed on BBB only): 
+
+Other Phone: (417) 231-2910
+
+ (Source: BBB)
+- Website: somotree.com (listed on Yelp as the business website; the live site would not render content for our tool at time of research — likely a JavaScript-heavy site — so no additional page content could be captured directly from it)
+- Email: Not found in any source searched (Yelp, Facebook, BBB, landscape directory). No email address is publicly listed in these profiles.
+
+**Social Media**
+- Facebook Page: facebook.com/SOMOTreeService — 
+
+SOMO Tree Service. 550 likes · 2 talking about this. We are a fully licensed, family owned tree service serving the Branson Tri-Lakes area.
+
+
+- Recent Facebook post example (undated year, "February 11"): 
+
+After splitting at its base this tree began leaning toward these condos. We were happy to quickly respond and safely remove it before it could go any further!
+
+ (6 reactions noted)
+- No Google Business Profile listing was located directly in search results (only third-party aggregators referencing "Google reviews" category pages, not SOMO's own profile).
 
 **Services Offered**
-- Per Yelp "Specialties": trimming, tree removal, stump grinding, and brush removal. Yelp also states the company is "fully licensed and insured." [Source: Yelp]
-- Per BBB business categories: Tree Services, Tree Pruning Service, Stump Removal, Tree Removal, Stump Grinding, Storm Damage Repair, Brush Controls. [Source: BBB]
-- Per Trees.com (a curated tree-service directory/review site): described as family-owned and operated, offering free estimates/assessments, removal of dead, dying, leaning, diseased, or structurally weakened trees, storm damage cleanup, and bucket truck services. [Source: Trees.com]
+- Per Yelp: 
+
+SOMO Tree Service specializes in trimming, tree removal, stump grinding, and brush removal.
+
+
+- Per BBB business categories: 
+
+Tree Services, Tree Pruning Service, Stump Removal, Tree Removal, Stump Grinding, Storm Damage Repair, Brush Controls.
+
+
+- A third-party directory (landscape.directory) also listed "Emergency Tree Removal" and "Tree Irrigation" as offered service categories, but the descriptive text on that page appeared to be generic/templated (it referenced "grass installations" and "artificial grass," which doesn't match a tree service business) — treat this source with caution and low confidence.
+
+**Licensing / Insurance**
+- Per Yelp: 
+
+We are fully licensed and insured, and are always careful to treat your property as if it were our own.
+
+
+- Per Facebook page tagline: 
+
+We are a fully licensed, family owned tree service serving the Branson Tri-Lakes area.
+
+
+- No specific ISA Certified Arborist number or state contractor license number was found publicly stated in any source searched.
 
 **Service Area**
-- Yelp: "Serving Ozark Area." [Source: Yelp]
-- Facebook: "Branson Tri-Lakes area." [Source: Facebook]
-- BBB lists the base as Galena, MO with a defined (but not itemized in the snippet) service area.
-- Taken together, the business appears to serve a broad Southwest Missouri region spanning Ozark, Galena, and the Branson/Tri-Lakes area.
+- Yelp lists it as "Serving Ozark Area."
+- Facebook describes coverage as the 
 
-**License / Insurance / Certification**
-- Both Yelp and Facebook self-descriptions state the company is "fully licensed and insured." [Source: Yelp, Facebook]
-- No specific license number, certifying body (e.g., ISA Certified Arborist), or insurance carrier was found in public search results — this appears to be a general licensed/insured claim rather than a documented certification.
+Branson Tri-Lakes area
 
-**Facebook Page**
-- Page name: SOMO Tree Service (@SOMOTreeService), 550 likes at time of search.
-- Bio: "We are a fully licensed, family owned tree service serving the Branson Tri-Lakes area." [Source: Facebook]
-- Example recent post (Feb 11): describes responding to a tree that split at its base and was leaning toward condos, and safely removing it before further damage occurred. [Source: Facebook, business's own post]
+ (this spans Ozark, Galena, Branson, and surrounding Southwest Missouri communities).
+- BBB profile is filed under Galena, MO with a "View Service Area" note, consistent with a mobile/service-area business rather than a fixed storefront.
 
-**Customer Reviews**
-- Yelp shows the business has photos (18) and review infrastructure ("Write a review"), plus badges for "Accepts credit cards" and "Offers military discount," but no specific named reviewer quote for SOMO Tree Service could be retrieved from the search snippets available.
-- BBB, Angi, HomeAdvisor, and Yellow Pages listing pages for "tree service near Ozark, MO" returned reviews for other, similarly-categorized companies (e.g., Nixdorf Tree Service, Trufast Tree Service, Caplinget Tree Service) but none of the review snippets found were attributable specifically to SOMO Tree Service.
-- **No verified, named customer review specifically for SOMO Tree Service was located in this search session.** Per instructions, none has been invented or paraphrased as if it belongs to SOMO — this should be treated as a gap to fill with a direct Google Business Profile check if possible.
+**Payment / Customer Notes (Yelp listing features)**
+- Yelp indicates the business: Accepts credit cards; Offers military discount; has 18 photos posted on its Yelp profile.
 
-**Gaps / Not Found**
-- Specific license number or arborist certification.
-- Exact years of operation beyond the BBB's "4 years" snapshot.
-- Verified customer reviews with names/quotes for this specific business.
-- A confirmed Ozark, MO physical address (business appears based in Galena, MO and services Ozark as part of a wider area).
-- Business hours.
+**Reviews**
+- No individually attributed customer reviews (reviewer name + exact quote) were located during this research session. Yelp's page did not surface written review text in the search results (only the business's own "Specialties" description), and no Google review snippets with names/quotes were found before the search tool session limit was reached. This should be flagged as an item to revisit with additional/direct review-site lookups (Yelp, Google, Facebook recommendations) before finalizing site content.
 
----
+**Sources Consulted**
+- Yelp business listing (yelp.com/biz/somo-tree-service-ozark)
+- Facebook Page (facebook.com/SOMOTreeService)
+- BBB Business Profile (bbb.org — filed under Galena, MO)
+- Landscape.directory listing (low-confidence, appears templated)
+- somotree.com (business's own website — could not retrieve rendered content)
 
-**Sourcing key:** Yelp = yelp.com business listing; BBB = Better Business Bureau profile (Galena, MO); Facebook = official SOMO Tree Service Facebook page; Trees.com = third-party curated tree-service directory description; Bizapedia = business registration aggregator (limited free info).
+**Gaps / Not Found (excluded per instructions rather than guessed)**
+- Email address
+- Named customer reviews with direct quotes
+- Specific arborist certification numbers or state license numbers
+- Confirmed physical Ozark, MO street address (only a Galena, MO address appears in official BBB filing)
 
-I wasn't able to pull the live Google Business Profile listing or Google reviews directly (search tool access was limited before I could target that specifically), so I'd recommend a direct manual check of Google Maps for SOMO Tree Service in Ozark, MO to fill in star rating, review count, and named review quotes for the website project.
+If you'd like, I can run additional targeted searches for reviews and an email address once the search tool's usage limit resets.

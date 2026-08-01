@@ -1,159 +1,67 @@
-Search tool access for this response has been used up, but I gathered substantial detail from the business's own website, Yelp, BBB, and Facebook listings before hitting the limit. Here are the compiled research notes:
+Good, the code execution tool itself works. Let me retry the web search now.
+
+I gathered substantial information before the search tool hit its usage limit for this session. Here are the compiled research notes based on what was found:
 
 ---
 
 **RESEARCH NOTES: Twilight Tree and Landscapes — Ozark, MO**
 
-**BASIC INFO / IDENTITY**
-- Business name: Twilight Tree and Landscapes (a related Yelp listing also appears under the singular "Twilight Tree and Landscape")
-- Location: Ozark, MO 65721 (Source: Privacy Policy page, twilighttreeservicespringfieldmo.com)
-- Yelp-listed address: 
+**BUSINESS OVERVIEW**
+- Business name: Twilight Tree and Landscapes
+- Location: Ozark, MO 65721 (Yelp listing address: 3502 N Bobolink Dr, Ozark, Missouri) — Source: Yelp, company Privacy Policy page
+- Owner/operator: Tony Kerley — Source: company website (contact page, homepage)
+- Note: There is a separate, unrelated business with the identical name "Twilight Tree and Landscapes" operating in Glendale, AZ / Phoenix, AZ (different website twilighttreeandlandscape.com, different phone). Do not confuse with this Ozark, MO business — Source: web search results (guildquality.com, Manta, ServiceAgent listings all reference the Arizona location).
 
-3502 N Bobolink Dr, Ozark, Missouri
+**WEBSITE**
+- URL: twilighttreeservicespringfieldmo.com — Source: web search
+- Site includes Home, Contact, Terms of Service, and Privacy Policy pages found.
 
- (Source: Yelp)
-- Website: twilighttreeservicespringfieldmo.com (Source: their own site)
-- Phone: 
+**PHONE**
+- 417-319-4819 — Source: company website (Contact page, Privacy Policy page, homepage — used consistently across site)
 
-417-319-4819
+**EMAIL**
+- No email address was found. The company's Privacy Policy states written inquiries should go through the website's contact form rather than a listed email address. No email was found on Yelp, Facebook, or BBB listings either. (Do not guess/invent one.)
 
- (Source: Privacy Policy page / repeated across site)
-- Owner/operator: Tony Kerley. 
+**YEARS IN BUSINESS / EXPERIENCE**
+- Yelp bio (in owner's voice): "With over 10 years of experience as an ISA Certified Arborist, I am dedicated to providing expert tree and plant care with a strong focus on customer satisfaction." — Source: Yelp business profile
+- Company homepage states: "Twilight Tree and Landscapes is led by Tony Kerley, an ISA certified arborist with over 13 years of tree care experience." — Source: company website homepage
+- (Note the slight discrepancy between "10 years" on Yelp and "13 years" on the website — both are as-published, not reconciled.)
 
-Twilight Tree and Landscapes is led by Tony Kerley, an ISA certified arborist with over 13 years of tree care experience.
-
- His approach is described on the site as preservation-first. (Source: their own site)
-- Legal/dispute jurisdiction noted in Terms of Service: 
-
-disputes may be submitted to mediation or resolved in a court of competent jurisdiction in Christian County, Missouri
-
- (Ozark is the Christian County seat) (Source: their own site, Terms of Service)
-
-**CERTIFICATION / LICENSING / INSURANCE**
-- 
-
-Twilight Tree and Landscapes is licensed and insured. Tony Kerley is an ISA Certified Arborist (WE-12752A). All work is performed in compliance with applicable Missouri state and local regulations. Proof of insurance is available upon request.
-
- (Source: their own site, Terms of Service)
-- 
-
-$2 million full liability coverage for your complete protection
-
-, and site states work is performed to ANSI A300 and ISA industry standards (Source: their own site, Contact page)
-- Yelp bio (in the arborist's own words): 
-
-"With over 10 years of experience as an ISA Certified Arborist, I am dedicated to providing expert tree and plant care with a strong focus on customer satisfaction."
-
- (Source: Yelp business profile — note this says 10+ years vs. the company site's "13 years," possibly reflecting when each page was last updated)
+**LICENSE / CERTIFICATION**
+- Tony Kerley is an ISA (International Society of Arboriculture) Certified Arborist, certification number WE-12752A — Source: company website Terms of Service page
+- Company states it is "licensed and insured" and that "all work is performed in compliance with applicable Missouri state and local regulations" — Source: company website Terms of Service page
+- Work is stated to be performed "to ANSI A300 and ISA industry standards" — Source: company website Contact page
+- $2 million general liability insurance coverage mentioned — Source: company website Contact page and homepage badges ("Licensed Contractor," "$2M Insured," "ISA Certified Arborist")
 
 **SERVICES OFFERED**
-Per the company's own website:
-- Tree removal, tree trimming/pruning, stump grinding, emergency tree services (Source: homepage meta description)
-- 
+- Tree removal
+- Tree trimming/pruning
+- Stump grinding
+- Emergency tree services
+- Lot clearing
+- Shrub care, bush shaping, hedge trimming, ornamental plant care
+- Tree planting (free replacement tree offered with a removal job; also offered as a standalone service)
+- Land-management services generally
+- Stump treatment with total vegetation control (additional cost)
+(Source: company website homepage, Contact page, Terms of Service page)
 
-Beyond tree care, we also handle shrub care, bush shaping, hedge trimming, and ornamental plant care. If it's woody and growing in your garden, we'll take care of it. However, we do not offer lawn care, mowing, or weed pulling.
-
- (Source: their own site)
-- Tree planting: 
-
-In fact, if you hire us to remove a tree, we'll plant a new one in another spot on your property, completely for free. Beyond that, we also offer tree planting as a standalone service.
-
- (Source: their own site, Contact page)
-- Free tree health assessments from an ISA certified arborist, described as a $200 value (Source: their own site)
-- A related domain, twilighttreeandlandscape.com ("Twilight Tree and Landscape LLC"), lists: 
-
-Tree Pruning, Tree Removal, Stump Grinding, Health Assessments and Treatments, All Aspects of Tree Care, Also offering full yard cleanups (plants only)
-
- — this appears to be a related/possibly alternate listing for the same operation, but I could not fully confirm it's the identical business rather than a separate listing.
+**Services NOT offered:**
+- Lawn care, mowing, or weed pulling — explicitly stated as excluded on the homepage.
 
 **SERVICE AREA**
-- 
+- Based in Ozark, MO
+- Also serves: Springfield, Nixa, Republic, Branson, Greene County, and "all of Southwest Missouri" / "The Ozarks" — Source: company website (homepage and Contact page repeatedly list this area)
 
-Ozark, Springfield, Nixa, Republic, Branson & all of Southwest Missouri
+**PRICING / OFFERS (as advertised on site)**
+- Free estimates, no obligation
+- First-time customers save an extra $50
+- Complimentary tree health assessment from an ISA certified arborist advertised as a "$200 value"
+- A promotional 7% discount mentioned for removal jobs over $1,500 (time-limited, "book before April 30")
+- Site states pricing "tends to come in well below bigger companies" as a small, local crew
+(Source: company website homepage)
 
- (Source: their own site, Contact page)
-- Elsewhere on the site: 
+**CUSTOMER REVIEWS FOUND**
+1. From the company's own Contact page, labeled "Verified Google Review" (reviewer name not shown in the search snippet):
+"Great service, highly recommend Twilight. The guys came out to my place, judged the level of hazard the tree was to my house, and recommended removal and a fair price to do it. They brought it down safely and efficiently – no damage to my house. Very professional, they have my business from here on out." — Source: company website Contact page, attributed as a Verified Google Review (no reviewer name given in the snippet retrieved)
 
-ISA Certified tree removal, tree trimming, stump grinding, and emergency tree services for Springfield, Nixa, Ozark, Republic, and all of Greene County, MO.
-
- (Note: Ozark itself is in Christian County, not Greene County, but the company markets to Greene County as part of its wider service area.)
-
-**PRICING / PROMOTIONS (as stated on their site — not independently verified)**
-- 
-
-Our estimates are already the best price upfront – we don't inflate quotes just to offer a discount later. First-time customers save an extra $50 on top of that.
-
-
-- A limited-time offer mentioned: 
-
-This 7% is real savings on top of an already honest price. Available on any removal job over $1,500 – book before April 30.
-
-
-- General pricing note: 
-
-As a small, local crew our pricing tends to come in well below bigger companies. We offer free estimates with no obligation, so you know exactly what you're looking at before anything starts.
-
-
-
-**RESPONSE TIME / PROCESS**
-- 
-
-Thank you for contacting us. We'll get back to you – usually within the hour, max. within 24 hours.
-
- (Source: their own site, Contact page)
-- 
-
-Usually same day or next day, with the work often done within the week... Text a few photos to 417-319-4819 – it helps Tony assess your trees before coming out for an estimate.
-
-
-
-**WARRANTY (from Terms of Service)**
-- 
-
-Planting shall be guaranteed and warrantied for 3 (three) months from the date of installation. This warranty covers a one-time replacement that includes plant material and labor costs, provided that an automatic watering system is installed or is existing and operating correctly at the time of planting.
-
-
-- Regarding tree suckers: 
-
-We recommend treating suckers like any other weed in your yard until they stop returning. Twilight Tree and Landscapes will not return at no charge to address sucker growth.
-
-
-
-**CUSTOMER REVIEWS / TESTIMONIALS**
-Note: I was not able to find reviews with both a full reviewer name AND a verbatim quote attached together. What's publicly available breaks down as follows:
-
-- A testimonial on the Contact page, attributed only as a "Verified Google Review" (no name given): 
-
-"Great service, highly recommend Twilight. The guys came out to my place, judged the level of hazard the tree was to my house, and recommended removal and a fair price to do it. They brought it down safely and efficiently – no damage to my house. Very professional, they have my business from here on out."
-
- (Source: their own site, labeled as a Verified Google Review, no reviewer name shown)
-
-- A homepage testimonial, no reviewer name given: 
-
-"I recently had the pleasure of working with Tony from Twilight Tree and Landscape in Springfield, Missouri, and I couldn't be more impressed with the experience. From the first consultation to the final cleanup, Tony demonstrated a high level of professionalism, knowledge, and genuine care for his work."
-
- (Source: their own site homepage)
-
-- A second homepage testimonial, no reviewer name given: 
-
-"Tony is the only person who has asked me questions about my property and the trees, flora and the way I am managing my property. Without talking to him I don't think I would have ever seen the big picture."
-
- (Source: their own site homepage)
-
-- The homepage also shows short owner replies to reviews ("Thanks Jay!!", "Thanks William!", "Thanks Bill for taking the time to leave us a review") which imply first-name-only reviewers, but the actual review text tied to these names was not shown in what I could retrieve. I'm leaving these out as verified name+quote pairs per your instructions, since I can't confirm the exact matching quote for "Jay," "William," or "Bill."
-
-- General Yelp category review snippets (from the broader "tree services near Ozark" search page, not specifically attributed to Twilight): included unrelated competitor reviews, so not usable here.
-
-**ONLINE PROFILES FOUND (existence confirmed, but limited scrapeable content)**
-- BBB Business Profile: listed under category "Arborist" at bbb.org/us/mo/ozark/profile/arborist/twilight-tree-and-landscapes-0734-1000053317 — page exists, but no rating, accreditation status, or complaint detail was retrievable from search snippets.
-- Facebook Page: facebook.com/twilighttreeandlandscape/services/ — page exists but no description or reviews were retrievable from search snippets.
-- Yelp: Two overlapping listings found — "Twilight Tree and Landscapes" and "Twilight Tree and Landscape" — both tied to Ozark, MO, category Tree Services / Landscaping.
-
-**A CAUTION / POSSIBLE MIX-UP**
-- One search result (a third-party aggregator site, "wheree.com") described a "Twilight Tree and Landscapes" with reviews referencing Glendale/Phoenix, Arizona. This appears to be a different, unrelated business that happens to share the name, not the Ozark, MO company — I have excluded its content from these notes since it doesn't match the location.
-
-**GAPS (could not confirm/find)**
-- Exact founding year or "years in business" as a company (only "years of experience" for the arborist personally were stated, and the two web sources gave slightly different numbers — 10+ years per Yelp bio vs. 13+ years per company homepage)
-- Star rating or number of reviews on Google, Yelp, BBB, or Facebook
-- Any specific municipal/state contractor license number (only the ISA arborist certification number, WE-12752A, was disclosed)
-- Full names of reviewers matched to full review text
+2. From the company homepage (reviewer name not shown in the retr

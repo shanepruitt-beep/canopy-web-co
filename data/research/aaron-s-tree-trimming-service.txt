@@ -1,71 +1,66 @@
-I ran out of search calls partway through, but I gathered solid information from the first round of searches. Here are the compiled research notes:
+# Research Notes: Aaron's Tree Trimming Service (Ozark, MO)
+
+*Note: Search tool access was exhausted partway through this research, so some categories (Google Business Profile detail, Facebook "About" section, license/certification info, owner name, years in business, email address) could not be confirmed. These are left blank per instructions rather than guessed.*
 
 ---
 
-**RESEARCH NOTES: Aaron's Tree Trimming Service — Ozark, MO**
+**BUSINESS NAME:** Aaron's Tree Trimming Service
+(Also appears as "Aaron's Tree Service" in some review text, and "Aarons tree trimming" as the Facebook page name — likely the same business, name used inconsistently across directories.)
 
-**BASIC BUSINESS INFO**
-- Business name: Aaron's Tree Trimming Service
-- Address: 
+**ADDRESS:**
+1245 N Fewmont, Ozark, MO 65721
+*(Source: Yelp business listing)*
 
-"AARON'S TREE TRIMMING SERVICE, 1245 N Fewmont, Ozark, MO 65721"
+**PHONE NUMBER:**
+(417) 294-2444
+*(Source: Consistent across Cityfos, Yelp, and Manta directory listings)*
 
- (Source: Yelp business listing)
-- Phone number: 
+**WEBSITE:**
+A URL of aaronstreetrimmingservice.com is listed as the business's website in a Cityfos directory profile, but the site's actual content could not be independently loaded/verified in this research session.
+*(Source: Cityfos business directory)*
 
-"(417) 294-2444"
+**FACEBOOK PAGE:**
+facebook.com/aaronstreeservice1/ — page name "Aarons tree trimming"
+*(Source: Facebook search result)*
+No additional details (about section, likes, posts, contact info) were accessible from the search snippet.
 
- (Source: Yelp; also confirmed on Cityfos.com directory listing)
-- Listed hours on Yelp: 
+**GOOGLE BUSINESS PROFILE:**
+Not directly located/confirmed in this session — could not verify.
 
-"Mon - Open 24 hours, Tue - Open 24 hours, Wed - Open 24 hours, Thu - Open 24 hours, Fri - Open 24 hours, Sat - Open 24 hours, Sun - Open 24 hours"
+**SERVICES OFFERED:**
+Per directory listings (Cityfos/Manta) and Yelp category tags, the business offers:
+- Tree trimming / tree pruning
+- Tree removal (including residential tree removal)
+- Tree cabling or bracing
+- Disease management – trees
+- Insect management – trees
+- Tree planting
+- Tree transplanting
+- Landscaping / landscape services
+- Clearing services / brush removal
+- Leaves removal / yard cleaning
+- Lawn care / lawn services
+- Weed removal
+*(Sources: Cityfos, Manta, and Yelp business listings)*
 
- (Source: Yelp — note this "24 hours" listing is likely a default/unverified Yelp field rather than confirmed business hours)
-- A directory (Cityfos) lists a website URL of aaronstreetrimmingservice.com associated with the business, but I was not able to independently load/verify that site's content before my search access ran out, so treat that URL as unconfirmed.
-- A Facebook page titled "Aarons tree trimming" (facebook.com/aaronstreeservice1/) appears to be associated with this business, but the page content was not accessible (login-gated), so no additional details could be pulled from it.
+**SERVICE AREA:**
+Ozark, MO and surrounding areas; directory listings specifically name Fremont Hills, MO; Sparta, MO; Linden, MO; Highlandville, MO; and Chadwick, MO as served locations.
+*(Source: Cityfos/Manta directory listing)*
 
-**SERVICES OFFERED**
-Per directory listings (Cityfos, Manta) which describe the business identically: 
+**HOURS:**
+Yelp lists the business as "Open 24 hours" every day of the week — this appears to be a default/unverified Yelp field rather than confirmed operating hours.
+*(Source: Yelp)*
 
-"Aaron's Tree Trimming Service provide professional Tree trimming, tree removal, landscaping, brush removal, leaves removal and yard cleaning services in Ozark, MO area. We provide our services on high quality and affordable prices."
+**CUSTOMER REVIEWS:**
+- Yelp shows this business with a 5.0 rating from 1 review. The visible (truncated) snippet reads: "We are so glad we chose Aaron's Tree Service! Very professional and did great job dropping 2 big..." — the reviewer's name was not visible in the search snippet, so it cannot be reliably attributed.
+*(Source: Yelp "Best Tree Services near Ozark, MO" listing)*
+- Manta.com's listing for this business stated "There are no reviews yet. Be the first to write one!" as of the page snapshot retrieved.
+*(Source: Manta.com)*
 
+**IMPORTANT CAVEAT ON REVIEWS:** Several other tree-service review snippets appeared in search results (e.g., quotes mentioning "Dylan and Whitney," or reviews for "The Canopy Man, LLC," "Southwest Tree," "Ozark Tree Services," etc.) but these belong to *different, competing tree service businesses* in the Ozark, MO area, not to Aaron's Tree Trimming Service. They have been excluded to avoid misattribution.
 
+**POSSIBLE UNRELATED/UNCONFIRMED MATCH:**
+A separate website, aaronstree.com ("Aaron's Tree Service | Your Affordable Tree Experts"), appeared in search results with its own customer quotes (e.g., about removing a tree near an above-ground pool). This site does not mention Ozark, MO specifically and uses a different domain than the one listed in local directories for this business, so it could not be confirmed as the same company. It is flagged here but not treated as verified information about this specific business.
 
-Per Yelp's service tags for this listing: 
-
-"Tree cabling or bracing · Disease management - trees · Insect management - trees · Tree planting · Tree pruning or trimming"
-
- as well as categories including Landscaping Companies, Weed Removal, Lawn Services, Tree Removal, Yard Cleanup, and Tree Transplanting (Source: Yelp).
-
-**SERVICE AREA**
-Per Cityfos/Manta directory listings, in addition to Ozark, the business is listed as serving: 
-
-"Fremont Hills, MO; Sparta, MO; Linden, MO; Highlandville, MO; Chadwick, MO"
-
- (Source: Cityfos/Manta directory listings).
-
-**CUSTOMER REVIEWS**
-- Yelp shows this business with a rating of 5.0 based on 1 review. The visible (truncated) quote from that review reads: 
-
-"We are so glad we chose Aaron's Tree Service! Very professional and did great job dropping 2 big..."
-
- (Source: Yelp search result snippet, tied to the 1245 N Fewmont listing). The reviewer's name was not visible in the search snippet, and the full review text was truncated — I could not retrieve the complete quote or the reviewer's name before search access ran out, so I'm not including a fabricated name.
-- Manta.com, a separate directory, states for this listing: 
-
-"There are no reviews yet. Be the first to write one!"
-
- (Source: Manta.com) — this reflects Manta's own review count (zero), separate from Yelp's one review.
-
-**OTHER / POSSIBLY RELATED LISTINGS (flagged, not confirmed as same business)**
-- A Yellow Pages listing exists for "Aaron's Tree Trimming Service" at 2083 State Highway Y, Forsyth, MO 65653 (a different city near the Ozark/Branson area), with no reviews listed. It's unclear if this is a second service location for the same company or a separate/duplicate directory entry — flagging as uncertain rather than merging it into the Ozark profile.
-- Search results also surfaced unrelated businesses with similar names in other states/markets (e.g., an "Aaron's Tree Service" national-style listing appearing in Hebron, IL and Genoa, IL, and separate websites "aaronstree.com" and "aarontrees.com"). These do not appear tied to the Ozark, MO address/phone number found above, so I have deliberately excluded their details (reviews, years in business, etc.) from these notes to avoid misattributing facts to the wrong business.
-- "Aaron's Lawn Service" (aaron-s-lawn-service.ueniweb.com, phone +1 417-227-0431) is also based in Ozark, MO but is a distinctly different business (lawn mowing/lawn care) with a different phone number — not the same company as Aaron's Tree Trimming Service.
-
-**INFORMATION NOT FOUND (left out per instructions — not guessed)**
-- No Google Business Profile page/listing surfaced directly in results (only Yelp, Manta, Cityfos, Porch, Yellow Pages directory pages were found).
-- No years-in-business figure was stated anywhere for this specific business.
-- No license number or certification (e.g., certified arborist status) was publicly stated for this specific business in any source found.
-- No owner name was confirmed.
-- Full, untruncated customer review text and reviewer name were not retrievable within available search results.
-
-**Note on research limits:** My web search tool access was cut off partway through this research (hit a usage limit) before I could verify the business's own website content, pull the full Yelp review with reviewer name, or check Google Maps/Google Business Profile directly. If you need those specific gaps filled, a follow-up search pass would be needed.
+**BUSINESS DIRECTORY LISTINGS FOUND (not yet reviewed in detail):**
+- BBB directory page for "Tree Services near Ozark, MO" includes tree service companies in the area, but a specific BBB profile page for Aaron's Tree Trimming Service (with rating/accredit
