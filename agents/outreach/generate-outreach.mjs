@@ -43,6 +43,8 @@ recordEvent(slug, 'outreach_drafted', {
   state: business.address.state,
 });
 
-console.log(`\nDraft saved to data/outreach/${slug}.txt\n`);
-console.log('--- DRAFT (review before sending, nothing is sent automatically) ---\n');
-console.log(output);
+console.log(`\nDraft saved to data/outreach/${slug}.txt`);
+if (!process.env.QUIET) {
+  console.log('\n--- DRAFT (review before sending, nothing is sent automatically) ---\n');
+  console.log(output);
+}

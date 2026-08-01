@@ -495,16 +495,5 @@
     "status": "researched",
     "phone": "(417) 849-1166",
     "live_url": "https://6a0ba8af.premier-mowing-tree-service.pages.dev"
-  },
-  "ozark-valley-earthworks-inc": {
-    "slug": "ozark-valley-earthworks-inc",
-    "history": [
-      {
-        "stage": "researched",
-        "at": "2026-08-01T05:45:56.931Z"
-      }
-    ],
-    "business_name": "Ozark Valley Earthworks, Inc.",
-    "status": "researched"
   }
 }

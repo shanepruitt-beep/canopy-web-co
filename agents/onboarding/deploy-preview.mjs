@@ -17,7 +17,15 @@ const projectName = slug.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 58);
 
 console.log(`Building ${business.business_name} for deployment...`);
 writeFileSync('src/data/business.json', JSON.stringify(business, null, 2) + '\n');
-execSync('npm run build', { stdio: 'inherit' });
+try {
+  execSync('npm run build', { encoding: 'utf-8' });
+  console.log('Build succeeded.');
+} catch (err) {
+  console.log('BUILD FAILED:');
+  console.log((err.stdout || '').toString());
+  console.log((err.stderr || '').toString());
+  process.exit(1);
+}
 
 console.log(`\nEnsuring the Cloudflare Pages project "${projectName}" exists...`);
 try {
@@ -57,7 +65,7 @@ try {
     `npx wrangler pages deploy dist/ --project-name=${projectName} --branch=main --commit-dirty=true`,
     { encoding: 'utf-8' },
   );
-  console.log(deployOutput);
+  console.log('Deploy succeeded.');
 } catch (err) {
   console.log('FAILED: deployment did not complete.');
   console.log((err.stdout || '').toString());

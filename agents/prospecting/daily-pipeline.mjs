@@ -7,7 +7,7 @@ import { recordEvent, getLead, getPipeline } from '../crm/crm.mjs';
 const QUEUE_PATH = 'data/prospecting/city-queue.json';
 const STATE_PATH = 'data/prospecting/queue-state.json';
 const CITIES_PER_RUN = 1;
-const MAX_NEW_BUSINESSES_PER_RUN = 8; // keeps each day's output reviewable in one sitting
+const MAX_NEW_BUSINESSES_PER_RUN = 3; // lower per-run cap keeps the cloud agent's own orchestration cost down, not just API spend
 
 function loadState() {
   if (!existsSync(STATE_PATH)) return { nextIndex: 0 };
@@ -74,7 +74,7 @@ for (const { name, city, state: st, slug } of toProcess) {
     execSync(`node agents/research/build-site.mjs "${name}" "${city}, ${st}"`, { stdio: 'inherit' });
     execSync(`node agents/proofread/run-proofread.mjs "${slug}"`, { stdio: 'inherit' });
     execSync(`node agents/onboarding/deploy-preview.mjs "${slug}"`, { stdio: 'inherit' });
-    execSync(`node agents/outreach/generate-outreach.mjs "${slug}" Shane`, { stdio: 'inherit' });
+    execSync(`node agents/outreach/generate-outreach.mjs "${slug}" Shane`, { stdio: 'inherit', env: { ...process.env, QUIET: '1' } });
     execSync(`node agents/outreach/create-gmail-draft.mjs "${slug}"`, { stdio: 'inherit' });
     drafted++;
   } catch (err) {
