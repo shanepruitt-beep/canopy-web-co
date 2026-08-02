@@ -9,10 +9,17 @@ if (leads.length === 0) {
 
 const STATUS_LABELS = {
   prospected: 'Prospected',
+  texted: 'Opener texted, awaiting reply',
+  emailed: 'Opener emailed, awaiting reply',
+  'confirmed-in-business': 'Confirmed in business, asked about their website',
+  'awaiting-link': 'Has an existing site, asked them to send it',
+  interested: 'Interested, awaiting final answer',
+  declined: 'Declined',
   researched: 'Researched',
   site_generated: 'Site built',
   proofread_passed: 'Proofread: passed',
   proofread_failed: 'Proofread: FAILED',
+  previewed: 'Live preview deployed',
   outreach_drafted: 'Outreach drafted',
   onboarded: 'Onboarded, live',
 };
