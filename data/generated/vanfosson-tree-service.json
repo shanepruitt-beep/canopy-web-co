@@ -1,0 +1,65 @@
+{
+  "business_name": "VanFosson Tree Service",
+  "tagline": "Southwest Missouri's Family-Owned Tree Service Since 2002",
+  "phone": "(417) 598-0855",
+  "phone_href": "+14175980855",
+  "email": "rvanfosson@yahoo.com",
+  "address": {
+    "city": "Nixa",
+    "state": "MO",
+    "service_area": [
+      "Nixa",
+      "Springfield"
+    ]
+  },
+  "hours": {
+    "standard": "Hours available upon request",
+    "emergency_available": false,
+    "emergency_note": "Emergency storm response isn't explicitly advertised, call to check availability for urgent tree hazards."
+  },
+  "years_in_business": null,
+  "license_number": "License available upon request",
+  "insurance_info": "Licensed and insured",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "When a tree has to come down, you want it gone clean, safe, and without a scratch on your house, fence, or driveway. We handle the whole job with a 60' bucket truck and grapple trailer, so even the tough, tight-space removals get done right.",
+      "signs_you_need_it": "A leaning tree, dead branches falling on their own, a trunk that's splitting, or a tree growing too close to your roof or power lines."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "A storm can drop a tree on your property in seconds, and you need someone who can get it off your house, driveway, or yard fast so you can get back to normal life. We come equipped to clear downed limbs and trees and haul them away.",
+      "signs_you_need_it": "A tree or large limb has come down on your property, is blocking your driveway, or is resting against your house or power lines after a storm."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Overgrown branches can hang over your roof, block your view, or just make your yard look neglected. We trim and clean up trees so they stay healthy and your property looks the way it should.",
+      "signs_you_need_it": "Branches rubbing against your roof or siding, a tree that looks lopsided or overgrown, or limbs hanging low over walkways and driveways."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "An old stump left in the yard is a tripping hazard and an eyesore, and it can attract pests. We grind it down so you can plant grass, put in a garden, or just stop mowing around it.",
+      "signs_you_need_it": "A stump left behind after a removal, or an old stump that's been sitting in the yard for years."
+    }
+  ],
+  "unique_selling_points": [
+    "Family owned and operated since 2002, per the company's own Facebook page",
+    "Owner Ryan VanFosson grew up in the lumber trade helping his dad run a sawmill before moving into tree service work",
+    "Ryan spent time working as a certified arborist for a local government entity before starting his own company",
+    "Equipped with a 60' bucket truck, grapple trailer, and stump grinder to handle tough jobs",
+    "4.9 star rating across 35 reviews on Birdeye, and 100% recommend from 24 reviews on Facebook",
+    "Free estimates on every job"
+  ],
+  "reviews": [],
+  "business_story": "Ryan VanFosson's love of trees started young, helping his dad run a sawmill and learning the lumber trade from the ground up. As they did logging work for people, clients kept asking if they could take down the difficult trees on their property, and little by little the work shifted from logging to tree service until it became a full-time business. Ryan went on to work as a certified arborist for a local government entity for four years before deciding to strike out on his own with VanFosson Tree Service. As the work picked up, he brought on help, and Seth has been working alongside him for the past couple of years. What started as a family trade has grown into a tree service Southwest Missouri homeowners call on for removals, trimming, stump grinding, and cleanup.",
+  "social_links": {
+    "facebook": "https://facebook.com/vanfossontreeservice",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

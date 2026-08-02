@@ -1,0 +1,106 @@
+[
+  {
+    "business_name": "Monster Tree Service (Springfield & Branson franchise)",
+    "location_hint": "Nixa, MO (Springfield/Branson franchise)",
+    "has_website": true,
+    "website_notes": "Full, professional, modern franchise website.",
+    "is_good_prospect": false,
+    "reason": "National franchise with corporate marketing/SEO support already in place."
+  },
+  {
+    "business_name": "BC Tree Care",
+    "location_hint": "Nixa, MO",
+    "has_website": true,
+    "website_notes": "Real website (bctreecare.com) with service descriptions and a quote form.",
+    "is_good_prospect": false,
+    "reason": "Has a functioning, content-rich business website."
+  },
+  {
+    "business_name": "Mike's Tree Service",
+    "location_hint": "Nixa, MO",
+    "has_website": true,
+    "website_notes": "Real website (mikestreeserviceonline.com); family-owned since 1994.",
+    "is_good_prospect": false,
+    "reason": "Real, established website already in place."
+  },
+  {
+    "business_name": "Nixa Lawn Service (tree service page)",
+    "location_hint": "Springfield/Nixa, MO",
+    "has_website": true,
+    "website_notes": "Real website (nixa-lawn-service.com); tree work is secondary to core lawn care business.",
+    "is_good_prospect": false,
+    "reason": "Has a real site, though primarily a lawn care company."
+  },
+  {
+    "business_name": "All About Trees",
+    "location_hint": "Nixa, MO (multi-area/regional)",
+    "has_website": true,
+    "website_notes": "Full real website (allabouttrees.com) with multiple service-area pages.",
+    "is_good_prospect": false,
+    "reason": "Solid modern site and appears to be a larger multi-area company already investing in web presence."
+  },
+  {
+    "business_name": "Trufast Tree Service",
+    "location_hint": "Nixa, MO",
+    "has_website": true,
+    "website_notes": "Real, well-written website (trufasttreeservice.com).",
+    "is_good_prospect": false,
+    "reason": "Has a solid, real website already."
+  },
+  {
+    "business_name": "MID-MO Tree Service",
+    "location_hint": "Springfield, Nixa, Ozark, Republic, MO",
+    "has_website": true,
+    "website_notes": "Real website (midmotree.com) with customer testimonials naming owner Lance.",
+    "is_good_prospect": false,
+    "reason": "Has a functioning, real business website."
+  },
+  {
+    "business_name": "Ozark Mountain Logging",
+    "location_hint": "Nixa, MO to Lake of the Ozarks/Branson area",
+    "has_website": true,
+    "website_notes": "Modern website with FAQ section (ozarkmountainlogging.com).",
+    "is_good_prospect": false,
+    "reason": "Solid modern site; large service footprint suggests a bigger, established operation, not a small independent shop."
+  },
+  {
+    "business_name": "Cherokee Tree Care",
+    "location_hint": "Nixa, MO",
+    "has_website": false,
+    "website_notes": "Yelp listing references a website (cherokeetreecare.com), but content/quality could not be independently verified through search.",
+    "is_good_prospect": true,
+    "reason": "Website existence claimed but unverified and possibly weak; worth a manual check before fully confirming, but currently flagged as a plausible prospect."
+  },
+  {
+    "business_name": "VanFosson Tree Service",
+    "location_hint": "Nixa, MO",
+    "has_website": false,
+    "website_notes": "Primary online presence found was a Facebook page (347 likes); a website domain (vanfossontreeservice.com) is referenced in Facebook About info but could not be independently retrieved or verified.",
+    "is_good_prospect": true,
+    "reason": "Facebook-first presence with unconfirmed/likely weak or minimal website; strong candidate for cold outreach."
+  },
+  {
+    "business_name": "Tim Walters Enterprises LLC",
+    "location_hint": "Nixa, MO",
+    "has_website": false,
+    "website_notes": "Only found via HomeAdvisor directory listing (5.00 rating, 5 reviews); no independent business website found.",
+    "is_good_prospect": true,
+    "reason": "Only a directory listing found, no evidence of an owned website."
+  },
+  {
+    "business_name": "Southwest Tree",
+    "location_hint": "Clever, MO (neighboring Nixa)",
+    "has_website": false,
+    "website_notes": "Appears in Nixa-area Yelp results; no independent business website found, though absence not fully confirmed.",
+    "is_good_prospect": true,
+    "reason": "No confirmed website found and business is small/family-owned; thin online footprint makes it a plausible prospect."
+  },
+  {
+    "business_name": "Specialty Family Tree",
+    "location_hint": "Nixa, MO area",
+    "has_website": false,
+    "website_notes": "Named only in a Yelp aggregator list of best stump-removal providers; no address, phone, or website found.",
+    "is_good_prospect": false,
+    "reason": "Insufficient information to confirm business details or website status; cannot responsibly assess as a prospect."
+  }
+]

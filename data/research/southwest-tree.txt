@@ -1,0 +1,54 @@
+Here are my research notes on this business. Before the notes, an important caveat: my search access got cut off after one successful query due to a tool-use limit, so this is based on a single batch of search results plus what could be gleaned from listing-site snippets. I was not able to independently verify a phone number, email address, or Facebook page, and I want to flag a naming-confusion issue I found rather than guess.
+
+---
+
+RESEARCH NOTES: "Southwest Tree" — Nixa, MO
+
+IMPORTANT CAVEAT / NAMING CONFUSION
+There appear to be at least two, possibly three, similarly-named but seemingly distinct tree companies in the Springfield/Nixa/Clever, MO area:
+1. "Southwest Tree" — website southwesttreemo.com — appears to be the closest match to the name given.
+2. "Southwest Tree Service" (often abbreviated "STS") — website southwesttreeservice.net — a Springfield, MO company with its own separate testimonials page and named reviewers (Angela Moberley, Alec Snell, Katharine Norman, "S J"). I am NOT including these reviews under "Southwest Tree" since I cannot confirm it's the same business — it may well be an unrelated competitor with a very similar name.
+3. A Yellow Pages listing for "Southwest Tree Outdoor Svc" in Springfield, MO, which may or may not be a YP alias for #1.
+
+Given this, treat facts below with appropriate caution about which exact entity they describe.
+
+WEBSITE
+- 
+
+southwesttreemo.com has a "Reviews" page
+
+ (URL: southwesttreemo.com/reviews). This is the domain that most directly matches the name "Southwest Tree."
+- I could not retrieve the homepage content, a services list, an "About" page, or contact details from this site in the search results I obtained.
+
+LOCATION / SERVICE AREA
+- 
+
+A Yelp listing states, "Welcome to Southwest Tree, located in Clever Missouri."
+
+ Clever, MO is a small town immediately adjacent to Nixa, MO (a few miles apart), so a Clever mailing address serving/marketing toward Nixa is plausible.
+- Southwest Tree appears in Yelp's "best stump removal services near Nixa, MO" list, alongside Cherokee Tree Care, Trufast Tree Service, Specialty Family Tree, and All About Trees, indicating it's recognized as serving the Nixa area.
+- A Yellow Pages business description (attached to a listing titled "Southwest Tree Outdoor Svc" in Springfield, MO) reads: 
+
+"Proudly serving Nixa and surrounding areas since 1994, we are a family owned and operated tree service."
+
+ I cannot 100% confirm this description belongs to the same "Southwest Tree" as the website above (rather than the Springfield-based "Southwest Tree Service"), but if accurate it would suggest the business has been operating since 1994 and is family owned/operated.
+
+REVIEWS (SOURCE: appears to be from the southwesttreemo.com reviews page, per search snippet)
+- One (unnamed in the snippet) customer review reads: 
+
+"These guys and gals are professional, respectful and I would recommend them to anyone. They honored their quote and done a fantastic job on my elderly uncle's property for the same price they quoted."
+
+ No reviewer name was visible in the search snippet.
+
+LISTINGS FOUND (directory presence only, no unique details extracted)
+- Yelp (Tree Services near Nixa, MO)
+- Better Business Bureau — Nixa, MO tree-service category directory (no business-specific rating/detail could be confirmed for this specific company in what I retrieved)
+- Angi — Nixa, MO tree service pros list
+- HomeAdvisor — Nixa, MO tree service experts list
+- Yellow Pages (two possibly-related listings: "Southwest Tree Outdoor Svc" and "Southwest Tree Service," both Springfield, MO)
+
+NOT FOUND (despite attempting to search)
+- Phone number
+- Email address
+- Facebook Business Page
+- Specific customer reviewer names tied confidently to "Southwest Tree" (as opposed

@@ -1,0 +1,13 @@
+VanFosson Tree Service has a live preview, not yet a paying client.
+
+Preview URL: https://c8f88f6a.vanfosson-tree-service.pages.dev
+Phone: (417) 598-0855
+Service area: Nixa, Springfield, MO
+
+This URL is unlisted (not linked from anywhere, not in search results) but technically public if someone has
+the link. It's meant to go into the Outreach email for this business, not to be shared or promoted anywhere
+else until they actually become a client.
+
+Once they say yes and pay: connect their real domain, verify real facts/photos with the owner, link their
+Google Business Profile, enable Cloudflare Web Analytics, then run
+node agents/onboarding/mark-onboarded.mjs vanfosson-tree-service [their custom domain]

@@ -1,0 +1,112 @@
+{
+  "business_name": "Tim Walters Enterprises LLC",
+  "tagline": "Honest dirt work and storm cleanup, done right the first time.",
+  "phone": "",
+  "phone_href": "",
+  "email": "",
+  "address": {
+    "city": "Cassville",
+    "state": "MO",
+    "service_area": [
+      "Cassville",
+      "Shell Knob"
+    ]
+  },
+  "hours": {
+    "standard": "Mon-Fri 7:00 AM - 5:00 PM, Sat 9:00 AM - 5:00 PM, Sun Closed",
+    "emergency_available": true,
+    "emergency_note": "Storm cleanup and emergency work available, call ahead to confirm availability during severe weather."
+  },
+  "years_in_business": null,
+  "license_number": "License information available upon request",
+  "insurance_info": "Insurance and licensing details are self-reported to directory listings. Ask us directly for current documentation.",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Storm Damage & Emergency Cleanup",
+      "slug": "storm-damage-emergency-cleanup",
+      "description": "When a storm drops trees and debris on your property, we come clear it so you can get back to normal. We handle the mess so you don't have to figure it out alone.",
+      "signs_you_need_it": "Downed trees or limbs on your property, blocked driveways, or storm debris piling up after severe weather."
+    },
+    {
+      "name": "Land & Lot Clearing",
+      "slug": "land-lot-clearing",
+      "description": "We clear brush, trees, and overgrowth off your land so you can build, plant, or put your property to use without fighting through years of growth first.",
+      "signs_you_need_it": "Overgrown pasture, brush taking over fence lines, or a lot that needs to be cleared before construction or planting."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "Leftover stumps are a tripping hazard and an eyesore. We grind them down flush so your yard is safe and looks finished, not half-done.",
+      "signs_you_need_it": "Old stumps in the yard, a stump blocking a mower or new landscaping plans."
+    },
+    {
+      "name": "Excavation & Grading",
+      "slug": "excavation-grading",
+      "description": "From digging out problem areas to leveling ground for a solid foundation, we get the dirt work done right so whatever you build next stays put.",
+      "signs_you_need_it": "Uneven ground, erosion problems, or prepping a site before a build or landscaping project."
+    },
+    {
+      "name": "Water Drainage Solutions",
+      "slug": "water-drainage-solutions",
+      "description": "Standing water and erosion can quietly damage your foundation over time. We regrade and reroute water so it drains away from your home instead of pooling around it.",
+      "signs_you_need_it": "Water pooling near your foundation, soggy low spots in the yard, or visible erosion after heavy rain."
+    },
+    {
+      "name": "Minor Landscaping",
+      "slug": "minor-landscaping",
+      "description": "Straight lines, clean edges, and a yard that actually looks cared for. We handle the smaller landscaping jobs with the same care as the big excavation work.",
+      "signs_you_need_it": "A yard that needs cleanup, regrading, or a fresh finished look after other work is done."
+    }
+  ],
+  "unique_selling_points": [
+    "Owner Tim Walters brings around 30 years of hands-on experience to every job",
+    "5.0 overall rating on HomeAdvisor and a 4.5+ star average maintained on Angi",
+    "Free project estimates before any work starts",
+    "Reviewers consistently note Tim shows up on time and finishes on schedule",
+    "Straightforward, fair pricing, with one job completed under the original estimate"
+  ],
+  "reviews": [
+    {
+      "reviewer_name": "John Erway",
+      "rating": 5,
+      "quote": "I had a 12 foot by 25 foot section in my backyard underneath the carport dug out about 15 in down and it was replaced with big rock to give it better foundation because I was having erosion problems. Tim Walter was the perfect guy for the job and did an outstanding job and even did it under estimate all in one day and put top shelf and highly recommend for any landscape issue."
+    },
+    {
+      "reviewer_name": "Angi Customer",
+      "rating": 5,
+      "quote": "Thoroughly enjoyed Tim's professionalism, as well as his attention to detail! Lines were straight, cuts were even, and the job was done right! Very humble for having 30 yrs of expertise."
+    },
+    {
+      "reviewer_name": "Angi Customer",
+      "rating": 5,
+      "quote": "Tim is a very trustworthy person. I told him about needing to clear brush for pasture and also clearing fence as well as cleaning out my pond."
+    },
+    {
+      "reviewer_name": "HomeAdvisor Customer",
+      "rating": 5,
+      "quote": "Tim was awesome to work with, his just showing up has him way ahead of other contractors in the Shell Knob area. He was on time and finished the job in the agreed upon time and his finished product was excellent for the cost."
+    },
+    {
+      "reviewer_name": "HomeAdvisor Customer",
+      "rating": 5,
+      "quote": "Tim showed up when he said he would, did a great job for a fair price! He also ground a huge oak tree stump! I would not only highly recommend Tim, but would hire him again in a second!!!"
+    },
+    {
+      "reviewer_name": "HomeAdvisor Customer",
+      "rating": 5,
+      "quote": "Good Christian Man. He went above and beyond to help us."
+    },
+    {
+      "reviewer_name": "HomeAdvisor Customer",
+      "rating": 5,
+      "quote": "Tim was very professional and worked very hard. His major goal was to complete the job in a timely matter the way we wanted it done."
+    }
+  ],
+  "business_story": "Tim Walters Enterprises LLC is run by Tim Walters out of Cassville, Missouri, serving folks throughout Barry County and out toward Shell Knob. Tim brings close to 30 years of hands on experience to every excavation, land clearing, and storm cleanup job he takes on. There's no office, no sales team, just Tim showing up when he says he will and doing the work the way he told you he would. Customers keep coming back to the same words: on time, fair price, honest, trustworthy. That's the whole business model.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

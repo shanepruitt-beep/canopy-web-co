@@ -151,13 +151,18 @@
       {
         "stage": "site_generated",
         "at": "2026-08-01T05:09:55.506Z"
+      },
+      {
+        "stage": "declined",
+        "at": "2026-08-01T22:21:17.992Z"
       }
     ],
     "business_name": "Brandon's Tree Service",
     "city": "Ozark",
     "state": "MO",
-    "status": "site_generated",
-    "phone": "(417) 844-5307"
+    "status": "declined",
+    "phone": "(417) 844-5307",
+    "reason": "Replied \"Leave me alone\" to outreach text, 2026-08-01"
   },
   "twilight-tree-and-landscapes": {
     "slug": "twilight-tree-and-landscapes",
@@ -495,5 +500,1411 @@
     "status": "researched",
     "phone": "(417) 849-1166",
     "live_url": "https://6a0ba8af.premier-mowing-tree-service.pages.dev"
+  },
+  "twin-oaks-tree-care": {
+    "slug": "twin-oaks-tree-care",
+    "history": [
+      {
+        "stage": "researched",
+        "at": "2026-08-01T19:12:07.426Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-08-01T19:12:31.057Z"
+      }
+    ],
+    "business_name": "Twin Oaks Tree Care",
+    "status": "site_generated",
+    "phone": "Phone number available upon request",
+    "city": "Nixa",
+    "state": "MO"
+  },
+  "cherokee-tree-care": {
+    "slug": "cherokee-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T19:21:37.538Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:42:50.646Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.702Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.384Z"
+      }
+    ],
+    "business_name": "Cherokee Tree Care",
+    "city": "Nixa",
+    "state": "MO",
+    "status": "prospected",
+    "phone": "(417) 838-0390",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "vanfosson-tree-service": {
+    "slug": "vanfosson-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T19:21:37.549Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-08-01T19:39:17.983Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-08-01T19:39:54.115Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-08-01T19:39:55.433Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-08-01T19:40:08.786Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-08-01T19:40:17.316Z"
+      }
+    ],
+    "business_name": "VanFosson Tree Service",
+    "city": "Nixa",
+    "state": "MO",
+    "status": "outreach_drafted",
+    "phone": "(417) 598-0855",
+    "live_url": "https://c8f88f6a.vanfosson-tree-service.pages.dev"
+  },
+  "tim-walters-enterprises-llc": {
+    "slug": "tim-walters-enterprises-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T19:21:37.549Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-08-01T19:42:36.264Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-08-01T19:43:15.807Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-08-01T19:43:17.039Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-08-01T19:43:27.175Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-08-01T19:43:33.869Z"
+      }
+    ],
+    "business_name": "Tim Walters Enterprises LLC",
+    "city": "Cassville",
+    "state": "MO",
+    "status": "outreach_drafted",
+    "phone": "",
+    "live_url": "https://72886306.tim-walters-enterprises-llc.pages.dev"
+  },
+  "southwest-tree": {
+    "slug": "southwest-tree",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T19:21:37.549Z"
+      },
+      {
+        "stage": "researched",
+        "at": "2026-08-01T19:47:39.621Z"
+      },
+      {
+        "stage": "site_generated",
+        "at": "2026-08-01T19:48:04.852Z"
+      },
+      {
+        "stage": "proofread_passed",
+        "at": "2026-08-01T19:48:05.981Z"
+      },
+      {
+        "stage": "previewed",
+        "at": "2026-08-01T19:48:15.611Z"
+      },
+      {
+        "stage": "outreach_drafted",
+        "at": "2026-08-01T19:48:21.384Z"
+      }
+    ],
+    "business_name": "Southwest Tree",
+    "city": "Nixa",
+    "state": "MO",
+    "status": "outreach_drafted",
+    "phone": "",
+    "live_url": "https://084c1009.southwest-tree.pages.dev"
+  },
+  "joe-s-tree-service": {
+    "slug": "joe-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T22:43:54.685Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:43:24.064Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.702Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.386Z"
+      }
+    ],
+    "business_name": "Joe's Tree Service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "(417) 496-4424",
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "ritter-tree-service": {
+    "slug": "ritter-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T22:43:54.698Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:45:21.992Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.701Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.387Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:26:03.914Z"
+      }
+    ],
+    "business_name": "Ritter Tree Service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "(417) 839-7907",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel",
+    "email": "rittertreeservice@gmail.com"
+  },
+  "ransom-s-tree-service": {
+    "slug": "ransom-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T22:43:54.700Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-01T23:08:49.698Z"
+      },
+      {
+        "stage": "interested",
+        "at": "2026-08-02T00:03:39.476Z"
+      },
+      {
+        "stage": "declined",
+        "at": "2026-08-02T00:14:55.952Z"
+      }
+    ],
+    "business_name": "Ransom's Tree Service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "(660) 591-5808",
+    "status": "declined",
+    "reason": "Thumbs-down reaction to website follow-up, 2026-08-01"
+  },
+  "4-seasons-tree-service": {
+    "slug": "4-seasons-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T22:43:54.701Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:34:57.807Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.703Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.388Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:26:39.099Z"
+      }
+    ],
+    "business_name": "4 Seasons Tree Service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "(417) 414-9137",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel",
+    "email": "my4seasonsts@hotmail.com"
+  },
+  "a1-short-tall-tree-service": {
+    "slug": "a1-short-tall-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T22:43:54.702Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-01T23:08:49.692Z"
+      },
+      {
+        "stage": "interested",
+        "at": "2026-08-01T23:30:31.493Z"
+      }
+    ],
+    "business_name": "A1 Short & Tall Tree Service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "(417) 893-8215",
+    "status": "interested",
+    "reason": "Confirmed still in business, asked if they want to see a site built for them, awaiting answer"
+  },
+  "caplinget-tree-service": {
+    "slug": "caplinget-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T22:43:54.703Z"
+      }
+    ],
+    "business_name": "Caplinget Tree Service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": null,
+    "status": "prospected"
+  },
+  "reese-tree-service": {
+    "slug": "reese-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T22:43:54.704Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:45:03.085Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.702Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.388Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:27:08.407Z"
+      }
+    ],
+    "business_name": "Reese Tree Service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "(417) 840-3093",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel",
+    "email": "wdreese65@gmail.com"
+  },
+  "advanced-tree-solutions-llc": {
+    "slug": "advanced-tree-solutions-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:19:34.431Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:40:36.454Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.702Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.389Z"
+      }
+    ],
+    "business_name": "Advanced Tree Solutions LLC",
+    "city": "Columbia",
+    "state": "MO",
+    "phone": "(573) 220-8567",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "ironwood-tree-service": {
+    "slug": "ironwood-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:19:34.442Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:43:07.954Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.702Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.390Z"
+      }
+    ],
+    "business_name": "Ironwood Tree Service",
+    "city": "Columbia",
+    "state": "MO",
+    "phone": "(573) 777-0599",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "bessman-tree-service-llc": {
+    "slug": "bessman-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:22:27.605Z"
+      }
+    ],
+    "business_name": "Bessman Tree Service, LLC",
+    "city": "Joplin",
+    "state": "MO",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "mailes-tree-service": {
+    "slug": "mailes-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:22:27.619Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.703Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.390Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:33:00.692Z"
+      }
+    ],
+    "business_name": "Mailes Tree Service",
+    "city": "Joplin",
+    "state": "MO",
+    "phone": "417-849-6883",
+    "email": "mailestreeservice@gmail.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "4-state-trees-more": {
+    "slug": "4-state-trees-more",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:22:27.623Z"
+      }
+    ],
+    "business_name": "4 State Trees & More",
+    "city": "Joplin",
+    "state": "MO",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "joplin-tree-service-weebly-site": {
+    "slug": "joplin-tree-service-weebly-site",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-01T23:22:27.624Z"
+      }
+    ],
+    "business_name": "Joplin Tree Service (Weebly site)",
+    "city": "Joplin",
+    "state": "MO",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "j-j-s-tree-service": {
+    "slug": "j-j-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:06:38.853Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.701Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.391Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:33:16.663Z"
+      }
+    ],
+    "business_name": "J.J's Tree Service",
+    "city": "St. Louis",
+    "state": "MO",
+    "phone": "(314) 484-2825",
+    "email": "jjtreeservice09@gmail.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "reliable-tree-care": {
+    "slug": "reliable-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:07:00.860Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.701Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.391Z"
+      }
+    ],
+    "business_name": "Reliable Tree Care",
+    "city": "St. Louis",
+    "state": "MO",
+    "phone": "(314) 843-4900",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "acacia-tree-services": {
+    "slug": "acacia-tree-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:07:48.482Z"
+      }
+    ],
+    "business_name": "Acacia Tree Services",
+    "city": "St. Louis",
+    "state": "MO",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "st-louis-tree-pros": {
+    "slug": "st-louis-tree-pros",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:09:11.935Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.701Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.392Z"
+      }
+    ],
+    "business_name": "St. Louis Tree Pros",
+    "city": "St. Louis",
+    "state": "MO",
+    "phone": "(314) 312-1331",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "st-louis-tree": {
+    "slug": "st-louis-tree",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:09:32.487Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.700Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.392Z"
+      }
+    ],
+    "business_name": "St. Louis Tree",
+    "city": "St. Louis",
+    "state": "MO",
+    "phone": "(314) 597-6512",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "stl-tree-services-llc": {
+    "slug": "stl-tree-services-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:09:55.881Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.700Z"
+      }
+    ],
+    "business_name": "STL Tree Services, LLC",
+    "city": "St. Louis",
+    "state": "MO",
+    "phone": "(314) 713-8461",
+    "email": null,
+    "status": "texted"
+  },
+  "rc-tree-service": {
+    "slug": "rc-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:15:03.399Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.700Z"
+      },
+      {
+        "stage": "confirmed-in-business",
+        "at": "2026-08-02T01:48:03.733Z"
+      }
+    ],
+    "business_name": "RC Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "816-352-7990",
+    "email": null,
+    "status": "confirmed-in-business",
+    "reason": "Confirmed still in business, asked about website, awaiting answer"
+  },
+  "affordable-tree-care": {
+    "slug": "affordable-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:15:17.014Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.700Z"
+      }
+    ],
+    "business_name": "Affordable Tree Care",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 457-4612",
+    "email": null,
+    "status": "texted"
+  },
+  "complete-tree-care": {
+    "slug": "complete-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:15:17.016Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.700Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.393Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:53:29.322Z"
+      }
+    ],
+    "business_name": "Complete Tree Care",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 507-6517",
+    "email": "completetreecareservice@gmail.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "kc-tree-service": {
+    "slug": "kc-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:15:32.782Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.699Z"
+      }
+    ],
+    "business_name": "KC Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 914-4980",
+    "email": null,
+    "status": "texted"
+  },
+  "ronin-tree-care-kcmo": {
+    "slug": "ronin-tree-care-kcmo",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:15:43.944Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.699Z"
+      }
+    ],
+    "business_name": "Ronin Tree Care KCMO",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 547-7595",
+    "email": null,
+    "status": "texted"
+  },
+  "family-tree-service": {
+    "slug": "family-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:15:43.948Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.699Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.393Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:58:48.601Z"
+      }
+    ],
+    "business_name": "Family Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 803-8771",
+    "email": "familytreeservices7@gmail.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "omar-tree-services": {
+    "slug": "omar-tree-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:15:43.951Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.698Z"
+      }
+    ],
+    "business_name": "Omar Tree Services",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 694-6352",
+    "email": "saaynay60@gmail.com",
+    "status": "texted"
+  },
+  "rogers-tree-service-llc": {
+    "slug": "rogers-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:16:05.964Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.698Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.394Z"
+      }
+    ],
+    "business_name": "Rogers Tree Service LLC",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 739-6577",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "kc-tree-specialist": {
+    "slug": "kc-tree-specialist",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:16:23.471Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.698Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.394Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T03:00:38.887Z"
+      }
+    ],
+    "business_name": "KC Tree Specialist",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 327-6722",
+    "email": "kctreespecialist@gmail.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "tj-s-tree-service": {
+    "slug": "tj-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:16:39.244Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.697Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.395Z"
+      }
+    ],
+    "business_name": "TJ's Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 584-0045",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "urban-tree-specialists": {
+    "slug": "urban-tree-specialists",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:16:55.416Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.697Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.396Z"
+      }
+    ],
+    "business_name": "Urban Tree Specialists",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 214-8327",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "eisenhower-tree-care": {
+    "slug": "eisenhower-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:17:09.965Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.697Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.396Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T03:03:23.045Z"
+      }
+    ],
+    "business_name": "Eisenhower Tree Care",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 237-0705",
+    "email": "info@eisenhowertreecare.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "classic-tree-care": {
+    "slug": "classic-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:17:26.964Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.697Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.396Z"
+      }
+    ],
+    "business_name": "Classic Tree Care",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(913) 248-8733",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "snowbarger-sons-llc": {
+    "slug": "snowbarger-sons-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:17:40.726Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.696Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.397Z"
+      }
+    ],
+    "business_name": "Snowbarger & Sons LLC",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 606-8800",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "jay-s-pro-arborist-care-llc": {
+    "slug": "jay-s-pro-arborist-care-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:18:05.693Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.696Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.397Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T03:06:58.803Z"
+      }
+    ],
+    "business_name": "Jay's Pro Arborist Care, LLC",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 739-6777",
+    "email": "info@jayspac.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "richters-tree-service": {
+    "slug": "richters-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:18:19.385Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.696Z"
+      },
+      {
+        "stage": "confirmed-in-business",
+        "at": "2026-08-02T01:48:03.735Z"
+      },
+      {
+        "stage": "declined",
+        "at": "2026-08-02T01:50:59.080Z"
+      },
+      {
+        "stage": "interested",
+        "at": "2026-08-02T01:55:23.418Z"
+      },
+      {
+        "stage": "declined",
+        "at": "2026-08-02T01:56:02.557Z"
+      }
+    ],
+    "business_name": "Richters Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 745-7015",
+    "email": null,
+    "status": "declined",
+    "reason": "Said no to the modern-rebuild pitch (\"I'm good thanks\"), 2026-08-01"
+  },
+  "jennings-tree-lawn-care-llc": {
+    "slug": "jennings-tree-lawn-care-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:18:46.938Z"
+      }
+    ],
+    "business_name": "Jennings Tree & Lawn Care LLC",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "keener-stump-removal": {
+    "slug": "keener-stump-removal",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:19:03.425Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.696Z"
+      }
+    ],
+    "business_name": "Keener Stump Removal",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "816-797-5224",
+    "email": null,
+    "status": "texted"
+  },
+  "ofilio-tree-lawn-service": {
+    "slug": "ofilio-tree-lawn-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:19:19.481Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.695Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.397Z"
+      }
+    ],
+    "business_name": "Ofilio Tree & Lawn Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 805-5352",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "eden-tree-service": {
+    "slug": "eden-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:19:32.815Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.695Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.397Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T03:09:28.005Z"
+      }
+    ],
+    "business_name": "Eden Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 441-5003",
+    "email": "edentreeservicekc@live.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "larin-tree-service": {
+    "slug": "larin-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:19:45.096Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.694Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.398Z"
+      }
+    ],
+    "business_name": "Larin Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 686-2129",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "villagran-tree-service": {
+    "slug": "villagran-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:20:43.537Z"
+      }
+    ],
+    "business_name": "Villagran Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "rene-martinez-tree-service": {
+    "slug": "rene-martinez-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:20:55.455Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.694Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.398Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T03:10:07.810Z"
+      }
+    ],
+    "business_name": "Rene Martinez Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 269-4437",
+    "email": "martinezfamily2605@gmail.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "daniel-s-tree-service": {
+    "slug": "daniel-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:21:21.137Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.694Z"
+      },
+      {
+        "stage": "confirmed-in-business",
+        "at": "2026-08-02T02:00:26.243Z"
+      },
+      {
+        "stage": "interested",
+        "at": "2026-08-02T02:02:04.697Z"
+      }
+    ],
+    "business_name": "Daniel's Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(913) 426-8504",
+    "email": null,
+    "status": "interested",
+    "reason": "Confused reply to the website question, skipped straight to the reveal pitch per Shane, awaiting answer"
+  },
+  "alvarado-tree-services": {
+    "slug": "alvarado-tree-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:21:34.462Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.693Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.399Z"
+      }
+    ],
+    "business_name": "Alvarado Tree Services",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(913) 420-1596",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "b-l-tree-and-lawn-services": {
+    "slug": "b-l-tree-and-lawn-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:22:08.564Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.693Z"
+      },
+      {
+        "stage": "confirmed-in-business",
+        "at": "2026-08-02T01:48:03.733Z"
+      }
+    ],
+    "business_name": "B&L Tree and Lawn Services",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(913) 636-9711",
+    "email": null,
+    "status": "confirmed-in-business",
+    "reason": "Confirmed still in business, asked about website, awaiting answer"
+  },
+  "moore-s-tree-trimming": {
+    "slug": "moore-s-tree-trimming",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:22:35.696Z"
+      }
+    ],
+    "business_name": "Moore's Tree Trimming",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "tully-s-tree-service": {
+    "slug": "tully-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:22:58.124Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.692Z"
+      },
+      {
+        "stage": "confirmed-in-business",
+        "at": "2026-08-02T02:04:22.569Z"
+      },
+      {
+        "stage": "interested",
+        "at": "2026-08-02T02:05:00.896Z"
+      }
+    ],
+    "business_name": "Tully's Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 469-0057",
+    "email": null,
+    "status": "interested",
+    "reason": "Only has a Google Business Profile page, not a real site, treated as no-website branch, sent reveal pitch, awaiting answer"
+  },
+  "top-quality-tree-service": {
+    "slug": "top-quality-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:23:12.255Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.692Z"
+      },
+      {
+        "stage": "confirmed-in-business",
+        "at": "2026-08-02T01:48:03.725Z"
+      },
+      {
+        "stage": "awaiting-link",
+        "at": "2026-08-02T01:57:59.145Z"
+      }
+    ],
+    "business_name": "Top Quality Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "816-226-0570",
+    "email": null,
+    "status": "awaiting-link",
+    "reason": "Confirmed they have a site, asked them to send the link"
+  },
+  "a-1-tree-care": {
+    "slug": "a-1-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:23:34.476Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.690Z"
+      }
+    ],
+    "business_name": "A-1 Tree Care",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 715-5820",
+    "email": null,
+    "status": "texted"
+  },
+  "bowen-tree-service": {
+    "slug": "bowen-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:24:01.406Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.689Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.399Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T03:11:12.863Z"
+      }
+    ],
+    "business_name": "Bowen Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 373-1197",
+    "email": "plbowen4@yahoo.com",
+    "status": "prospected",
+    "reason": "Likely landline, email recovered as alternate contact channel"
+  },
+  "budget-tree-service": {
+    "slug": "budget-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:25:57.633Z"
+      }
+    ],
+    "business_name": "Budget Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "mission-hills-tree-service": {
+    "slug": "mission-hills-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:26:12.457Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.689Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.399Z"
+      }
+    ],
+    "business_name": "Mission Hills Tree Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "816-787-1001",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "eric-cartwright-s-custom-tree-care": {
+    "slug": "eric-cartwright-s-custom-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T01:26:28.046Z"
+      },
+      {
+        "stage": "texted",
+        "at": "2026-08-02T01:42:07.680Z"
+      },
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T02:13:45.400Z"
+      }
+    ],
+    "business_name": "Eric Cartwright's Custom Tree Care",
+    "city": "Kansas City",
+    "state": "MO",
+    "phone": "(816) 216-6678",
+    "email": null,
+    "status": "prospected",
+    "reason": "Send failed (error 22), reverted from texted, needs resend"
   }
 }

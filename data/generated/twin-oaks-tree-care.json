@@ -1,9 +1,9 @@
 {
   "business_name": "Twin Oaks Tree Care",
-  "tagline": "Nixa's go-to for tree removal and trimming done right",
-  "phone": "(417) 555-0142",
-  "phone_href": "+14175550142",
-  "email": "",
+  "tagline": "Real care for your trees and land, right here in Nixa",
+  "phone": "Phone number available upon request",
+  "phone_href": "",
+  "email": "Email available upon request",
   "address": {
     "city": "Nixa",
     "state": "MO",
@@ -12,40 +12,55 @@
     ]
   },
   "hours": {
-    "standard": "Hours not specified, call for details",
+    "standard": "Hours available upon request",
     "emergency_available": false,
-    "emergency_note": "Emergency availability not specified, call to confirm"
+    "emergency_note": "Emergency service availability not confirmed, please call to check on storm response times."
   },
   "years_in_business": null,
-  "license_number": "License available upon request",
-  "insurance_info": "Insurance information available upon request",
+  "license_number": "License information available upon request",
+  "insurance_info": "Licensed and insured",
   "certifications": [],
   "services_offered": [
     {
       "name": "Tree Removal",
       "slug": "tree-removal",
-      "description": "We take down trees that are dead, damaged, or just in the wrong spot, clearing them safely so your yard and home stay protected.",
-      "signs_you_need_it": "A tree leaning toward your house, hollow trunk, dead branches, or a tree that's simply too close to structures or power lines."
-    },
-    {
-      "name": "Tree Trimming & Pruning",
-      "slug": "tree-trimming-pruning",
-      "description": "Regular trimming keeps your trees healthy and your property looking its best, while cutting back limbs that could become a hazard.",
-      "signs_you_need_it": "Overgrown branches near your roof or power lines, thick canopies blocking light, or limbs that look weak or overextended."
+      "description": "When a tree has to come down, we handle it safely so your house, fence, and family stay out of harm's way.",
+      "signs_you_need_it": "A leaning, dead, or damaged tree close to your home, driveway, or power lines."
     },
     {
       "name": "Storm Damage & Emergency Tree Service",
       "slug": "storm-damage-emergency-tree-service",
-      "description": "When a storm brings a tree down on your property, we get it removed so you can get back to normal and keep your family safe.",
-      "signs_you_need_it": "A tree or large limb down after a storm, cracked branches hanging overhead, or storm damage blocking your driveway or home."
+      "description": "After a storm, a downed or hanging tree can turn your yard into a hazard overnight. We come out and clear it so you can get back to normal.",
+      "signs_you_need_it": "A tree or large limb has fallen on or near your property, or is hanging precariously after high winds or ice."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Regular trimming keeps your trees healthy and keeps weak limbs from becoming a problem before they fall on their own.",
+      "signs_you_need_it": "Branches hanging over your roof, thick overgrowth, or limbs that look weak or dead."
+    },
+    {
+      "name": "Land Clearing & Site Preparation",
+      "slug": "land-clearing-site-preparation",
+      "description": "Clearing brush, trees, and debris so your property is ready for building, landscaping, or just easier to use.",
+      "signs_you_need_it": "You're planning new construction, a new lawn area, or your lot is overgrown with brush and unwanted trees."
+    },
+    {
+      "name": "Landscaping & Hardscaping",
+      "slug": "landscaping-hardscaping",
+      "description": "We shape and build the outdoor spaces around your home so your yard looks as good as it functions.",
+      "signs_you_need_it": "Your yard needs a redesign, new plantings, or hardscape features like walkways and retaining walls."
     }
   ],
   "unique_selling_points": [
-    "Rated 4.6 stars by customers on Google Maps",
-    "Local Nixa, MO tree care you can call on for removal and trimming"
+    "Experienced team with expertise across tree care, landscaping, and site preparation",
+    "Safety-first approach using proper techniques on every job",
+    "Attention to detail with a focus on quality workmanship",
+    "Works closely with clients to make sure they're satisfied with the results",
+    "Fair, transparent pricing with no surprises"
   ],
   "reviews": [],
-  "business_story": "Twin Oaks Tree Care is based right in Nixa, Missouri, handling tree removal and trimming for folks in the area. Customers have rated the work 4.6 stars on Google Maps, and that reputation is what keeps the phone ringing.",
+  "business_story": "At Twin Oaks Tree & Landscape, we combine expertise, dedication, and a genuine passion for outdoor spaces to get real results for the homes around Nixa, MO. Whether it's tree care, landscaping, hardscaping, or getting a site ready to build on, we bring the same attention to detail and straightforward, fair pricing to every job.",
   "social_links": {
     "facebook": "",
     "google_business_profile": ""

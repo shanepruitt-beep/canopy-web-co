@@ -42,7 +42,7 @@ export async function draftOutreach(business, researchNotes, senderName, liveUrl
   const response = await client.messages.create({
     model: 'claude-sonnet-5',
     max_tokens: 2048,
-    system: SYSTEM_PROMPT,
+    system: [{ type: 'text', text: SYSTEM_PROMPT, cache_control: { type: 'ephemeral' } }],
     output_config: {
       format: {
         type: 'json_schema',

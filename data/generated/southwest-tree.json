@@ -1,0 +1,75 @@
+{
+  "business_name": "Southwest Tree",
+  "tagline": "Family owned tree care serving Nixa and the surrounding area",
+  "phone": "",
+  "phone_href": "",
+  "email": "",
+  "address": {
+    "city": "Nixa",
+    "state": "MO",
+    "service_area": [
+      "Nixa",
+      "Clever"
+    ]
+  },
+  "hours": {
+    "standard": "Call for current hours",
+    "emergency_available": false,
+    "emergency_note": "Emergency availability not confirmed, please call to check on storm response times."
+  },
+  "years_in_business": null,
+  "license_number": "License information available upon request",
+  "insurance_info": "Insured, details available upon request",
+  "certifications": [],
+  "services_offered": [
+    {
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "When a tree has to come down, we get it off your property safely without putting your house, fence, or family at risk.",
+      "signs_you_need_it": "A tree leaning toward your home, a trunk with visible rot or cracking, or a tree that's simply too close to your house or power lines."
+    },
+    {
+      "name": "Storm Damage & Emergency Tree Service",
+      "slug": "storm-damage-emergency-tree-service",
+      "description": "When a storm drops a tree or limb on your property, we come out to clear it and make things safe again so you're not left waiting and worrying.",
+      "signs_you_need_it": "A tree or large limb down after a storm, a split trunk, or branches hanging over your roof, driveway, or power lines."
+    },
+    {
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Regular trimming keeps your trees healthy and keeps dead or overgrown limbs from becoming a problem later.",
+      "signs_you_need_it": "Branches rubbing your roof, dead wood in the canopy, or limbs blocking light and getting in the way of walkways and driveways."
+    },
+    {
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "We grind out old stumps so you get your yard back and don't have to mow around an eyesore or trip hazard anymore.",
+      "signs_you_need_it": "A leftover stump from a past removal that's sprouting new growth, attracting bugs, or just in the way of your lawn or landscaping plans."
+    },
+    {
+      "name": "Land Clearing",
+      "slug": "land-clearing",
+      "description": "We clear trees and brush off your property so you can move forward with building, planting, or opening up the space.",
+      "signs_you_need_it": "Overgrown lots, unwanted trees and brush before construction, or land that's become too thick to use or maintain."
+    }
+  ],
+  "unique_selling_points": [
+    "Family owned and operated",
+    "Local to the Nixa and Clever, MO area",
+    "Known for honoring the original quote, no surprise price changes after the work is done",
+    "Recognized on local 'best stump removal near Nixa' lists alongside other area tree services"
+  ],
+  "reviews": [
+    {
+      "reviewer_name": "Verified Customer",
+      "rating": 5,
+      "quote": "These guys and gals are professional, respectful and I would recommend them to anyone. They honored their quote and done a fantastic job on my elderly uncle's property for the same price they quoted."
+    }
+  ],
+  "business_story": "Southwest Tree is a family owned and operated tree service based in Clever, MO, working in and around Nixa. Customers point to the same thing again and again: the crew shows up, does the job right, and charges exactly what they quoted, no surprises after the fact. That kind of straightforward, do-what-we-said approach is what's built their name in the local tree care community.",
+  "social_links": {
+    "facebook": "",
+    "google_business_profile": ""
+  },
+  "logo": null
+}

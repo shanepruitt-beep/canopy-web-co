@@ -1,13 +1,12 @@
 import 'dotenv/config';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
-import { execSync } from 'child_process';
 import { findProspects } from './prospect.mjs';
+import { findContact } from './find-contact.mjs';
 import { recordEvent, getLead, getPipeline } from '../crm/crm.mjs';
 
 const QUEUE_PATH = 'data/prospecting/city-queue.json';
 const STATE_PATH = 'data/prospecting/queue-state.json';
 const CITIES_PER_RUN = 1;
-const MAX_NEW_BUSINESSES_PER_RUN = 3; // lower per-run cap keeps the cloud agent's own orchestration cost down, not just API spend
 
 function loadState() {
   if (!existsSync(STATE_PATH)) return { nextIndex: 0 };
@@ -53,43 +52,56 @@ for (const { city, state: st } of citiesThisRun) {
       console.log(`Skipping ${candidate.business_name}, already in CRM at stage "${existing.status}".`);
       continue;
     }
-    recordEvent(slug, 'prospected', { business_name: candidate.business_name, city, state: st });
-    newGoodProspects.push({ name: candidate.business_name, city, state: st, slug });
+    let phone = candidate.phone || null;
+    let email = candidate.email || null;
+
+    // Opportunistic capture during prospecting misses most contact info. A single
+    // targeted lookup (~$0.03, mostly the 2 web searches) roughly doubles the phone
+    // hit rate, confirmed 2026-08-01 (7 of 12 recovered vs 3 of 13 opportunistic).
+    // Asks for phone AND email in the same call, not just phone, some numbers turn
+    // out to be landlines that can't be texted at all, email is the fallback for those.
+    // Only worth running when nothing was already found for free.
+    if (!phone && !email) {
+      try {
+        const found = await findContact(candidate.business_name, city, st);
+        phone = found.phone;
+        email = found.email;
+      } catch (err) {
+        console.log(`Contact lookup failed for ${candidate.business_name}: ${err.message}`);
+      }
+    }
+
+    recordEvent(slug, 'prospected', {
+      business_name: candidate.business_name,
+      city,
+      state: st,
+      phone,
+      email,
+    });
+    newGoodProspects.push({ name: candidate.business_name, city, state: st, slug, phone, email });
   }
 }
 
-console.log(`\n${newGoodProspects.length} new good prospect(s) found this run.`);
+console.log(`\n${newGoodProspects.length} new good prospect(s) found this run, logged to the CRM.`);
+console.log(`With a phone number: ${newGoodProspects.filter((p) => p.phone).length}`);
+console.log(`With an email (no phone): ${newGoodProspects.filter((p) => p.email && !p.phone).length}`);
 
-const toProcess = newGoodProspects.slice(0, MAX_NEW_BUSINESSES_PER_RUN);
-if (newGoodProspects.length > toProcess.length) {
-  console.log(`Only running the pipeline on the first ${toProcess.length} today, the rest stay at "prospected" for tomorrow's run.`);
-}
-
-let drafted = 0;
-for (const { name, city, state: st, slug } of toProcess) {
-  console.log(`\n############################################`);
-  console.log(`### ${name} (${city}, ${st}) ###`);
-  console.log(`############################################`);
-  try {
-    execSync(`node agents/research/build-site.mjs "${name}" "${city}, ${st}"`, { stdio: 'inherit' });
-    execSync(`node agents/proofread/run-proofread.mjs "${slug}"`, { stdio: 'inherit' });
-    execSync(`node agents/onboarding/deploy-preview.mjs "${slug}"`, { stdio: 'inherit' });
-    execSync(`node agents/outreach/generate-outreach.mjs "${slug}" Shane`, { stdio: 'inherit', env: { ...process.env, QUIET: '1' } });
-    execSync(`node agents/outreach/create-gmail-draft.mjs "${slug}"`, { stdio: 'inherit' });
-    drafted++;
-  } catch (err) {
-    console.log(`PIPELINE FAILED for ${name}: ${err.message}`);
-  }
-}
+// Research/Generate/Proofread/Deploy/Outreach no longer run automatically here.
+// Those are real cost (web search + LLM calls) and shouldn't be spent on a prospect
+// until they've actually shown interest. Run agents/outreach/list-untexted.mjs and
+// list-unemailed.mjs next to see who's ready for the opener, phone gets a text,
+// email gets the same casual opener as a Gmail draft. Only build a real site for
+// whoever actually replies interested.
 
 state.nextIndex = (state.nextIndex + CITIES_PER_RUN) % queue.length;
 saveState(state);
 
 const pipeline = getPipeline();
-const readyToSend = pipeline.filter((l) => l.status === 'outreach_drafted').length;
+const readyToText = pipeline.filter((l) => l.status === 'prospected' && l.phone).length;
+const readyToEmail = pipeline.filter((l) => l.status === 'prospected' && l.email && !l.phone).length;
 
 console.log(`\n### RUN SUMMARY ###`);
 console.log(`Cities scanned: ${citiesThisRun.map((c) => `${c.city}, ${c.state}`).join(', ')}`);
 console.log(`New prospects found: ${newGoodProspects.length}`);
-console.log(`New drafts completed today: ${drafted}`);
-console.log(`Total ready to review and send right now: ${readyToSend}`);
+console.log(`Total prospected with a phone, not yet texted: ${readyToText}`);
+console.log(`Total prospected with only an email, not yet emailed: ${readyToEmail}`);

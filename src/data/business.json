@@ -1,74 +1,74 @@
 {
-  "business_name": "Ozark Valley Earthworks",
-  "tagline": "The trusted name in Southwest Missouri for all your excavation and earthworks needs.",
+  "business_name": "Southwest Tree",
+  "tagline": "Family owned tree care serving Nixa and the surrounding area",
   "phone": "",
   "phone_href": "",
   "email": "",
   "address": {
-    "city": "Ozark",
+    "city": "Nixa",
     "state": "MO",
     "service_area": [
-      "Springfield",
-      "Ozark"
+      "Nixa",
+      "Clever"
     ]
   },
   "hours": {
-    "standard": "Mon-Fri 7:30 AM - 5:00 PM",
+    "standard": "Call for current hours",
     "emergency_available": false,
-    "emergency_note": "Emergency or after-hours service is not specifically advertised at this time. Standard business hours apply."
+    "emergency_note": "Emergency availability not confirmed, please call to check on storm response times."
   },
   "years_in_business": null,
   "license_number": "License information available upon request",
-  "insurance_info": "Licensed and insured (self-reported); verification available upon request",
+  "insurance_info": "Insured, details available upon request",
   "certifications": [],
   "services_offered": [
     {
-      "name": "Tree & Land Clearing",
-      "slug": "land-clearing",
-      "description": "We clear trees, brush and debris from your property so you can build, landscape, or just get your land back without dealing with the mess yourself.",
-      "signs_you_need_it": "An overgrown lot, downed limbs scattered around, or land you can't use because trees and brush are in the way."
+      "name": "Tree Removal",
+      "slug": "tree-removal",
+      "description": "When a tree has to come down, we get it off your property safely without putting your house, fence, or family at risk.",
+      "signs_you_need_it": "A tree leaning toward your home, a trunk with visible rot or cracking, or a tree that's simply too close to your house or power lines."
     },
     {
       "name": "Storm Damage & Emergency Tree Service",
       "slug": "storm-damage-emergency-tree-service",
-      "description": "When storms knock trees down on your property, we get them removed and your yard cleared out so you can get back to normal.",
-      "signs_you_need_it": "A tree has fallen on or near your home, your driveway is blocked, or storm debris is piling up and needs to go."
+      "description": "When a storm drops a tree or limb on your property, we come out to clear it and make things safe again so you're not left waiting and worrying.",
+      "signs_you_need_it": "A tree or large limb down after a storm, a split trunk, or branches hanging over your roof, driveway, or power lines."
     },
     {
-      "name": "Forestry Mulching",
-      "slug": "forestry-mulching",
-      "description": "We use mulching machines to clear brush and small trees right on-site, so there's less hauling, less mess, and less impact on the rest of your land.",
-      "signs_you_need_it": "You need land cleared but want to avoid burn piles, dump truck costs, or heavy erosion afterward."
+      "name": "Tree Trimming & Pruning",
+      "slug": "tree-trimming-pruning",
+      "description": "Regular trimming keeps your trees healthy and keeps dead or overgrown limbs from becoming a problem later.",
+      "signs_you_need_it": "Branches rubbing your roof, dead wood in the canopy, or limbs blocking light and getting in the way of walkways and driveways."
     },
     {
-      "name": "Grading & Excavation",
-      "slug": "grading-excavation",
-      "description": "We prepare your land properly before you build, so your foundation, driveway, or landscaping starts off level and solid.",
-      "signs_you_need_it": "You're planning new construction, a driveway, or a landscaping project and need the ground shaped and leveled first."
+      "name": "Stump Grinding & Removal",
+      "slug": "stump-grinding-removal",
+      "description": "We grind out old stumps so you get your yard back and don't have to mow around an eyesore or trip hazard anymore.",
+      "signs_you_need_it": "A leftover stump from a past removal that's sprouting new growth, attracting bugs, or just in the way of your lawn or landscaping plans."
     },
     {
-      "name": "Culverts & Drainage Solutions",
-      "slug": "culverts-drainage-solutions",
-      "description": "We install drainage systems that move water away from your property, so you're not stuck dealing with pooling, erosion, or a soggy yard.",
-      "signs_you_need_it": "Water pools in your yard after rain, your driveway is washing out, or erosion is eating away at your land."
-    },
-    {
-      "name": "Concrete Services",
-      "slug": "concrete-services",
-      "description": "We pour and finish concrete for driveways, sidewalks, foundations, and pads, giving you a durable surface built to last.",
-      "signs_you_need_it": "You need a new driveway, walkway, foundation, or pad poured, or your existing concrete is cracked and needs replacing."
+      "name": "Land Clearing",
+      "slug": "land-clearing",
+      "description": "We clear trees and brush off your property so you can move forward with building, planting, or opening up the space.",
+      "signs_you_need_it": "Overgrown lots, unwanted trees and brush before construction, or land that's become too thick to use or maintain."
     }
   ],
   "unique_selling_points": [
-    "Family-owned and locally operated, serving the Springfield and Ozark area",
-    "Personalized service built on honesty, reliability, and hard work",
-    "Handles everything from land clearing to concrete work, so you don't need to juggle multiple contractors",
-    "Eco-friendly forestry mulching option that leaves less mess and less impact on your land"
+    "Family owned and operated",
+    "Local to the Nixa and Clever, MO area",
+    "Known for honoring the original quote, no surprise price changes after the work is done",
+    "Recognized on local 'best stump removal near Nixa' lists alongside other area tree services"
   ],
-  "reviews": [],
-  "business_story": "Ozark Valley Earthworks is a family-owned business serving the Springfield, Missouri area with excavation, earthworks, concrete, and hardscape work. Being locally owned and operated, we've built our reputation on hard work, honesty, and personalized service, the kind you get from a local, family-run company rather than a big outside contractor. Whether it's clearing land, grading a site, solving a drainage problem, or pouring concrete, we treat every property like it's our own.",
+  "reviews": [
+    {
+      "reviewer_name": "Verified Customer",
+      "rating": 5,
+      "quote": "These guys and gals are professional, respectful and I would recommend them to anyone. They honored their quote and done a fantastic job on my elderly uncle's property for the same price they quoted."
+    }
+  ],
+  "business_story": "Southwest Tree is a family owned and operated tree service based in Clever, MO, working in and around Nixa. Customers point to the same thing again and again: the crew shows up, does the job right, and charges exactly what they quoted, no surprises after the fact. That kind of straightforward, do-what-we-said approach is what's built their name in the local tree care community.",
   "social_links": {
-    "facebook": "https://facebook.com/profile.php?id=61569736255766",
+    "facebook": "",
     "google_business_profile": ""
   },
   "logo": null
