@@ -37,13 +37,18 @@ Only include businesses you actually found through search. Never invent a busine
 Mark is_good_prospect true only for businesses with no website or a genuinely weak one (outdated, broken, just a Facebook page). Mark it false for anyone who already has a solid modern site, they're not a fit for this pitch.`;
 
 export async function findProspects(city, state) {
-  const client = new Anthropic();
+  // A firm timeout with only 1 retry (down from the SDK default of 2) bounds the
+  // worst case at ~16 minutes instead of the ~60 minutes a slow city could hit
+  // with the default maxRetries=2 combined with a long timeout. Overnight testing
+  // 2026-08-02 showed real cities hanging up to 88 minutes before failing, this
+  // caps that hard. See also: fewer search iterations below, for the same reason.
+  const client = new Anthropic({ timeout: 8 * 60 * 1000, maxRetries: 1 });
 
   const response = await client.messages.create({
     model: 'claude-sonnet-5',
     max_tokens: 8192,
     system: [{ type: 'text', text: SYSTEM_PROMPT, cache_control: { type: 'ephemeral' } }],
-    tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: 8 }],
+    tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: 5 }],
     messages: [
       {
         role: 'user',

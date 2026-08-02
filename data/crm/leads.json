@@ -1906,5 +1906,260 @@
     "email": null,
     "status": "prospected",
     "reason": "Send failed (error 22), reverted from texted, needs resend"
+  },
+  "ozark-tree-service": {
+    "slug": "ozark-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:05:56.566Z"
+      }
+    ],
+    "business_name": "Ozark Tree Service",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": "479-443-3670",
+    "email": null,
+    "status": "prospected"
+  },
+  "wild-roots-arborist": {
+    "slug": "wild-roots-arborist",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:05:56.579Z"
+      }
+    ],
+    "business_name": "Wild Roots Arborist",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": "(479) 709-2479",
+    "email": "wildrootstree@gmail.com",
+    "status": "prospected"
+  },
+  "freedom-tree-service-freedom-lawn-tree": {
+    "slug": "freedom-tree-service-freedom-lawn-tree",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:16:50.699Z"
+      }
+    ],
+    "business_name": "Freedom Tree Service (Freedom Lawn & Tree)",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "matias-lawn-tree-service": {
+    "slug": "matias-lawn-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:16:50.701Z"
+      }
+    ],
+    "business_name": "Matias Lawn & Tree Service",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": "(479) 409-1440",
+    "email": "matiaslawnandtreeservice@gmail.com",
+    "status": "prospected"
+  },
+  "marsh-tree-service-llc": {
+    "slug": "marsh-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:29:35.622Z"
+      }
+    ],
+    "business_name": "Marsh Tree Service LLC",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "antonio-s-tree-service": {
+    "slug": "antonio-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:30:06.952Z"
+      }
+    ],
+    "business_name": "Antonio's Tree Service",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": "(479) 871-9972",
+    "email": null,
+    "status": "prospected"
+  },
+  "fayetteville-tree-pros": {
+    "slug": "fayetteville-tree-pros",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:30:06.956Z"
+      }
+    ],
+    "business_name": "Fayetteville Tree Pros",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": "479-202-6756",
+    "email": null,
+    "status": "prospected"
+  },
+  "overall-tree-service": {
+    "slug": "overall-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:45:13.158Z"
+      }
+    ],
+    "business_name": "Overall Tree Service",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "cps-services": {
+    "slug": "cps-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T06:45:20.768Z"
+      }
+    ],
+    "business_name": "CPS Services",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "ozark-wood-tree-service": {
+    "slug": "ozark-wood-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T07:00:26.845Z"
+      }
+    ],
+    "business_name": "Ozark Wood Tree Service",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "jeff-s-tree-service-llc": {
+    "slug": "jeff-s-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T12:56:33.593Z"
+      }
+    ],
+    "business_name": "Jeff's Tree Service, LLC",
+    "city": "Memphis",
+    "state": "TN",
+    "phone": "(901) 620-8461",
+    "email": null,
+    "status": "prospected"
+  },
+  "memphis-tree-service": {
+    "slug": "memphis-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T13:41:54.198Z"
+      }
+    ],
+    "business_name": "Memphis Tree Service",
+    "city": "Memphis",
+    "state": "TN",
+    "phone": "(901) 490-9670",
+    "email": null,
+    "status": "prospected"
+  },
+  "knoxville-tree-business": {
+    "slug": "knoxville-tree-business",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T14:06:36.164Z"
+      }
+    ],
+    "business_name": "Knoxville Tree Business",
+    "city": "Knoxville",
+    "state": "TN",
+    "phone": null,
+    "email": null,
+    "status": "prospected"
+  },
+  "knox-land-services": {
+    "slug": "knox-land-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T14:06:36.180Z"
+      }
+    ],
+    "business_name": "Knox Land Services",
+    "city": "Knoxville",
+    "state": "TN",
+    "phone": "865-770-2300",
+    "email": null,
+    "status": "prospected"
+  },
+  "elite-tree-service-llc": {
+    "slug": "elite-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T14:06:36.181Z"
+      }
+    ],
+    "business_name": "Elite Tree Service, LLC",
+    "city": "Knoxville",
+    "state": "TN",
+    "phone": "(865) 407-1917",
+    "email": "Elitetreeservice@myyahoo.com",
+    "status": "prospected"
+  },
+  "flores-tree-service": {
+    "slug": "flores-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T14:06:36.182Z"
+      }
+    ],
+    "business_name": "Flores Tree Service",
+    "city": "Knoxville",
+    "state": "TN",
+    "phone": "(865) 255-9749",
+    "email": "florestreeservice21@gmail.com",
+    "status": "prospected"
+  },
+  "nick-s-tree-service-llc": {
+    "slug": "nick-s-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-02T14:09:01.713Z"
+      }
+    ],
+    "business_name": "Nick's Tree Service LLC",
+    "city": "Knoxville",
+    "state": "TN",
+    "phone": "(865) 850-1583",
+    "email": null,
+    "status": "prospected"
   }
 }

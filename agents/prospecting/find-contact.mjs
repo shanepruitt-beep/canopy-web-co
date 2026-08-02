@@ -9,7 +9,7 @@ EMAIL: <the address> or EMAIL: NOT FOUND
 Never guess or invent a number or address.`;
 
 export async function findContact(businessName, city, state) {
-  const client = new Anthropic();
+  const client = new Anthropic({ timeout: 5 * 60 * 1000 });
 
   const response = await client.messages.create({
     model: 'claude-sonnet-5',

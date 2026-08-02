@@ -78,6 +78,10 @@ for (const { city, state: st } of citiesThisRun) {
       phone,
       email,
     });
+    // Logged immediately, one line per candidate, so if this process gets killed
+    // mid-run (the hard 600s timeout in run-prospecting-loop.sh, or anything else),
+    // the log itself shows exactly what got saved before the cutoff, no guessing.
+    console.log(`Logged: ${candidate.business_name} | ${phone || email || 'no contact info'}`);
     newGoodProspects.push({ name: candidate.business_name, city, state: st, slug, phone, email });
   }
 }
