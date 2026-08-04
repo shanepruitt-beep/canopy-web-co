@@ -1807,6 +1807,14 @@
       {
         "stage": "texted",
         "at": "2026-08-02T01:42:07.690Z"
+      },
+      {
+        "stage": "confirmed-in-business",
+        "at": "2026-08-02T18:53:39.419Z"
+      },
+      {
+        "stage": "interested",
+        "at": "2026-08-02T19:02:58.407Z"
       }
     ],
     "business_name": "A-1 Tree Care",
@@ -1814,7 +1822,8 @@
     "state": "MO",
     "phone": "(816) 715-5820",
     "email": null,
-    "status": "texted"
+    "status": "interested",
+    "reason": "Asked who this was, identified Shane and pitched the built site, awaiting answer"
   },
   "bowen-tree-service": {
     "slug": "bowen-tree-service",
@@ -2078,6 +2087,10 @@
       {
         "stage": "prospected",
         "at": "2026-08-02T13:41:54.198Z"
+      },
+      {
+        "stage": "interested",
+        "at": "2026-08-02T19:20:30.281Z"
       }
     ],
     "business_name": "Memphis Tree Service",
@@ -2085,7 +2098,8 @@
     "state": "TN",
     "phone": "(901) 490-9670",
     "email": null,
-    "status": "prospected"
+    "status": "interested",
+    "reason": "Asked who this was, identified Shane and pitched the built site, awaiting answer"
   },
   "knoxville-tree-business": {
     "slug": "knoxville-tree-business",
@@ -2123,6 +2137,10 @@
       {
         "stage": "prospected",
         "at": "2026-08-02T14:06:36.181Z"
+      },
+      {
+        "stage": "confirmed-in-business",
+        "at": "2026-08-02T19:17:55.873Z"
       }
     ],
     "business_name": "Elite Tree Service, LLC",
@@ -2130,7 +2148,8 @@
     "state": "TN",
     "phone": "(865) 407-1917",
     "email": "Elitetreeservice@myyahoo.com",
-    "status": "prospected"
+    "status": "confirmed-in-business",
+    "reason": "Confirmed still in business, asked about website, awaiting answer"
   },
   "flores-tree-service": {
     "slug": "flores-tree-service",
@@ -2159,6 +2178,38 @@
     "city": "Knoxville",
     "state": "TN",
     "phone": "(865) 850-1583",
+    "email": null,
+    "status": "prospected"
+  },
+  "levi-s-lawn-care": {
+    "slug": "levi-s-lawn-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-04T19:59:39.703Z"
+      }
+    ],
+    "business_name": "Levi's Lawn Care",
+    "category": "landscaping and lawn care",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": "(479) 530-1160",
+    "email": "levislawncarenwa@gmail.com",
+    "status": "prospected"
+  },
+  "mj-landscaping-manuel": {
+    "slug": "mj-landscaping-manuel",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-04T20:03:33.117Z"
+      }
+    ],
+    "business_name": "MJ Landscaping (Manuel)",
+    "category": "landscaping and lawn care",
+    "city": "Fayetteville",
+    "state": "AR",
+    "phone": "(479) 502-3687",
     "email": null,
     "status": "prospected"
   }

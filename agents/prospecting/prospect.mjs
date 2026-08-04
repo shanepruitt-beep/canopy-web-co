@@ -26,17 +26,17 @@ const prospectSchema = {
   additionalProperties: false,
 };
 
-const SYSTEM_PROMPT = `You are finding potential clients for a web design agency that targets small tree removal and storm damage tree service companies with no website or a weak one.
+const SYSTEM_PROMPT = `You are finding potential clients for a web design agency that targets small local businesses with no website or a weak one. You'll be told which category of business to search for in a given city, could be any small local trade or service business.
 
-Search for tree service companies in the given city. For each one you find, note what you actually see: do they have their own real website, just a Facebook page, just a directory listing (Yelp, Angi, Google Business Profile with no linked site), or nothing findable online at all. Also note a phone number and email address if you happen to see either while looking (a Google Business Profile, Facebook page, or directory listing usually shows a phone; an email tends to show up in a Facebook About/contact section), but don't spend extra searches hunting for either specifically, this pass is about finding businesses and their web presence, not a deep contact-info search.
+Search for that category of business in the given city. For each one you find, note what you actually see: do they have their own real website, just a Facebook page, just a directory listing (Yelp, Angi, Google Business Profile with no linked site), or nothing findable online at all. Also note a phone number and email address if you happen to see either while looking (a Google Business Profile, Facebook page, or directory listing usually shows a phone; an email tends to show up in a Facebook About/contact section), but don't spend extra searches hunting for either specifically, this pass is about finding businesses and their web presence, not a deep contact-info search.
 
-Prioritize small, independently run operations over larger regional chains or franchises, those are worse cold outreach targets, they usually already have marketing.
+Prioritize small, independently run operations over larger regional chains or franchises, those are worse cold outreach targets, they usually already have marketing. Also prioritize businesses that show real signs of an established, active operation (real customer reviews, a real address, a real phone number) over ones with barely any online presence at all, a business with proven demand but no website is a much better prospect than one that might not really be active.
 
 Only include businesses you actually found through search. Never invent a business name, a phone number, an email address, or guess at their website status, if you can't tell, say so in website_notes rather than assuming either way. Leave phone or email empty rather than guessing.
 
 Mark is_good_prospect true only for businesses with no website or a genuinely weak one (outdated, broken, just a Facebook page). Mark it false for anyone who already has a solid modern site, they're not a fit for this pitch.`;
 
-export async function findProspects(city, state) {
+export async function findProspects(city, state, category = 'tree service') {
   // A firm timeout with only 1 retry (down from the SDK default of 2) bounds the
   // worst case at ~16 minutes instead of the ~60 minutes a slow city could hit
   // with the default maxRetries=2 combined with a long timeout. Overnight testing
@@ -52,7 +52,7 @@ export async function findProspects(city, state) {
     messages: [
       {
         role: 'user',
-        content: `Find tree service companies in ${city}, ${state}. Search thoroughly, then write up everything you found in plain text notes.`,
+        content: `Find ${category} businesses in ${city}, ${state}. Search thoroughly, then write up everything you found in plain text notes.`,
       },
     ],
   });
@@ -86,7 +86,7 @@ export async function findProspects(city, state) {
     messages: [
       {
         role: 'user',
-        content: `Here are research findings on tree service companies in ${city}, ${state}:\n\n${findings}\n\nCompile everything found above into the structured format. Only include businesses actually found through search.`,
+        content: `Here are research findings on ${category} businesses in ${city}, ${state}:\n\n${findings}\n\nCompile everything found above into the structured format. Only include businesses actually found through search.`,
       },
     ],
   });
