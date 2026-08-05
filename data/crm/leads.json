@@ -3045,5 +3045,515 @@
     "email": null,
     "reviews": 0,
     "status": "prospected"
+  },
+  "carpenter-s-lawn-and-garden": {
+    "slug": "carpenter-s-lawn-and-garden",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.023Z"
+      }
+    ],
+    "business_name": "Carpenter's Lawn and Garden",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-869-6315",
+    "email": null,
+    "reviews": 157,
+    "status": "prospected"
+  },
+  "hill-clan-tree-service-llc": {
+    "slug": "hill-clan-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.030Z"
+      }
+    ],
+    "business_name": "Hill Clan Tree Service LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-543-9547",
+    "email": null,
+    "reviews": 83,
+    "status": "prospected"
+  },
+  "bedsworth-timber-tree-llc": {
+    "slug": "bedsworth-timber-tree-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.032Z"
+      }
+    ],
+    "business_name": "Bedsworth Timber & Tree Llc",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-827-4562",
+    "email": null,
+    "reviews": 55,
+    "status": "prospected"
+  },
+  "kyle-s-landscaping-tree-trimming-llc": {
+    "slug": "kyle-s-landscaping-tree-trimming-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.033Z"
+      }
+    ],
+    "business_name": "Kyle's Landscaping &Tree Trimming LLC.",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-370-1935",
+    "email": null,
+    "reviews": 36,
+    "status": "prospected"
+  },
+  "terrys-deluxe-stump-grinding": {
+    "slug": "terrys-deluxe-stump-grinding",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.035Z"
+      }
+    ],
+    "business_name": "Terrys Deluxe Stump Grinding",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-227-0143",
+    "email": null,
+    "reviews": 35,
+    "status": "prospected"
+  },
+  "turf-works-llc": {
+    "slug": "turf-works-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.036Z"
+      }
+    ],
+    "business_name": "Turf Works,llc",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-299-0121",
+    "email": null,
+    "reviews": 33,
+    "status": "prospected"
+  },
+  "big-sky-tree-service": {
+    "slug": "big-sky-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.038Z"
+      }
+    ],
+    "business_name": "Big Sky Tree Service",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 405-589-3909",
+    "email": null,
+    "reviews": 23,
+    "status": "prospected"
+  },
+  "stellar-lawn-care-landscaping-llc": {
+    "slug": "stellar-lawn-care-landscaping-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.040Z"
+      }
+    ],
+    "business_name": "Stellar Lawn Care & Landscaping LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-894-6242",
+    "email": null,
+    "reviews": 18,
+    "status": "prospected"
+  },
+  "pruners": {
+    "slug": "pruners",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.041Z"
+      }
+    ],
+    "business_name": "Pruners",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-844-0878",
+    "email": null,
+    "reviews": 12,
+    "status": "prospected"
+  },
+  "brown-bear-tree-care-llc": {
+    "slug": "brown-bear-tree-care-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.042Z"
+      }
+    ],
+    "business_name": "Brown Bear Tree Care LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-893-9361",
+    "email": null,
+    "reviews": 9,
+    "status": "prospected"
+  },
+  "kenneth-s-tree-service": {
+    "slug": "kenneth-s-tree-service",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.043Z"
+      }
+    ],
+    "business_name": "Kenneth's tree service",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-869-1127",
+    "email": null,
+    "reviews": 8,
+    "status": "prospected"
+  },
+  "tim-s-tree-services": {
+    "slug": "tim-s-tree-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.044Z"
+      }
+    ],
+    "business_name": "Tim's Tree Services",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-429-4876",
+    "email": null,
+    "reviews": 8,
+    "status": "prospected"
+  },
+  "ridge-runner-timber-tree-llc": {
+    "slug": "ridge-runner-timber-tree-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.045Z"
+      }
+    ],
+    "business_name": "Ridge Runner Timber & Tree LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-597-4745",
+    "email": null,
+    "reviews": 5,
+    "status": "prospected"
+  },
+  "417-tree-service-lawn": {
+    "slug": "417-tree-service-lawn",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.046Z"
+      }
+    ],
+    "business_name": "417 Tree Service & Lawn",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-409-2303",
+    "email": null,
+    "reviews": 5,
+    "status": "prospected"
+  },
+  "backwood-s-lawn-and-landscaping-llc": {
+    "slug": "backwood-s-lawn-and-landscaping-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.047Z"
+      }
+    ],
+    "business_name": "Backwood's Lawn and Landscaping, LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-815-4668",
+    "email": null,
+    "reviews": 5,
+    "status": "prospected"
+  },
+  "chainsaw-monkey": {
+    "slug": "chainsaw-monkey",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.048Z"
+      }
+    ],
+    "business_name": "Chainsaw monkey",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-952-5292",
+    "email": null,
+    "reviews": 4,
+    "status": "prospected"
+  },
+  "a-b-clean": {
+    "slug": "a-b-clean",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.049Z"
+      }
+    ],
+    "business_name": "A B Clean",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-889-5056",
+    "email": null,
+    "reviews": 4,
+    "status": "prospected"
+  },
+  "a-able-tree-care": {
+    "slug": "a-able-tree-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.051Z"
+      }
+    ],
+    "business_name": "A Able Tree Care",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-631-3365",
+    "email": null,
+    "reviews": 3,
+    "status": "prospected"
+  },
+  "c-c-tree-services": {
+    "slug": "c-c-tree-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.052Z"
+      }
+    ],
+    "business_name": "C&C Tree Services",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-771-5658",
+    "email": null,
+    "reviews": 2,
+    "status": "prospected"
+  },
+  "fulpower-enterprises-outdoor-indoor-services": {
+    "slug": "fulpower-enterprises-outdoor-indoor-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.052Z"
+      }
+    ],
+    "business_name": "Fulpower Enterprises Outdoor / Indoor Services",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-833-8425",
+    "email": null,
+    "reviews": 1,
+    "status": "prospected"
+  },
+  "abercrombie-tree-service-plus-llc": {
+    "slug": "abercrombie-tree-service-plus-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.054Z"
+      }
+    ],
+    "business_name": "Abercrombie Tree Service Plus LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-450-8716",
+    "email": null,
+    "reviews": 1,
+    "status": "prospected"
+  },
+  "skylar-s-tree-service-llc": {
+    "slug": "skylar-s-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.054Z"
+      }
+    ],
+    "business_name": "Skylar's Tree Service LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-307-0957",
+    "email": null,
+    "reviews": 1,
+    "status": "prospected"
+  },
+  "j-h-tree-works": {
+    "slug": "j-h-tree-works",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.055Z"
+      }
+    ],
+    "business_name": "J&H Tree Works",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-299-5703",
+    "email": null,
+    "reviews": 0,
+    "status": "prospected"
+  },
+  "advantage-land-tree-services-llc": {
+    "slug": "advantage-land-tree-services-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.056Z"
+      }
+    ],
+    "business_name": "Advantage Land & Tree Services, LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-861-6337",
+    "email": null,
+    "reviews": 0,
+    "status": "prospected"
+  },
+  "david-durham-yard-tree-services": {
+    "slug": "david-durham-yard-tree-services",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.057Z"
+      }
+    ],
+    "business_name": "David Durham Yard & Tree Services",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-836-8062",
+    "email": null,
+    "reviews": 0,
+    "status": "prospected"
+  },
+  "allen-s-tree-lawn-care": {
+    "slug": "allen-s-tree-lawn-care",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.058Z"
+      }
+    ],
+    "business_name": "Allen's Tree & Lawn Care",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-773-5772",
+    "email": null,
+    "reviews": 0,
+    "status": "prospected"
+  },
+  "ozarks-certified-arborist-llc": {
+    "slug": "ozarks-certified-arborist-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.059Z"
+      }
+    ],
+    "business_name": "Ozarks Certified Arborist llc",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-848-9125",
+    "email": null,
+    "reviews": 0,
+    "status": "prospected"
+  },
+  "joseph-elder-landscapes": {
+    "slug": "joseph-elder-landscapes",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.060Z"
+      }
+    ],
+    "business_name": "Joseph Elder Landscapes",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-689-4156",
+    "email": null,
+    "reviews": 0,
+    "status": "prospected"
+  },
+  "ash-tree-service-llc": {
+    "slug": "ash-tree-service-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.061Z"
+      }
+    ],
+    "business_name": "Ash Tree Service, LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 417-988-1614",
+    "email": null,
+    "reviews": 0,
+    "status": "prospected"
+  },
+  "southern-mo-walnut-export-and-timber-mngmt-llc": {
+    "slug": "southern-mo-walnut-export-and-timber-mngmt-llc",
+    "history": [
+      {
+        "stage": "prospected",
+        "at": "2026-08-05T04:03:19.062Z"
+      }
+    ],
+    "business_name": "Southern MO Walnut, Export and Timber Mngmt LLC",
+    "category": "tree service",
+    "city": "Springfield",
+    "state": "MO",
+    "phone": "+1 504-422-2256",
+    "email": null,
+    "reviews": 0,
+    "status": "prospected"
   }
 }

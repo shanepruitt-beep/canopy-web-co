@@ -9,9 +9,14 @@ const CATEGORY_QUEUE_PATH = 'data/prospecting/category-queue.json';
 const STATE_PATH = 'data/prospecting/queue-state.json';
 
 function loadState() {
-  if (!existsSync(STATE_PATH)) return { nextIndex: 0, categoryIndex: 0 };
+  if (!existsSync(STATE_PATH)) return { pairIndex: 0 };
   const state = JSON.parse(readFileSync(STATE_PATH, 'utf-8'));
-  if (typeof state.categoryIndex !== 'number') state.categoryIndex = 0;
+  // Old state format (independent city/category cycling) doesn't map cleanly
+  // onto the new structured city x category grid, start the grid fresh
+  // (2026-08-04, Shane's request for a deterministic, non-overlapping order).
+  // Already-found leads are protected either way by the getLead() dedup check
+  // below, so re-covering early ground just costs a few skipped lookups.
+  if (typeof state.pairIndex !== 'number') return { pairIndex: 0 };
   return state;
 }
 
@@ -28,10 +33,20 @@ const cityQueue = JSON.parse(readFileSync(QUEUE_PATH, 'utf-8'));
 const categoryQueue = JSON.parse(readFileSync(CATEGORY_QUEUE_PATH, 'utf-8'));
 const state = loadState();
 
-const { city, state: st } = cityQueue[state.nextIndex % cityQueue.length];
-const category = categoryQueue[state.categoryIndex % categoryQueue.length];
+// Single flat index over the full city x category grid, category-major order:
+// every city runs for category 0 first, then every city for category 1, etc.
+// Guarantees no combination repeats until all (134 cities x 19 categories =
+// 2,546) pairs are exhausted, deterministic, not randomized, per Shane's
+// request 2026-08-04.
+const totalPairs = cityQueue.length * categoryQueue.length;
+const pairIndex = state.pairIndex % totalPairs;
+const categoryIdx = Math.floor(pairIndex / cityQueue.length);
+const cityIdx = pairIndex % cityQueue.length;
 
-console.log(`This run: ${category} businesses in ${city}, ${st} (via Outscraper)`);
+const { city, state: st } = cityQueue[cityIdx];
+const category = categoryQueue[categoryIdx];
+
+console.log(`This run (pair ${pairIndex + 1} of ${totalPairs}): ${category} businesses in ${city}, ${st} (via Outscraper)`);
 
 const newGoodProspects = [];
 
@@ -85,8 +100,7 @@ console.log(`Dataset CSV updated: ${datasetRows} total rows.`);
 // Research/Generate/Proofread/Deploy/Outreach stay deferred, only run once a
 // lead actually shows interest, per Shane's direction, unchanged tonight.
 
-state.nextIndex = (state.nextIndex + 1) % cityQueue.length;
-state.categoryIndex = (state.categoryIndex + 1) % categoryQueue.length;
+state.pairIndex = (pairIndex + 1) % totalPairs;
 saveState(state);
 
 const pipeline = getPipeline();
